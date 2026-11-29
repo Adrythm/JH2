@@ -40,8 +40,8 @@ export async function generateMetadata({
   if (!data) return {};
   const title = displayTitle(slug, data);
   return pageMetadata({
-    title,
-    description: data.description || `${title}: a custom home built by Jematell Homes in Arizona.`,
+    title: data.seoTitle ?? title,
+    description: data.seoDescription || data.description || `${title}: a custom home built by Jematell Homes in Arizona.`,
     canonical: path,
     image: data.ogImage,
   });
@@ -87,7 +87,7 @@ export default async function GalleryDetailPage({
           { name: title, url: path },
         ])}
       />
-      <GalleryDetail slug={slug} title={title} ogImage={data.ogImage} images={images} />
+      <GalleryDetail slug={slug} title={title} ogImage={data.ogImage} images={images} about={data.about} />
     </>
   );
 }
