@@ -11,6 +11,10 @@ import GalleryDetail from "@/views/GalleryDetail";
 
 export const dynamicParams = false;
 
+function heroImage(slug: string, data: PageData) {
+  return slug === "cozy-comfort" ? "/images/cozy-comfort-hero.jpg" : data.ogImage;
+}
+
 export function generateStaticParams() {
   return gallerySlugs().map((slug) => ({ slug }));
 }
@@ -43,7 +47,7 @@ export async function generateMetadata({
     title,
     description: data.description || `${title}: a custom home built by Jematell Homes in Arizona.`,
     canonical: path,
-    image: data.ogImage,
+    image: heroImage(slug, data),
   });
 }
 
@@ -87,7 +91,7 @@ export default async function GalleryDetailPage({
           { name: title, url: path },
         ])}
       />
-      <GalleryDetail slug={slug} title={title} ogImage={data.ogImage} images={images} />
+      <GalleryDetail slug={slug} title={title} ogImage={heroImage(slug, data)} images={images} />
     </>
   );
 }
