@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect, useCallback, lazy, Suspense, Fragment } from "react";
+import { useState, useEffect, useCallback, lazy, Suspense, Fragment, type ReactNode } from "react";
 import { m, useReducedMotion } from "framer-motion";
 import { X, ChevronLeft, ChevronRight, ArrowLeft } from "lucide-react";
 import Link from "next/link";
@@ -81,6 +81,43 @@ const DevDraggableGallery = isDev
       }))
     )
   : null;
+
+/** A paragraph's text with its [words](/path) links made into links. */
+function proseWithLinks(text: string) {
+  const parts: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let last = 0;
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(text))) {
+    if (match.index > last) parts.push(text.slice(last, match.index));
+    const [, words, href] = match;
+    parts.push(
+      href.startsWith("/") ? (
+        <Link key={match.index} href={href}>{words}</Link>
+      ) : (
+        <a key={match.index} href={href}>{words}</a>
+      ),
+    );
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
+
+/** The project's write-up, from its pages.json entry. */
+function GalleryAbout({ blocks, slug }: { blocks: { type: string; text?: string }[]; slug: string }) {
+  return (
+    <section className="dt-section" style={{ paddingTop: "clamp(32px, 4vw, 56px)", paddingBottom: "clamp(32px, 4vw, 56px)" }}>
+      <div className="container container-narrow">
+        <div className="dt-prose" data-testid={`gallery-about-${slug}`}>
+          {blocks.map((b, i) =>
+            b.type === "h2" ? <h2 key={i}>{b.text}</h2> : <p key={i}>{proseWithLinks(b.text ?? "")}</p>,
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
 
 export interface GalleryDetailImage {
   src: string;
@@ -186,9 +223,10 @@ interface GalleryDetailProps {
   title?: string;
   ogImage?: string;
   images?: GalleryDetailImage[];
+  about?: { type: string; text?: string }[];
 }
 
-export default function GalleryDetail({ slug, title = "", ogImage, images: rawImages = [] }: GalleryDetailProps) {
+export default function GalleryDetail({ slug, title = "", ogImage, images: rawImages = [], about }: GalleryDetailProps) {
   const images = rawImages.map((img) => ({ ...img, alt: photoAlt(img.alt, slug, title) }));
   const reduce = useReducedMotion();
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
@@ -382,6 +420,8 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
           </div>
         </div>
       )}
+
+      {about && about.length > 0 ? <GalleryAbout blocks={about} slug={slug} /> : null}
 
       <section className="section-pad" style={{ background: "var(--color-bg)", paddingTop: 0 }}>
         <div className="gallery-masonry-wrap">
