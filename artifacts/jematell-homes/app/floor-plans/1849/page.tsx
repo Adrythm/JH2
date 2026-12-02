@@ -5,8 +5,8 @@ import { JsonLd } from "@/seo/JsonLd";
 import FloorPlan1849 from "@/views/FloorPlan1849";
 
 export const metadata = pageMetadata({
-  title: "1849 Floor Plan",
-  description: "The Jematell Homes 1849 sq ft floor plan — 3 bed, 2 bath, 2-car garage. View full architectural drawings, all four elevations, and photos of the completed home.",
+  title: "1849 Sq Ft 3-Bed Single-Story Floor Plan",
+  description: "The Jematell Homes 1849 sq ft single-story floor plan: 3 bed, 2 bath, 2-car garage. See the full drawings, all four elevations and photos of the completed home.",
   canonical: "/floor-plans/1849",
   image: "/images/1849-rendering-v2.png",
 });
