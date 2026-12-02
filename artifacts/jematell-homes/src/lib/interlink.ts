@@ -591,6 +591,19 @@ const COUNTY_MENTIONS: { re: RegExp; towns: string[] }[] = [
   { re: placeRe("Pinal County"), towns: ["maricopa", "queen-creek", "casa-grande", "apache-junction"] },
 ];
 
+/**
+ * The service pages a FAQ topic hub links (/faq/topics/<slug>): the same
+ * topic -> service map the topic's questions use, so the hub Google crawls
+ * points at the money pages its questions lead to. An unmapped topic gets
+ * none rather than a guess.
+ */
+export function servicesForFaqTopic(topicSlug: string): LinkItem[] {
+  return (TOPIC_SERVICES[topicSlug] || [])
+    .map((k) => SERVICE_LINKS[k])
+    .filter((s): s is { label: string; href: string } => Boolean(s))
+    .map((s) => ({ to: s.href, label: s.label, kind: "service" as const }));
+}
+
 function derivedServices(detail: { question: string; topicSlugs?: string[] }): LinkItem[] {
   const keys: string[] = [];
   for (const c of CITY_MENTIONS) if (c.re.test(detail.question)) keys.push(c.key);

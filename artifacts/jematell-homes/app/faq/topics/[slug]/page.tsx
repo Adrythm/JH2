@@ -9,6 +9,8 @@ import { JsonLd } from "@/seo/JsonLd";
 import { CTA } from "@/cta";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { FaqTopicList } from "@/views/FaqTopicList";
+import { Interlink } from "@/components/Interlink";
+import { servicesForFaqTopic } from "@/lib/interlink";
 
 export const dynamicParams = false;
 
@@ -90,6 +92,17 @@ export default async function FaqTopicPage({
             shortAnswer: i.shortAnswer ?? "",
             tags: i.tags ?? [],
           }))} />
+          <Interlink
+            sections={[
+              {
+                id: "faq-topic-services",
+                label: "Related services",
+                variant: "list",
+                items: servicesForFaqTopic(topic.slug),
+              },
+            ]}
+            testid="faq-topic-interlink"
+          />
         </div>
       </section>
 
