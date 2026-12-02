@@ -4,7 +4,7 @@ import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { pages } from "@/data/pages";
 import { GALLERY_PROJECTS } from "@/data/galleryProjects";
 import { pageMetadata } from "@/seo/metadata";
-import { collectionJsonLd } from "@/seo/jsonldBuilders";
+import { collectionJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
 import GalleryGrid from "@/views/GalleryGrid";
 
@@ -49,6 +49,12 @@ export default function Gallery() {
           description: "Custom homes built by Jematell Homes across Arizona.",
           url: "/gallery",
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "Gallery", url: "/gallery" },
+        ])}
       />
       <section className="page-hero" style={{ alignItems: "center", minHeight: "65vh" }}>
         {/* ResponsiveImage renders its own <picture>; the old outer wrapper's

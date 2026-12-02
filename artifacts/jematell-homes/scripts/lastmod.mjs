@@ -10,8 +10,8 @@
  * guide, blog post and scraped page, the newest commit on main's first-parent
  * line where that entry's content changed (an entry still uncommitted in the
  * working tree counts as today); for hand-built routes, the newest commit to
- * the route's own folder or file. Shared chrome (header, footer, layout) never
- * moves a date.
+ * the route's own folder or file, leaving out commits marked `date: minor`
+ * (markup only). Shared chrome (header, footer, layout) never moves a date.
  *
  *   node scripts/lastmod.mjs          write src/data/lastmod.json
  *   node scripts/lastmod.mjs --check  exit 1 when the file is out of date
@@ -144,10 +144,27 @@ put("blog", entryDates("clone-data/extracted/blogs.json", jsonObject));
 put("page", entryDates("clone-data/extracted/pages.json", jsonObject));
 
 // Hand-built routes: the newest commit to the route's own folder or file.
+// A commit whose message has a line `date: minor` changed markup only (schema,
+// a link swapped, a heading reworded), so it keeps the page's date: Google
+// says to change a page's date only when its content substantially changed.
+// Use the line only on a commit whose every page change is minor. When every
+// commit to a file is marked so, the oldest one dates it.
+const MINOR = /^date:\s*minor\b/im;
 function fileDate(rel) {
-  const d = git(["log", "-1", "--first-parent", "--format=%cs", "HEAD", "--", rel]).trim();
   const dirty = git(["status", "--porcelain", "--", rel]).trim();
-  return dirty ? today : d || null;
+  if (dirty) return today;
+  const log = git(["log", "--first-parent", "--format=%cs%x1f%B%x1e", "HEAD", "--", rel]);
+  const commits = log
+    .split("\x1e")
+    .map((c) => c.trim())
+    .filter(Boolean)
+    .map((c) => {
+      const [date, body = ""] = c.split("\x1f");
+      return { date: date.trim(), minor: MINOR.test(body) };
+    });
+  if (!commits.length) return null;
+  const dated = commits.find((c) => !c.minor) ?? commits[commits.length - 1];
+  return dated.date || null;
 }
 const fileKeys = ["artifacts/jematell-homes/app/page.tsx", "artifacts/jematell-homes/src/data/estimateScenarios.ts"];
 const appDir = path.join(appRoot, "app");
