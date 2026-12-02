@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { guideGroups } from "@/data/guides";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { pageMetadata } from "@/seo/metadata";
-import { collectionJsonLd } from "@/seo/jsonldBuilders";
+import { collectionJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
 import { CTA } from "@/cta";
 
@@ -25,6 +25,12 @@ export default function GuidesIndexPage() {
     <main className="page faq-page guides-page">
       <JsonLd
         data={collectionJsonLd({ name: "Custom Home Building Guides", description: INTRO, url: "/guides" })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "Guides", url: "/guides" },
+        ])}
       />
 
       <section className="page-hero" style={{ alignItems: "center", minHeight: "65vh" }}>
