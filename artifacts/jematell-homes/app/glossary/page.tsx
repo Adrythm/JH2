@@ -1,6 +1,6 @@
 import { glossaryTerms, glossaryByLetter } from "@/data/glossary";
 import { pageMetadata } from "@/seo/metadata";
-import { definedTermSetJsonLd } from "@/seo/jsonldBuilders";
+import { definedTermSetJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
 import { CTA } from "@/cta";
 import {
@@ -42,6 +42,12 @@ export default function GlossaryIndexPage() {
           url: "/glossary",
           terms: glossaryTerms.map((t) => ({ term: t.term, url: `/glossary/${t.slug}` })),
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "Glossary", url: "/glossary" },
+        ])}
       />
 
       <GlossaryIndexClient letters={letters} terms={terms} />

@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { REFERENCE_MODULES, moduleCount } from "@/data/reference";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { pageMetadata } from "@/seo/metadata";
-import { collectionJsonLd } from "@/seo/jsonldBuilders";
+import { collectionJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
 import { CTA } from "@/cta";
 
@@ -23,6 +23,12 @@ export default function ReferenceIndexPage() {
     <main className="page faq-page reference-page">
       <JsonLd
         data={collectionJsonLd({ name: "Reference Library", description: INTRO, url: "/reference-library" })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "Reference Library", url: "/reference-library" },
+        ])}
       />
 
       <section className="page-hero faq-hero" style={{ alignItems: "center", minHeight: "65vh" }}>

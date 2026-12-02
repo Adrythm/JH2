@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { pageMetadata } from "@/seo/metadata";
+import { collectionJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
 import { CTA } from "@/cta";
 import { faqDataset } from "@/data/faq";
@@ -85,12 +86,13 @@ export default function Resources() {
   return (
     <main className="page resources-page">
       <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          name: "Resources",
-          description: INTRO,
-        }}
+        data={[
+          collectionJsonLd({ name: "Resources", description: INTRO, url: "/resources" }),
+          breadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Resources", url: "/resources" },
+          ]),
+        ]}
       />
 
       <section className="page-hero" style={{ alignItems: "center", minHeight: "65vh" }}>
