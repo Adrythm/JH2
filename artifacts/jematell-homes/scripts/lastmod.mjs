@@ -8,8 +8,9 @@
  * so a build date on every URL would teach it to ignore the field. This reads
  * git history instead: for every FAQ item, glossary term, reference entry,
  * guide, blog post and scraped page, the newest commit on main's first-parent
- * line where that entry's content changed (an entry still uncommitted in the
- * working tree counts as today); for hand-built routes, the newest commit to
+ * line where that entry's content changed, leaving out commits marked
+ * `date: minor` (an entry still uncommitted in the working tree counts as
+ * today); for hand-built routes, the newest commit to
  * the route's own folder or file, leaving out commits marked `date: minor`
  * (markup only). Shared chrome (header, footer, layout) never moves a date.
  *
@@ -41,15 +42,31 @@ if (git(["rev-parse", "--is-shallow-repository"]).trim() === "true") {
 
 const today = new Date().toISOString().slice(0, 10);
 
+// A commit whose message has a line `date: minor` changed markup only (schema,
+// a link added or swapped, a heading reworded), so it keeps the page's date.
+const MINOR = /^date:\s*minor\b/im;
+
+/** The commits touching a file whose message marks them `date: minor`. */
+function minorShas(rel) {
+  const log = git(["log", "--first-parent", "--follow", "--format=%H%x1f%B%x1e", "HEAD", "--", rel]);
+  const out = new Set();
+  for (const c of log.split("\x1e")) {
+    const [sha, body = ""] = c.trim().split("\x1f");
+    if (sha && MINOR.test(body)) out.add(sha.trim());
+  }
+  return out;
+}
+
 /** Versions of a file on main's first-parent line, newest first, following renames. */
 function versions(rel) {
   const log = git(["log", "--first-parent", "--follow", "--name-only", "--format=@@%H %cs", "HEAD", "--", rel]);
+  const minor = minorShas(rel);
   const out = [];
   let cur = null;
   for (const line of log.split("\n")) {
     if (line.startsWith("@@")) {
       const [sha, date] = line.slice(2).split(" ");
-      cur = { sha, date, path: null };
+      cur = { sha, date, path: null, minor: minor.has(sha) };
       out.push(cur);
     } else if (line.trim() && cur && !cur.path) {
       cur.path = line.trim();
@@ -89,7 +106,14 @@ function entryDates(rel, split) {
     const text = show(vs[i].sha, vs[i].path);
     const m = text == null ? new Map() : safeSplit(split, text);
     for (const [k, v] of [...pending]) {
-      if (m.get(k) !== v) {
+      const older = m.get(k);
+      if (older !== v) {
+        // A `date: minor` commit (a link added, markup only) keeps the date
+        // the entry had before it, unless that commit created the entry.
+        if (newer.minor && older !== undefined) {
+          pending.set(k, older);
+          continue;
+        }
         result.set(k, newer.date);
         pending.delete(k);
       }
@@ -143,13 +167,11 @@ put("guide", entryDates("artifacts/jematell-homes/src/data/guides.json", jsonArr
 put("blog", entryDates("clone-data/extracted/blogs.json", jsonObject));
 put("page", entryDates("clone-data/extracted/pages.json", jsonObject));
 
-// Hand-built routes: the newest commit to the route's own folder or file.
-// A commit whose message has a line `date: minor` changed markup only (schema,
-// a link swapped, a heading reworded), so it keeps the page's date: Google
-// says to change a page's date only when its content substantially changed.
-// Use the line only on a commit whose every page change is minor. When every
-// commit to a file is marked so, the oldest one dates it.
-const MINOR = /^date:\s*minor\b/im;
+// Hand-built routes: the newest commit to the route's own folder or file,
+// leaving out `date: minor` commits (MINOR above): Google says to change a
+// page's date only when its content substantially changed. Use the line only
+// on a commit whose every page change is minor. When every commit to a file
+// is marked so, the oldest one dates it.
 function fileDate(rel) {
   const dirty = git(["status", "--porcelain", "--", rel]).trim();
   if (dirty) return today;
