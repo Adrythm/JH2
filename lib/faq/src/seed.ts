@@ -2017,7 +2017,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "post-tension-slab-vs-rebar-slab",
       question: "Post-tension slab vs conventional rebar slab: which is better for an Arizona home?",
-      seoTitle: "Post-Tension Slab vs Rebar Slab in Arizona",
+      seoTitle: "Post-Tension Slab vs Rebar: Which Is Better",
       answerHtml: `<p>For most homes in the Phoenix and Scottsdale metro, a <strong>post-tension slab</strong> is the better foundation, because so much of the local ground is <strong>expansive clay</strong> that swells and shrinks. A post-tension slab uses steel cables pulled tight after the concrete cures, which keeps the floor stiff and resists the cracking that soil movement causes. A <strong>conventional rebar slab</strong> uses steel bars cast into the concrete to control cracks, and it is a fine choice on stable, low-movement soil. The honest answer comes down to your soil report. On high-movement clay, post-tension usually wins on stiffness and price. On stable dirt, a well-built rebar slab does the job for less.</p>
 <p>Below is how the two systems differ, what each costs, and how to tell which one your lot actually needs.</p>
 <h2>How the two slabs work</h2>
@@ -10946,7 +10946,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-flex-room-and-how-do-you-plan-one",
       question: "What is a flex room and how do you plan one?",
-      seoTitle: "What Is a Flex Room? How to Plan One",
+      seoTitle: "Flex Room in a House: Meaning and Best Uses",
       answerHtml: `<p>Today it is a home office, in a few years it is a nursery, then a workout room, then a guest room or a teen hangout. That shifting use is the point of a <strong>flex room</strong>: a space built with no single fixed purpose, designed to change jobs as your life changes. The whole idea is to plan one room that adapts instead of building three rooms you use one at a time. To plan a flex room well, place it where it can serve many roles, rough in extra electrical and data so it supports any of them, and build in a closet and an <strong>egress window</strong> so it can legally become a bedroom later. A size of about <strong>12 by 12 feet</strong> or larger keeps the options open.</p>
 <p>Flex rooms are popular in Arizona custom homes because families change and a smart plan future-proofs the square footage. Below is what a flex room is, where to place it, how to rough it in for any future use, and how to plan it so it can become a real bedroom down the road.</p>
 <h2>What a flex room is and why it pays off</h2>
@@ -10976,7 +10976,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://basc.pnnl.gov/resource-guides/whole-house-ventilation-strategies-new-homes" target="_blank" rel="noopener noreferrer">PNNL Building America Solution Center: Whole-House Ventilation Strategies for New Homes</a></li>
 </ul>`,
       shortAnswer: "A flex room is a bonus room with no fixed purpose, designed to shift from office to nursery to gym to guest room as life changes. To plan one, place it centrally, rough in extra electrical and data, and add a closet and an egress window so it can become a legal bedroom later.",
-      metaDescription: "A flex room shifts from office to nursery to gym to guest room. See how to place it, rough in wiring, and add a closet and egress window for future use.",
+      metaDescription: "A flex room is a neutral room in a house that changes jobs over time: office, nursery, gym or guest room. Where to put one and how to plan it for later.",
       categorySlug: "design-zoning-adus",
       topicSlugs: ["zoning-setbacks-adus"],
       tags: ["design", "research-phase"],
