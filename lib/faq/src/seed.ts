@@ -10143,7 +10143,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "cost-to-build-adu-arizona",
       question: "How much does it cost to build an ADU in Arizona?",
-      seoTitle: "ADU Cost in Arizona: $150K to $350K Detached (2026)",
+      seoTitle: "ADU Cost in Arizona Per Square Foot (2026)",
       answerHtml: `<p>A simpler <strong>garage or interior conversion</strong> can start near <strong>$80,000</strong>, since it reuses an existing slab, walls, and roof. A common <strong>600 to 1,000 square foot detached ADU</strong> lands at roughly <strong>$150,000 to $350,000</strong>, and high-end Scottsdale casitas with premium finishes and difficult lots run <strong>$450 per square foot</strong> or more. Averaged across those tiers, an <strong>ADU</strong> (accessory dwelling unit) in the Phoenix and Scottsdale metro costs about <strong>$200 to $400 per square foot</strong> to build in 2026. These are planning ranges, not quotes, because prices move with material and labor costs.</p>
 <p>Where your project lands depends on whether it is detached or attached, how large the state and city let you build, your finish level, and how much utility and site work the lot needs. Below is how the dollars break down for a real Arizona ADU.</p>
 <h2>What an ADU costs per square foot in Arizona</h2>
@@ -16614,6 +16614,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-hb-2720-changed-for-adus-in-arizona",
       question: "What did HB 2720 change for building a casita or ADU in Arizona?",
+      seoTitle: "Arizona HB 2720 ADU Law: What Changed",
       answerHtml: `<p><strong>House Bill 2720, signed in 2024 and codified at A.R.S. 9-461.18, requires Arizona cities and towns of more than 75,000 people to allow accessory dwelling units (ADUs) on lots where a single-family home is allowed, and it caps how restrictive those cities can be. A 2025 law, HB 2928, added A.R.S. 11-810.01, which puts the same floor on every Arizona county from January 1, 2026, so unincorporated county land, including the Rio Verde Foothills, is now covered too.</strong> The live answer on casitas covers the basics of what an ADU is; this one focuses on what the two statutes changed and where they do and do not reach.</p>
 <h2>What the law requires of larger cities</h2>
 <p>For covered cities, an outright ban is no longer allowed. A.R.S. 9-461.18 directs them to permit ADUs on any lot where a single-family home is allowed, and it limits the conditions a city can attach. Each city writes its own ordinance within these guardrails:</p>
