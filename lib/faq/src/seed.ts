@@ -5660,7 +5660,8 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://codes.iccsafe.org/content/IRC2018P4/chapter-1-scope-and-administration" target="_blank" rel="noopener noreferrer">2018 International Residential Code (IRC), Chapter 1, Section R110 (Certificate of Occupancy)</a></li>
 <li><a href="https://www.mohave.gov/departments/development-services/building-division/documents/building-ordinance-2021-03/" target="_blank" rel="noopener noreferrer">Mohave County, Arizona Building Ordinance 2021-03 (adopts 2018 IRC; restates R110.1 occupancy rule)</a></li>
 <li><a href="https://www.scottsdaleaz.gov/planning-development/inspection-services/certificate-of-occupancy" target="_blank" rel="noopener noreferrer">City of Scottsdale: Certificate of Occupancy (issued upon passing final inspection)</a></li>
-<li><a href="https://www.maricopa.gov/m/faq?cat=201" target="_blank" rel="noopener noreferrer">Maricopa County Planning &amp; Development: Inspections FAQ (final inspection, utility clearance)</a></li>
+<li><a href="https://www.maricopa.gov/m/faq?cat=230" target="_blank" rel="noopener noreferrer">Maricopa County Planning &amp; Development: Inspections / Utilities FAQ (utility clearance, final electrical clearance)</a></li>
+<li><a href="https://www.maricopa.gov/m/faq" target="_blank" rel="noopener noreferrer">Maricopa County FAQs: Planning &amp; Development, Inspections/General (temporary power, utility clearance number)</a></li>
 </ul>`,
       shortAnswer: "You can move into a new custom home in Arizona only after the city or county issues a certificate of occupancy (CO), or a temporary certificate (TCO). Building code bars occupancy before then. The final inspection also releases your utility meters, so power and water can be turned on.",
       metaDescription: "You can move into a new Arizona custom home only after a certificate of occupancy (CO or TCO) is issued. How code, utilities, and closing set your move-in date.",
