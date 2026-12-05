@@ -20,7 +20,7 @@ import { faqLinks, refLinks, guideLinks, blogLinks, termLinks } from "@/lib/serv
 const PATH = "/casitas-and-guest-houses";
 
 export const metadata = pageMetadata({
-  title: "Scottsdale Guest House and Casita Builder",
+  title: "Guest Houses & Casitas: Scottsdale Builder",
   description:
     "Guest house and casita builder in Scottsdale and the Valley: Scottsdale's guest house and ADU rules, what moves the cost, and how Jematell Homes builds it.",
   canonical: PATH,
