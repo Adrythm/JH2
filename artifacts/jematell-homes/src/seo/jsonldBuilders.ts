@@ -335,3 +335,38 @@ export function floorPlanJsonLd(plan: {
     image: absoluteUrl(plan.image),
   };
 }
+
+/**
+ * A gallery project page's subject: the home's own photos, as the page shows
+ * them, with the town it was built in (left out where the town is not
+ * confirmed). Ties the photos to the business that built the home.
+ */
+export function imageGalleryJsonLd(opts: {
+  name: string;
+  description?: string;
+  url: string;
+  images: string[];
+  town?: string;
+}): object {
+  const pageUrl = absoluteUrl(opts.url);
+  return {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "@id": pageUrl + "#gallery",
+    name: opts.name,
+    ...(opts.description ? { description: opts.description } : {}),
+    url: pageUrl,
+    isPartOf: { "@id": SITE_URL + "/#website" },
+    creator: { "@id": SITE_URL + "/#business" },
+    ...(opts.town
+      ? {
+          contentLocation: {
+            "@type": "City",
+            name: opts.town,
+            containedInPlace: { "@type": "State", name: "Arizona" },
+          },
+        }
+      : {}),
+    image: opts.images.map((src) => absoluteUrl(src)),
+  };
+}
