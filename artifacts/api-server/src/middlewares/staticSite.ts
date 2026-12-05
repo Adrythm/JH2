@@ -19,7 +19,8 @@
  *   4. Unknown URLs get the exported 404.html with a real 404 status, and so
  *      do the export's own missing-page files (/404, /_not-found and their
  *      .html names). A page's export file name (/index.html, /<route>.html)
- *      301s to its clean URL, so no page has a second address.
+ *      301s to its clean URL, so no page has a second address, and so does a
+ *      page's address with a sentence's trailing punctuation (/gallery.).
  *
  * Adapted from the G Brothers production site server (same semantics, inverted
  * trailing-slash convention).
@@ -151,6 +152,29 @@ export function htmlTwinTarget(key: string): string | null {
   return resolveFile(clean) ? clean : null;
 }
 
+/**
+ * Punctuation a sentence leaves on a link pasted out of it ("see
+ * jematellhomes.com/gallery."). No page address ends in any of these, so a
+ * path that does is the page's address with the sentence still attached.
+ */
+const TRAILING_PUNCTUATION = /[.,;:!?)\]'"\u2019\u201D>]+$/;
+
+/**
+ * Where an address with trailing punctuation belongs: the page it names, or
+ * that address's redirect target when it is an old address (one hop either
+ * way). Null when the stripped address is not a page either (then it 404s as
+ * before), or when nothing trails.
+ */
+export function trailingPunctuationTarget(key: string): string | null {
+  if (key === "/" || !TRAILING_PUNCTUATION.test(key)) return null;
+  const clean = key.replace(TRAILING_PUNCTUATION, "").replace(/\/+$/, "") || "/";
+  if (clean === "/") return "/";
+  const redirect = REDIRECTS[clean];
+  if (redirect) return redirect;
+  if (NOT_FOUND_KEYS.has(clean) || isFilePath(clean)) return null;
+  return resolveFile(clean) ? clean : null;
+}
+
 function cacheControlFor(file: string, ext: string): string {
   const norm = file.replace(/\\/g, "/");
   if (norm.includes("/_next/static/")) return "public, max-age=31536000, immutable";
@@ -264,6 +288,15 @@ export async function staticSite(req: Request, res: Response, next: NextFunction
     if (twin) {
       res.set("Cache-Control", "no-cache");
       res.redirect(301, twin);
+      return;
+    }
+
+    // 1e. A page's address with a sentence's full stop, comma or bracket still
+    //     on it (a link pasted from text) 301s to the page in one hop.
+    const unpunctuated = trailingPunctuationTarget(key);
+    if (unpunctuated) {
+      res.set("Cache-Control", "no-cache");
+      res.redirect(301, unpunctuated);
       return;
     }
 
