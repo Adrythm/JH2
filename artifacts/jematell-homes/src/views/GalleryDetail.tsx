@@ -224,9 +224,14 @@ interface GalleryDetailProps {
   ogImage?: string;
   images?: GalleryDetailImage[];
   about?: { type: string; text?: string }[];
+  /** Each photo's 768w/1280w srcset, by its src (the route reads them from public/). */
+  ladders?: Record<string, string>;
 }
 
-export default function GalleryDetail({ slug, title = "", ogImage, images: rawImages = [], about }: GalleryDetailProps) {
+/** How wide a grid photo shows: one column on a phone, two on a tablet, three on a computer. */
+const GRID_SIZES = "(max-width: 560px) 100vw, (max-width: 900px) 50vw, 33vw";
+
+export default function GalleryDetail({ slug, title = "", ogImage, images: rawImages = [], about, ladders = {} }: GalleryDetailProps) {
   const images = rawImages.map((img) => ({ ...img, alt: photoAlt(img.alt, slug, title) }));
   const reduce = useReducedMotion();
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
@@ -334,7 +339,7 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
                     onClick={() => openLightbox(i)}
                   >
                     <picture>
-                      <source srcSet={img.webp} type="image/webp" />
+                      <source srcSet={ladders[img.jpg] ?? img.webp} sizes={ladders[img.jpg] ? GRID_SIZES : undefined} type="image/webp" />
                       <img src={img.jpg} alt={img.alt} loading={i < 6 ? "eager" : "lazy"} />
                     </picture>
                   </m.figure>
@@ -448,7 +453,7 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
                 >
                   {isLocalPath(img.src) ? (
                     <picture>
-                      <source srcSet={webpPath(img.src)} type="image/webp" />
+                      <source srcSet={ladders[img.src] ?? webpPath(img.src)} sizes={ladders[img.src] ? GRID_SIZES : undefined} type="image/webp" />
                       <img src={img.src} alt={img.alt || title} loading={i < 4 ? "eager" : "lazy"} />
                     </picture>
                   ) : (
