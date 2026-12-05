@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { pages, type PageData } from "@/data/pages";
@@ -23,6 +25,24 @@ export function generateStaticParams() {
 function displayTitle(slug: string, data: PageData): string {
   const rawTitle = data.title.replace(/\s*[—–-]\s*Jematell Homes\s*$/i, "").trim();
   return GALLERY_BY_SLUG[slug]?.title ?? rawTitle;
+}
+
+/**
+ * Each photo's phone-sized copies: the 768w and 1280w WebP siblings of its
+ * file, read from public/ at build time, as the /gallery cards do. The grid is
+ * one to three columns wide, so 1280w covers a phone at 3x and a computer; the
+ * originals (most 2,500px and wider, 0.4 to 1MB each) stay for the lightbox.
+ * A photo without both copies keeps its plain source.
+ */
+function photoLadders(srcs: string[]): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const src of srcs) {
+    const m = /^(\/images\/.+)\.(webp|jpe?g|png)$/i.exec(src);
+    if (!m) continue;
+    if (![768, 1280].every((w) => existsSync(join(process.cwd(), "public", `${m[1]}-${w}.webp`)))) continue;
+    out[src] = `${m[1]}-768.webp 768w, ${m[1]}-1280.webp 1280w`;
+  }
+  return out;
 }
 
 /** Skinner Custom's description, shared by its metadata and its gallery block. */
@@ -82,7 +102,7 @@ export default async function GalleryDetailPage({
             images: cristImages().map((img) => img.jpg),
           })}
         />
-        <GalleryDetail slug="skinner-custom" />
+        <GalleryDetail slug="skinner-custom" ladders={photoLadders(cristImages().map((img) => img.jpg))} />
       </>
     );
   }
@@ -113,7 +133,7 @@ export default async function GalleryDetailPage({
           town: GALLERY_BY_SLUG[slug]?.location,
         })}
       />
-      <GalleryDetail slug={slug} title={title} ogImage={heroImage(slug, data)} images={images} about={data.about} />
+      <GalleryDetail slug={slug} title={title} ogImage={heroImage(slug, data)} images={images} about={data.about} ladders={photoLadders(images.map((img) => img.src))} />
     </>
   );
 }
