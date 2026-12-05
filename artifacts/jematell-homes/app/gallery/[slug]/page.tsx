@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { pages, type PageData } from "@/data/pages";
 import { GALLERY_BY_SLUG } from "@/data/galleryProjects";
-import { CRIST_HERO_JPG } from "@/data/crist";
+import { CRIST_HERO_JPG, cristImages } from "@/data/crist";
 import { gallerySlugs } from "@/lib/routeList";
 import { pageMetadata } from "@/seo/metadata";
-import { breadcrumbJsonLd } from "@/seo/jsonldBuilders";
+import { breadcrumbJsonLd, imageGalleryJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
 import GalleryDetail from "@/views/GalleryDetail";
 
@@ -25,6 +25,10 @@ function displayTitle(slug: string, data: PageData): string {
   return GALLERY_BY_SLUG[slug]?.title ?? rawTitle;
 }
 
+/** Skinner Custom's description, shared by its metadata and its gallery block. */
+const SKINNER_DESCRIPTION =
+  "A 2026 custom home in Rio Verde, AZ — captured in 56 professional photographs showing every detail of this signature Jematell Homes build.";
+
 export async function generateMetadata({
   params,
 }: {
@@ -35,7 +39,7 @@ export async function generateMetadata({
   if (slug === "skinner-custom") {
     return pageMetadata({
       title: "Skinner Custom",
-      description: "A 2026 custom home in Rio Verde, AZ — captured in 56 professional photographs showing every detail of this signature Jematell Homes build.",
+      description: SKINNER_DESCRIPTION,
       canonical: path,
       image: CRIST_HERO_JPG,
     });
@@ -69,6 +73,15 @@ export default async function GalleryDetailPage({
             { name: "Skinner Custom", url: path },
           ])}
         />
+        {/* No town: the page and the gallery list disagree on it (item 933). */}
+        <JsonLd
+          data={imageGalleryJsonLd({
+            name: "Skinner Custom",
+            description: SKINNER_DESCRIPTION,
+            url: path,
+            images: cristImages().map((img) => img.jpg),
+          })}
+        />
         <GalleryDetail slug="skinner-custom" />
       </>
     );
@@ -90,6 +103,15 @@ export default async function GalleryDetailPage({
           { name: "Gallery", url: "/gallery" },
           { name: title, url: path },
         ])}
+      />
+      <JsonLd
+        data={imageGalleryJsonLd({
+          name: title,
+          description: data.seoDescription || data.description || undefined,
+          url: path,
+          images: images.map((img) => img.src),
+          town: GALLERY_BY_SLUG[slug]?.location,
+        })}
       />
       <GalleryDetail slug={slug} title={title} ogImage={heroImage(slug, data)} images={images} about={data.about} />
     </>
