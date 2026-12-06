@@ -28,7 +28,7 @@ export const BUILD_ON_YOUR_LOT_FAQ: { question: string; answer: string }[] = [
   {
     question: "Can I build a house myself in Arizona?",
     answer:
-      "Yes, on land you own. A.R.S. 32-1121 lets an owner act as their own contractor without a license, as long as any trade work that needs a license is done by a licensed contractor. You still pull the permit and pass every inspection, and selling or renting the home within a year of completion is treated as proof you built it to sell.",
+      "Yes, on land you own, for a home you will live in and do not intend to sell or rent. A.R.S. 32-1121 lets an owner act as their own contractor without a license, as long as any trade work that needs a license is done by a licensed contractor. You still pull the permit and pass every inspection, and selling, renting or offering the home for sale or rent within a year of completion is prima facie evidence, under the statute, that you built it to sell or rent.",
   },
   {
     question: "Can you get a loan to build a house on land you own?",
