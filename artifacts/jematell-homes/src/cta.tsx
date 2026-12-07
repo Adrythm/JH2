@@ -2,6 +2,7 @@
 import { ResponsiveImage } from "./components/ResponsiveImage";
 import { ArrowRight } from "lucide-react";
 import { useContactForm } from "./contact-form";
+import { siteConfig } from "./config/siteConfig";
 
 /**
  * Backdrops passed as bgImage that have a WebP ladder in public/images
@@ -14,7 +15,12 @@ const BG_LADDERS: Record<string, { name: string; widths: number[]; width: number
   "/images/fp1849-cta.jpg": { name: "fp1849-cta", widths: [768, 1280, 1920, 2500], width: 3600, height: 2400 },
 };
 
-export function CTA({ bgImage }: { bgImage?: string } = {}) {
+/**
+ * `phone` adds a call link under the button, for pages whose closing band is
+ * the reader's last step (the home page). Off by default, so the band on
+ * every other page is unchanged.
+ */
+export function CTA({ bgImage, phone = false }: { bgImage?: string; phone?: boolean } = {}) {
   const { open: openContactForm } = useContactForm();
   const ladder = bgImage ? BG_LADDERS[bgImage] : undefined;
 
@@ -64,6 +70,13 @@ export function CTA({ bgImage }: { bgImage?: string } = {}) {
             >
               Start Your Build <ArrowRight size={18} />
             </button>
+            {phone ? (
+              <p className="cta-call" data-testid="cta-call">
+                Or call{" "}
+                <a href={siteConfig.contact.phone.href}>{siteConfig.contact.phone.display}</a>
+                , {siteConfig.contact.hours}.
+              </p>
+            ) : null}
           </div>
         </div>
       </div>

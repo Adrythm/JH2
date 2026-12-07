@@ -1214,6 +1214,16 @@ picture {
   color: rgba(255,255,255,0.7);
   max-width: 480px;
 }
+.cta-content p.cta-call {
+  margin-top: 20px;
+  margin-inline: auto;
+  font-size: 16px;
+}
+.cta-content p.cta-call a {
+  color: var(--color-bone);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .lead-form {
   background: rgba(255,255,255,0.05);
   backdrop-filter: blur(16px);
