@@ -8,7 +8,6 @@ import { locations } from "@/config/siteConfig";
 import { pages } from "@/data/pages";
 import { relationsForRegion } from "@/lib/interlink";
 import { buildInterlinkSections } from "@/lib/interlink.config";
-import { RegionHub } from "@/views/RegionHub";
 
 export const dynamicParams = false;
 
@@ -47,7 +46,6 @@ export default async function RegionPage({
         region={region}
         data={pages[region]}
         interlinks={interlinks}
-        hubSlot={<RegionHub region={region} cityName={cityName} />}
       />
     </>
   );

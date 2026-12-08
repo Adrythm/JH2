@@ -4,7 +4,6 @@ import Providers from "@/Providers";
 import { SITE_URL, DEFAULT_DESCRIPTION, buildSiteJsonLd } from "@/seo/siteMeta";
 import { siteConfig } from "@/config/siteConfig";
 import "@/index.css";
-import "@/transitions.css";
 
 /**
  * Fonts are self-hosted via next/font (subset, preloaded, zero external

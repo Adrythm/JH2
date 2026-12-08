@@ -4,6 +4,7 @@ import { preload } from "react-dom";
 import Link from "next/link";
 import { m, MotionConfig } from "framer-motion";
 import { Interlink, type InterlinkSection } from "@/components/Interlink";
+import { CustomHomeTopics } from "@/components/CustomHomeTopics";
 import {
   ArrowRight,
   MapPin,
@@ -369,7 +370,7 @@ function PageHero({
       >
         {/* initial opacity 0.01, not 0: the SSR style would otherwise make the
             H1 permanently ineligible as an LCP candidate (Chrome ignores
-            elements first-painted at opacity 0) — see transitions.css. */}
+            elements first-painted at opacity 0) — see index.css transitions. */}
         {galleryStyle ? (
           <h1 className="page-hero-title hero-title" style={{ textTransform: "uppercase" }}>{title}</h1>
         ) : (
@@ -1253,11 +1254,14 @@ export default function ContentPage({ pageKey, isRegion, region, data, cityImage
         {key === "custom-homes" && <FeaturedProjects />}
 
         {isRegion && interlinks && interlinks.length > 0 ? (
-          <section className="section-pad region-interlink">
-            <div className="container">
-              <Interlink sections={interlinks} title={`Building in ${cityName}`} testid="region-interlink" />
-            </div>
-          </section>
+          <CustomHomeTopics
+            id="region-building-resources"
+            testId="region-interlink"
+            title={`Building in ${cityName}`}
+            lead={`Local rules, practical guides and answers to your questions about building in ${cityName}.`}
+            tabListLabel={`Choose a building topic for ${cityName}`}
+            topics={interlinks}
+          />
         ) : null}
 
         {hubSlot}

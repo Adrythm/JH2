@@ -5,20 +5,25 @@ import { pageMetadata } from "@/seo/metadata";
 import { contentPageMeta, contentPageJsonLd } from "@/lib/contentPageMeta";
 import { JsonLd } from "@/seo/JsonLd";
 import { SpecHomesMap } from "@/views/SpecHomesMap";
-import { SpecHomesHub, SPEC_FAQ } from "@/views/SpecHomesHub";
-import { faqPageJsonLd } from "@/seo/jsonldBuilders";
+import { SpecHomesHub } from "@/views/SpecHomesHub";
+import { CTA } from "@/cta";
 
 export const metadata = pageMetadata(contentPageMeta({ pageKey: "spechomes" }));
 
 // Every lot we're building on N. Roland Dr (one map pin each), north to south.
-const LOTS: { plan: "1849" | "1644"; address: string; lat: number; lon: number }[] = [
-  { plan: "1849", address: "7948 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.952139, lon: -111.685667 },
-  { plan: "1644", address: "7924 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.952000, lon: -111.685639 },
-  { plan: "1644", address: "7616 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.950250, lon: -111.685806 },
-  { plan: "1849", address: "7654 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.950056, lon: -111.685806 },
-  { plan: "1644", address: "7686 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.949694, lon: -111.685833 },
-  { plan: "1849", address: "7718 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.949361, lon: -111.685889 },
-  { plan: "1644", address: "7744 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.949111, lon: -111.685972 },
+const LOTS: { plan: "1849" | "1644"; address: string; lat: number; lon: number; status: "Available Now" | "Coming Soon" | "Sold" }[] = [
+  { plan: "1849", address: "7948 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.952139, lon: -111.685667, status: "Available Now" },
+  { plan: "1644", address: "7924 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.952000, lon: -111.685639, status: "Available Now" },
+  { plan: "1644", address: "7616 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.950250, lon: -111.685806, status: "Sold" },
+  { plan: "1849", address: "7654 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.950056, lon: -111.685806, status: "Coming Soon" },
+  { plan: "1644", address: "7686 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.949694, lon: -111.685833, status: "Coming Soon" },
+  { plan: "1849", address: "7718 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.949361, lon: -111.685889, status: "Coming Soon" },
+  { plan: "1644", address: "7744 N. Roland Dr, Casa Grande, AZ 85194", lat: 32.949111, lon: -111.685972, status: "Coming Soon" },
+];
+
+// Rio Verde Foothills spec homes currently under construction.
+const RIO_VERDE_LOTS: { plan: "1849" | "1644"; address: string; lat: number; lon: number }[] = [
+  { plan: "1849", address: "16124 E. Dixileta Dr, Scottsdale, AZ 85262", lat: 33.756132, lon: -111.731126 },
 ];
 
 // The two plan types being built (one card each, with a coming-soon count).
@@ -41,10 +46,7 @@ function planWebp(png: string): { src: string; srcSet: string; sizes: string } {
 }
 
 export default function SpecHomes() {
-  const jsonLd = [
-    ...contentPageJsonLd({ pageKey: "spechomes" }),
-    faqPageJsonLd({ url: "/spec-homes", items: SPEC_FAQ.map((f) => ({ question: f.question, shortAnswer: f.answer })) }),
-  ];
+  const jsonLd = contentPageJsonLd({ pageKey: "spechomes" });
   return (
     <>
       {jsonLd.length ? <JsonLd data={jsonLd} /> : null}
@@ -101,11 +103,11 @@ export default function SpecHomes() {
         <section className="section-pad alt-bg" data-testid="spec-coming-soon" style={{ paddingTop: "clamp(32px, 4vw, 56px)" }}>
           <div className="container">
             <div className="page-section-head centered">
-              <span className="eyebrow">Homes Coming Soon</span>
+              <span className="eyebrow">Available Now &amp; Coming Soon</span>
               <h2 className="heading-lg" style={{ textTransform: "uppercase", fontSize: "clamp(26px, 3.2vw, 44px)" }}>New spec homes in Casa Grande</h2>
               <p className="spec-coming-intro">
-                A new collection of spec homes is underway on N. Roland Drive in <Link href="/where-we-build/casa-grande">Casa Grande</Link>. Explore the locations on
-                the map, then see the two plans we are building across these lots.
+                Two spec homes are available now on N. Roland Drive in <Link href="/where-we-build/casa-grande">Casa Grande</Link>, with four more coming soon. Explore the locations on
+                the map, then see the two plans below.
               </p>
             </div>
 
@@ -115,14 +117,24 @@ export default function SpecHomes() {
                 lon: l.lon,
                 plan: `The ${l.plan} Plan`,
                 address: l.address,
-                status: "Coming Soon",
+                status: l.status,
                 href: `/floor-plans/${l.plan}`,
               }))}
             />
 
             <div className="spec-homes-cards">
               {PLANS.map((p) => {
-                const count = LOTS.filter((l) => l.plan === p.id).length;
+                const lotsForPlan = LOTS.filter((l) => l.plan === p.id);
+                const available = lotsForPlan.filter((l) => l.status === "Available Now");
+                const comingSoonCount = lotsForPlan.filter((l) => l.status === "Coming Soon").length;
+                const soldCount = lotsForPlan.filter((l) => l.status === "Sold").length;
+                const statusLabel = [
+                  available.length ? `${available.length} Available Now` : null,
+                  comingSoonCount ? `${comingSoonCount} Coming Soon` : null,
+                  soldCount ? `${soldCount} Sold` : null,
+                ]
+                  .filter(Boolean)
+                  .join(" · ");
                 return (
                   <article className="page-tier-card" key={p.id} data-testid={`spec-card-${p.id}`}>
                     <Link href={p.href} className="page-tier-media fp-exclusive-media">
@@ -130,10 +142,14 @@ export default function SpecHomes() {
                     </Link>
                     <div className="page-tier-body">
                       <span className="eyebrow" style={{ color: "var(--color-warm)" }}>
-                        {count} {count === 1 ? "Home" : "Homes"} Coming Soon
+                        {statusLabel}
                       </span>
                       <h3 className="page-tier-title">The {p.id} Plan</h3>
-                      <p className="spec-card-address">On N. Roland Dr, Casa Grande, AZ 85194</p>
+                      <p className="spec-card-address">
+                        {available.length
+                          ? `Available now: ${available.map((l) => l.address).join("; ")}`
+                          : "On N. Roland Dr, Casa Grande, AZ 85194"}
+                      </p>
                       <ul className="fp-exclusive-specs" aria-label="Plan specifications">
                         {p.specs.map((s) => (
                           <li key={s}>{s}</li>
@@ -155,7 +171,82 @@ export default function SpecHomes() {
           </div>
         </section>
 
+        {/* Rio Verde spec homes: interactive map + cards */}
+        <section className="section-pad" data-testid="spec-rio-verde" style={{ paddingTop: "clamp(32px, 4vw, 56px)" }}>
+          <div className="container">
+            <div className="page-section-head centered">
+              <span className="eyebrow">Under Construction</span>
+              <h2 className="heading-lg" style={{ textTransform: "uppercase", fontSize: "clamp(26px, 3.2vw, 44px)" }}>New spec homes in Rio Verde</h2>
+              <p className="spec-coming-intro">
+                A new spec home is currently under construction on E. Dixileta Drive in <Link href="/where-we-build/rio-verde">Rio Verde</Link>. Explore the location on
+                the map, then view the floor plan below.
+              </p>
+            </div>
+
+            <SpecHomesMap
+              homes={RIO_VERDE_LOTS.map((l) => ({
+                lat: l.lat,
+                lon: l.lon,
+                plan: `The ${l.plan} Plan`,
+                address: l.address,
+                status: "Under Construction",
+                href: `/floor-plans/${l.plan}`,
+              }))}
+              ariaLabel="Map of Jematell Homes spec home under construction in Rio Verde, Arizona"
+              testId="spec-homes-map-rio-verde"
+            />
+
+            {(() => {
+              const rioVerdePlans = PLANS.filter((p) => RIO_VERDE_LOTS.some((l) => l.plan === p.id));
+              return (
+                <div className={rioVerdePlans.length === 1 ? "spec-homes-cards single" : "spec-homes-cards"}>
+                  {rioVerdePlans.map((p) => {
+                    const lotsForPlan = RIO_VERDE_LOTS.filter((l) => l.plan === p.id);
+                    const count = lotsForPlan.length;
+                    return (
+                      <article className="page-tier-card" key={p.id} data-testid={`spec-rio-verde-card-${p.id}`}>
+                        <Link href={p.href} className="page-tier-media fp-exclusive-media">
+                          <img {...planWebp(p.img)} alt={`Rendered exterior of the ${p.id} Plan by Jematell Homes`} loading="lazy" width={1536} height={1024} />
+                        </Link>
+                        <div className="page-tier-body">
+                          <span className="eyebrow" style={{ color: "var(--color-warm)" }}>
+                            {count} {count === 1 ? "Home" : "Homes"} Under Construction
+                          </span>
+                          <h3 className="page-tier-title">The {p.id} Plan</h3>
+                          <p className="spec-card-address">
+                            {count === 1 ? lotsForPlan[0].address : "On E. Dixileta Dr, Scottsdale, AZ 85262"}
+                          </p>
+                          <ul className="fp-exclusive-specs" aria-label="Plan specifications">
+                            {p.specs.map((s) => (
+                              <li key={s}>{s}</li>
+                            ))}
+                          </ul>
+                          <Link href={p.href} className="page-tier-link" data-testid={`spec-rio-verde-card-${p.id}-cta`}>
+                            View Plan &amp; Elevations <ArrowRight size={14} />
+                          </Link>
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+              );
+            })()}
+            <div style={{ textAlign: "center", marginTop: "clamp(32px, 4vw, 48px)" }}>
+              <Link href="/contact" className="btn btn-primary" data-testid="spec-rio-verde-cta">
+                Contact Us
+              </Link>
+            </div>
+          </div>
+        </section>
+
         <SpecHomesHub />
+
+        <CTA
+          eyebrow="Spec Homes"
+          title="Buy a Spec Home"
+          body="Skip the months of design decisions without compromising on quality. Tell us what you're looking for, and we'll share current availability and schedule a walkthrough."
+          buttonLabel="Inquire About a Spec Home"
+        />
       </main>
     </>
   );

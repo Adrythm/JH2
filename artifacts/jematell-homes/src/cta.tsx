@@ -20,7 +20,21 @@ const BG_LADDERS: Record<string, { name: string; widths: number[]; width: number
  * the reader's last step (the home page). Off by default, so the band on
  * every other page is unchanged.
  */
-export function CTA({ bgImage, phone = false }: { bgImage?: string; phone?: boolean } = {}) {
+export function CTA({
+  bgImage,
+  phone = false,
+  eyebrow = "Build With Us",
+  title = "Begin Your Build",
+  body = "Relax while we manage every detail, throughout the entire process. Tell us about your vision, and we'll be in touch to schedule a consultation.",
+  buttonLabel = "Start Your Build",
+}: {
+  bgImage?: string;
+  phone?: boolean;
+  eyebrow?: string;
+  title?: string;
+  body?: string;
+  buttonLabel?: string;
+} = {}) {
   const { open: openContactForm } = useContactForm();
   const ladder = bgImage ? BG_LADDERS[bgImage] : undefined;
 
@@ -56,10 +70,10 @@ export function CTA({ bgImage, phone = false }: { bgImage?: string; phone?: bool
           style={{ gridTemplateColumns: "1fr", textAlign: "center", maxWidth: 760, marginInline: "auto" }}
         >
           <div className="cta-content">
-            <span className="eyebrow" style={{ color: 'var(--color-bone)' }}>Build With Us</span>
-            <h2 className="heading-lg" style={{ textTransform: 'uppercase' }}>Begin Your Build</h2>
+            <span className="eyebrow" style={{ color: 'var(--color-bone)' }}>{eyebrow}</span>
+            <h2 className="heading-lg" style={{ textTransform: 'uppercase' }}>{title}</h2>
             <p style={{ marginInline: "auto" }}>
-              Relax while we manage every detail, throughout the entire process. Tell us about your vision, and we'll be in touch to schedule a consultation.
+              {body}
             </p>
             <button
               type="button"
@@ -68,7 +82,7 @@ export function CTA({ bgImage, phone = false }: { bgImage?: string; phone?: bool
               onClick={openContactForm}
               style={{ marginTop: 32 }}
             >
-              Start Your Build <ArrowRight size={18} />
+              {buttonLabel} <ArrowRight size={18} />
             </button>
             {phone ? (
               <p className="cta-call" data-testid="cta-call">

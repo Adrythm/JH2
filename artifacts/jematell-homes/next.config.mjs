@@ -11,12 +11,16 @@ import path from "node:path";
  */
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Dependency upgrades must not generate unrelated repository instructions.
+  agentRules: false,
   // Allow HMR/dev resources through Replit's proxied preview domains. Without
   // this, Next's dev-mode cross-origin protection silently rejects the RSC
   // hydration requests: the page renders but never hydrates (zero React
   // fibers), so every whileInView reveal stays at its SSR opacity:0. Dev-only
   // key, ignored by production builds.
-  allowedDevOrigins: ["*.picard.replit.dev", "*.replit.dev"],
+  // ** also matches nested preview hosts (for example <workspace>.worf.replit.dev).
+  // A single * only matches one subdomain level.
+  allowedDevOrigins: ["**.replit.dev", "127.0.0.1"],
   // Static export for builds. Under `next dev` output is unset: export mode
   // would reject the dev-only /__dev/gallery-order route handler (dynamic GET
   // + POST), and dev runs a real server anyway. `next build` always runs with
