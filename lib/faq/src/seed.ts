@@ -736,6 +736,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-need-combustion-or-makeup-air-for-a-gas-fireplace-in-a-tight-arizona-home",
       question: "Do I need combustion or makeup air for a gas fireplace in a tight Arizona home?",
+      seoTitle: "Makeup Air for a Gas Fireplace in a Tight Arizona Home",
       answerHtml: `<p>Whether you need combustion or makeup air for a gas fireplace in a tight Arizona home depends on the type of fireplace. A <strong>sealed direct-vent gas fireplace</strong> pulls its own combustion air from outdoors through a concentric pipe and sends its exhaust straight back out, so it does not borrow air from the room and usually needs no extra combustion air. An <strong>atmospherically vented</strong> fireplace or a <strong>vented gas log set</strong> in an open masonry firebox burns air drawn from inside the house, and a modern Arizona home is built tight enough that this becomes a problem. In a sealed home, a strong kitchen range hood or even a bathroom fan can pull enough air to <strong>backdraft</strong> that fireplace, dragging combustion gases and <strong>carbon monoxide</strong> back into the living space. That is why the code, and good design, treat combustion air and makeup air as a package on any gas appliance that breathes room air.</p>
 <p>Here is how the two fireplace types differ, what the code requires, and how a tight desert home changes the math.</p>
 <h2>Direct-vent vs. vented: which fireplaces need combustion air</h2>
@@ -899,6 +900,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-aps-and-srp-battery-storage-and-demand-response-programs-work-for-arizona-homes",
       question: "How do APS and SRP battery storage and demand response programs work for Arizona homes?",
+      seoTitle: "APS and SRP Home Battery and Demand Response Programs",
       answerHtml: `<p>APS and SRP battery and demand programs all work off the same idea: power costs more during the late-afternoon and evening peak, so anything that lets your home pull less from the grid during those hours saves money. The two big Arizona utilities run different versions of this. Both use <strong>time-of-use</strong> rates and <strong>demand charges</strong> that make peak-hour power expensive, which is what makes a <strong>home battery</strong> pay. You charge the battery from solar or cheap off-peak power, then discharge it during the costly peak window so you buy little or no grid power then. On top of that, <strong>APS</strong> runs a <strong>Storage Rewards</strong> pilot that pays you to let it pull from your battery during grid events. <strong>SRP</strong>, which sets its own rates as a public power provider, rewards the same off-peak shift through its demand and time-of-use plans. The U.S. Department of Energy calls this whole approach <strong>demand flexibility</strong>, the ability of a building to reduce or shift electricity use when the grid is stressed.</p>
 <p>Here is how time-of-use and demand rates work, how a battery earns its keep against them, what the APS Storage Rewards pilot pays, and how APS and SRP differ.</p>
 <h2>Time-of-use and demand rates: why peak hours cost more</h2>
@@ -941,6 +943,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "foundation-design-for-expansive-soil-arizona",
       question: "How do builders design foundations for expansive soil in Arizona?",
+      seoTitle: "Foundation Design for Expansive Soil in Arizona",
       answerHtml: `<p>Builders in Arizona design foundations for expansive soil by testing the clay first, then engineering the foundation to match how much that specific clay moves. The process starts with a <strong>geotechnical report</strong>, a soil study that measures swell potential. From there, the engineer picks a system that stays stiff as the ground heaves and shrinks, usually a <strong>post-tension slab</strong>, a stiffened slab with deep beams, or <strong>piers</strong> drilled to stable soil. Good site drainage is part of the design too, because the whole problem starts with water reaching the clay. The goal is a foundation that stays flat while the soil under it does not.</p>
 <p>Below is how the testing works, what the building code requires, the foundation types builders use, and the drainage details that make any of them last.</p>
 <h2>It starts with a soil test, not a slab choice</h2>
@@ -1084,6 +1087,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-you-cool-a-casita-or-guest-suite-separately-from-the-main-house-in-arizona",
       question: "How do you cool a casita or guest suite separately from the main house in Arizona?",
+      seoTitle: "Cooling a Casita Separately From the Main House in AZ",
       answerHtml: `<p>There are two clean ways to cool a <strong>casita</strong> or guest suite on its own in Arizona: give it a dedicated <strong>ductless mini-split</strong> system, or add it as a separate <strong>zone</strong> on the main home's HVAC. For a detached casita, a mini-split almost always wins. It gives the guest space its own thermostat, runs only when someone is staying there, and skips the long, leaky duct runs that bleed cooling into a 130-degree attic on the way from the main house. For an attached casita that shares a wall, a separate zone or its own small system can both work, depending on the layout.</p>
 <p>The goal is the same either way: cool the guest space independently so you are not air conditioning an empty room all summer, and so a guest can set their own temperature without touching the main house. Below is how each option works, which fits a detached versus attached suite, and the desert details that decide it. For the broader system choice, see our guide on <a href="/faq/what-hvac-system-is-best-for-an-arizona-custom-home">the best HVAC system for an Arizona custom home</a>.</p>
 <h2>Option 1: a dedicated ductless mini-split</h2>
@@ -1930,6 +1934,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "modular-vs-stick-built-vs-custom-home-arizona",
       question: "Modular vs stick-built vs custom home: what's the difference in Arizona?",
+      seoTitle: "Modular vs Stick-Built vs Custom Homes in Arizona",
       answerHtml: `<p>The difference comes down to two separate questions: how the home is built, and how it is designed. <strong>Stick-built</strong> and <strong>modular</strong> describe the build method. A stick-built home is framed piece by piece on your lot. A modular home is built as finished sections in a factory, trucked to the site, and set on a permanent foundation. <strong>Custom</strong> is not a build method at all. It describes design, a one-of-a-kind home drawn for you rather than picked from a fixed catalog. That is why the three are easy to confuse: you can have a custom stick-built home or a custom modular home. The build method and the design level are different choices.</p>
 <p>The key thing to know in Arizona: both stick-built and modular homes meet the same building code, the <strong>International Residential Code (IRC)</strong>, both count as real property, and both qualify for normal home mortgages. A modular home is not a mobile home. This page explains each term and how the differences play out for code, quality, financing, and appraisal here.</p>
 <h2>What each term actually means</h2>
@@ -1972,6 +1977,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "move-in-ready-vs-building-custom-arizona",
       question: "Move-in ready home vs building custom: which is right for me?",
+      seoTitle: "Move-In Ready vs Building Custom in Arizona",
       answerHtml: `<p>Speed versus control is the real trade here. A <strong>move-in ready home</strong> fits you if you value a price you know up front and a house you can walk through before you commit. A <strong>custom home</strong> fits you if you want control over the lot, the layout, and every finish, and you can wait the roughly <strong>10 to 16 months</strong> a Phoenix-metro custom build takes from design to final inspection. Neither is better in general. The right answer depends on your timeline, how specific your vision is, and whether you already have a lot.</p>
 <p>A move-in ready home is a finished house, usually a <a href="/spec-homes">spec home</a> the builder built before finding a buyer, that you can close on and occupy in weeks. Building custom means designing and constructing a home from scratch. Here is how to decide between them, factor by factor.</p>
 <h2>Speed: weeks versus about a year</h2>
@@ -2314,6 +2320,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "tile-vs-foam-vs-shingle-roofing-for-an-arizona-home",
       question: "Tile vs foam vs shingle roofing: which is best for an Arizona home?",
+      seoTitle: "Tile vs Foam vs Shingle Roofing for an Arizona Home",
       answerHtml: `<p>Three roofing materials dominate Arizona rooflines, and each handles the desert sun differently. <strong>Concrete or clay tile</strong> reflects a large share of the sun's heat, lasts 40 to 50 years, and does not break down under constant ultraviolet (UV) light the way cheaper materials do, which makes it the default choice for most custom builds. <strong>Spray-foam roofing</strong>, a seamless coat of sprayed polyurethane foam, is the better pick for flat or low-slope roof sections common on modern desert designs. <strong>Asphalt shingles</strong> cost the least to install, but they bake out fastest under Phoenix sun and often need replacing in 15 to 20 years. The right choice depends on your roof slope, your budget, and how long you plan to keep the home.</p>
 <p>Below is how each material handles desert heat, what it costs over its life, how reflective it is, and where the building code draws the line on each.</p>
 <h2>Tile is the default for sloped Arizona roofs</h2>
@@ -2865,6 +2872,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-smart-electrical-panel-and-is-it-worth-it-in-a-custom-home",
       question: "What is a smart electrical panel, and is it worth it in a custom home?",
+      seoTitle: "Smart Electrical Panels: Worth It in a Custom Home?",
       answerHtml: `<p>A normal breaker box just distributes power and stops there. A <strong>smart electrical panel</strong> adds software and an app on top, so it monitors and controls every circuit in your home: it measures how much electricity each circuit uses in real time, lets you turn circuits on and off from your phone, and can automatically reduce or shut off chosen loads to keep the home inside its service capacity. In a custom home that adds <strong>EV charging</strong>, <strong>solar</strong>, and a <strong>battery</strong>, it is often worth the cost, because that load control can let a 200-amp service carry loads that would otherwise force an expensive 400-amp upgrade.</p>
 <p>Here is how a smart panel works, the real benefits in a desert custom home, and how to decide if it earns its place in your build.</p>
 <h2>What a smart electrical panel actually does</h2>
@@ -3049,6 +3057,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-size-electrical-service-does-a-custom-home-need-in-arizona",
       question: "What size electrical service does a custom home need in Arizona?",
+      seoTitle: "Electrical Service Size for an Arizona Custom Home",
       answerHtml: `<p>A <strong>200-amp electrical service</strong> is the standard size builders run for a typical new home in the Phoenix and Scottsdale metro, and it covers most Arizona custom homes without issue. A large all-electric home is a different story. Once you stack an EV charger, a sauna, a car lift, a pool, and a big multi-zone air conditioning system onto one panel, the calculated demand often pushes you to a <strong>400-amp service</strong>. The size is not decided by square footage or by a rule of thumb. It is decided by a <strong>load calculation</strong> run under <strong>NEC Article 220</strong>, which adds up every electrical load in your specific house and tells your electrician the real number.</p>
 <p>Here is how the calculation works, what pushes a desert home from 200 amps to 400, and why getting this right before drywall saves you a five-figure fix later.</p>
 <h2>200 amps is the standard, 400 is for big all-electric homes</h2>
@@ -3752,6 +3761,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-builders-handle-warranty-callbacks-and-the-one-year-walkthrough",
       question: "How do builders handle warranty callbacks and the one-year walkthrough?",
+      seoTitle: "Builder Warranty Callbacks and the One-Year Walkthrough",
       answerHtml: `<p>Most builders run callbacks through a written claim process: you submit the issue, the builder confirms it is covered, and they schedule the fix. That claim, and the builder's visit to resolve it, is what the industry calls a <strong>warranty callback</strong>. Urgent problems that threaten safety or the home, like an active leak or a failed AC in summer, get an emergency response. Minor cosmetic items are usually <strong>batched</strong> into a single scheduled trip so a crew makes one visit instead of ten. Near the end of your first year, many builders also run a <strong>builder-initiated walkthrough</strong> to catch every covered item before the broad one-year warranty expires. The whole system runs on writing things down, because a documented claim is one that gets fixed and tracked.</p>
 <p>This page covers it from the builder's side: how callbacks get logged and prioritized, what the year-end walkthrough does, and what Arizona law gives you if a builder stops answering. For your own first-year checklist, see <a href="/faq/what-should-i-do-in-the-first-year-in-a-new-custom-home">what to do in the first year in a new custom home</a>.</p>
 <h2>How a warranty callback actually works</h2>
@@ -3798,6 +3808,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-i-check-a-custom-home-builders-references-and-past-work",
       question: "How do I check a custom home builder's references and past work?",
+      seoTitle: "How to Check a Custom Home Builder's References",
       answerHtml: `<p>Check a custom home builder's references and past work in three steps: get a list of past clients and call them with specific questions, visit two or three of the builder's finished homes in person, and look up the builder's complaint history with the <strong>Arizona Registrar of Contractors (ROC)</strong> before you sign. The ROC tells consumers directly to "request a list of references and check them," so this is not optional homework, it is the step that separates a builder who delivers from one who looks good in a brochure. The goal is to talk to people who already lived through a build with this exact company.</p>
 <h2>Get the reference list and actually call it</h2>
 <p>A real custom builder hands over a reference list without flinching, so the first test is whether they give you one at all. Ask for the names and numbers of <strong>three to five recent clients</strong>, ideally on homes similar to yours in size and price. A builder who stalls, gives only one name, or offers references but no contact details is telling you something. The ROC's own consumer guidance says to "request a list of references and check them," and the second half of that sentence is the part people skip.</p>
@@ -5210,6 +5221,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-punch-list-and-final-walkthrough",
       question: "What is a punch list and final walkthrough in a new home build?",
+      seoTitle: "Punch List and Final Walkthrough on a New Home",
       answerHtml: `<p>Before you close on a new home and take the keys, two steps stand between you and whatever the builder left unfinished or did wrong. The <strong>final walkthrough</strong> is the walk you and your builder take through the completed home, room by room, to find anything that is missing, broken, or not built to spec. The punch list is the written record of every item you find, the list the builder agrees to fix before closing. Done well, they catch the small flaws and the real defects while the builder is still standing right there and still legally responsible.</p>
 <p>This is the moment you have the most pull. Once you close and move in, fixing things becomes a warranty claim instead of a checklist item. A careful walkthrough and a complete, written punch list are the cheapest insurance you have on a build that may cost several hundred thousand dollars.</p>
 <h2>What a punch list is</h2>
@@ -5591,6 +5603,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "custom-home-builder-vs-general-contractor",
       question: "What's the difference between a custom home builder and a general contractor?",
+      seoTitle: "Custom Home Builder vs General Contractor",
       answerHtml: `<p>Both hold the same state license, so the label on the business card will not tell you much. The <strong>B</strong> license, Arizona's "general residential contracting" classification under A.R.S. 32-1102, covers a <strong>general contractor</strong>, the licensed pro who manages a construction project from start to finish, pulling permits, hiring and scheduling subcontractors, ordering materials, and answering to the building department. It also covers a <strong>custom home builder</strong>, who is a general contractor too, but one who focuses on building unique homes designed for a single owner and usually adds services a plain contractor does not, like design help, lot evaluation, and guidance on finishes. So the real difference is not the license. It is the scope, the focus, and how the company is set up to work with you.</p>
 <h2>What a general contractor actually does</h2>
 <p>A general contractor runs the build. Arizona law in A.R.S. 32-1101 defines a <strong>contractor</strong> as anyone who, for pay, "undertakes to or offers to undertake to" construct, alter, repair, or improve a building or structure. In plain terms, the general contractor is the person legally responsible for getting the job built to code.</p>
@@ -5843,6 +5856,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "can-i-use-my-land-equity-as-the-down-payment-on-a-construction-loan",
       question: "Can I use my land equity as the down payment on a construction loan in Arizona?",
+      seoTitle: "Land Equity as a Construction Loan Down Payment in AZ",
       answerHtml: `<p>If you own the lot, most lenders let the equity in it stand in for some or all of the cash down payment, and many Arizona builders structure deals exactly that way. <strong>Land equity</strong> is the appraised value of your lot minus anything you still owe on it. Owning the lot <strong>free and clear</strong> gives you the most equity to work with. A lot with a loan still on it counts only the part you have paid off. The lender sets the value with an <strong>appraisal</strong>, not the price you paid, so a lot that has risen in value can deliver more down payment than you expected. This is one of the biggest reasons Arizona buyers acquire their land before they build.</p>
 <p>Below is how land equity becomes a down payment, how the lender values it, the difference between a free-and-clear and a financed lot, and where this approach falls short.</p>
 <h2>How land equity counts as your down payment</h2>
@@ -5970,6 +5984,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-need-homeowners-insurance-during-construction-arizona",
       question: "Do I need homeowners insurance during construction in Arizona?",
+      seoTitle: "Homeowners Insurance During Construction in Arizona",
       answerHtml: `<p>The short answer is no, not a homeowners policy. While your Arizona home is under construction you need <strong>builders risk insurance</strong> instead. A homeowners policy is built to cover a finished, occupied house. It is not designed for a job site with no doors, open framing, and stacks of materials. <strong>Builders risk insurance</strong>, also called course of construction insurance, is the policy for that phase. It covers the structure as it goes up and the materials on your lot. When the home is done and you take occupancy, you switch to a <strong>homeowners policy</strong> that covers the finished house. Your lender requires coverage the whole way through, so the handoff has to be clean, with no gap between the two.</p>
 <p>Think of it as a relay. Builders risk runs the construction leg. Homeowners runs from move-in forward. The baton passes at the finish line, which on an Arizona build is usually the <strong>certificate of occupancy</strong> and your move-in. Skipping the first leg, or letting either policy lapse, is the mistake that leaves a costly loss uncovered.</p>
 <h2>Why a homeowners policy does not fit during the build</h2>
@@ -6149,6 +6164,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "single-story-vs-two-story-custom-home-cost-in-arizona",
       question: "Does a single-story or two-story custom home cost more in Arizona?",
+      seoTitle: "Single-Story vs Two-Story Custom Home Cost in Arizona",
       answerHtml: `<p>Geometry, not finishes, is why stacking a second floor almost always beats a single level on cost. Stacking the second floor on top of the first cuts the <strong>foundation footprint and the roof area roughly in half</strong> for the same square footage, so a <strong>two-story custom home usually costs less per square foot</strong> than a single-story home of the same total size in Arizona. A single-story home puts everything on one slab and under one roof, so it carries the most of both per square foot. Foundation and roof are big-ticket shell items, so multiplying them across one level is what makes a sprawling single-story cost more per foot to build. The catch is that a two-story home adds stairs, more complex framing, and often zoned cooling, which claw back part of the savings.</p>
 <p>This page is about the cost tradeoff alone. For the comfort, lot-fit, view, and aging-in-place side of the decision, see <a href="/faq/single-story-vs-two-story-home-in-arizona">single-story vs two-story custom home in Arizona</a>. For the full cost picture, see <a href="/faq/what-drives-the-cost-of-building-a-custom-home-in-arizona">what drives the cost of building a custom home in Arizona</a>.</p>
 <h2>Why two-story wins on cost per square foot</h2>
@@ -6192,6 +6208,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "does-adding-a-casita-or-addition-raise-my-property-taxes-in-arizona",
       question: "Does adding a casita or addition raise my property taxes in Arizona?",
+      seoTitle: "Do a Casita or Addition Raise Arizona Property Taxes?",
       answerHtml: `<p>Adding a <strong>casita</strong> or a room <strong>addition</strong> in Arizona does raise your property taxes, because the assessor treats finished new square footage as <strong>new construction</strong>. Two things happen. First, the assessor adds the new structure's value to your <strong>Full Cash Value</strong>. Second, that new construction triggers a <strong>Rule B reset</strong> of your <strong>Limited Property Value (LPV)</strong>, the figure your taxes are actually calculated on, under A.R.S. 42-13302. The good news is that the increase is tied to the value you added, not a re-rating of your entire home, and it only kicks in when the new work is large enough to clear the assessor's reset threshold.</p>
 <p>A casita is a small detached second home. An addition is new space attached to the existing house. Either one is a physical change to your property, so the everyday <strong>5% cap</strong> on annual LPV growth does not protect the new value the first year. Below is how the assessor handles the added square footage, how the reset is calculated, and how to estimate the bump before you build.</p>
 <h2>A casita or addition is new construction to the assessor</h2>
@@ -8186,6 +8203,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-credit-score-and-down-payment-do-you-need-for-a-construction-loan-in-arizona",
       question: "What credit score and down payment do you need for a construction loan in Arizona?",
+      seoTitle: "Construction Loan Credit Score and Down Payment in AZ",
       answerHtml: `<p>Financing a house that does not exist yet is riskier for a lender than financing one they can walk through, and Arizona's construction loans price that risk in: <strong>20 to 25 percent down</strong> and a credit score around <strong>680</strong> for a typical conventional loan, both higher than a normal home purchase. There is no single legal cutoff. Each lender sets its own minimums, called <strong>overlays</strong>, so the same file can get a "no" at one bank and a "yes" at another. Government-backed programs lower both bars: <strong>FHA</strong> allows a down payment as low as 3.5 percent, and <strong>VA</strong> construction loans can require <strong>zero down</strong> for eligible Veterans. Rates and requirements change often, so confirm your exact numbers with an Arizona-licensed lender.</p>
 <p>Below are the real down payment and credit ranges, how land equity can cover your down payment, and how FHA, VA, and USDA change the math.</p>
 <h2>How much you need to put down</h2>
@@ -8232,6 +8250,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-credit-score-do-i-need-for-a-construction-loan-in-arizona",
       question: "What credit score do I need for a construction loan in Arizona?",
+      seoTitle: "Credit Score Needed for a Construction Loan in Arizona",
       answerHtml: `<p>There is no fixed credit score that guarantees a construction loan in Arizona, but most lenders want a score in the <strong>upper-600s to lower-700s</strong>, and many set their internal floor right around <strong>680</strong>. That is higher than a typical home purchase, because a half-built house is risky collateral. No law sets the number. Each lender sets its own minimum, called an <strong>overlay</strong>, so the score that gets a "no" at one bank can get a "yes" at another. Government-backed programs through <strong>FHA, VA, and USDA</strong> usually allow lower scores than a conventional construction loan. Across the board, a higher score does two things: it gets you approved, and it lowers your interest rate.</p>
 <p>Here is what your score actually controls, the real ranges Arizona lenders use, and how to push a borderline score over the line before you apply.</p>
 <h2>What a credit score is and why construction lenders set the bar high</h2>
@@ -8279,6 +8298,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-drives-the-cost-of-building-a-custom-home-in-arizona",
       question: "What factors drive the cost of building a custom home in Arizona?",
+      seoTitle: "What Drives Custom Home Building Costs in Arizona",
       answerHtml: `<p>The <strong>NAHB</strong> 2024 construction survey found hard construction runs about <strong>64% of a home's price</strong>, and within that, interior finishes are the single largest stage at roughly <strong>24%</strong>. That data points to the real drivers behind an Arizona custom-home budget: <strong>square footage, finish level, the lot and its site work, design complexity, the local climate and energy code, and labor and material prices.</strong> Finishes and lot conditions cause the biggest swings, often a six-figure difference between two homes of the same size. The rest of your budget goes to the lot, design, permits, and the builder's overhead.</p>
 <p>Understanding these drivers lets you control your budget instead of being surprised by it. Here is each one, ranked by how much it moves the number, with the Arizona-specific reality baked in.</p>
 <h2>Finish level: the biggest controllable cost</h2>
@@ -8415,6 +8435,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-builder-allowance-and-what-happens-if-you-go-over",
       question: "What is a builder allowance and what happens if you go over it?",
+      seoTitle: "Builder Allowances and What Happens If You Go Over",
       answerHtml: `<p>Flooring, cabinets, countertops, lighting, and appliances all get picked well after the contract is signed, so your builder writes in a <strong>builder allowance</strong>, a fixed dollar budget placeholder for each item you have not chosen yet. When you finally choose the real product and it costs <strong>more</strong> than the allowance, you pay the difference, called an <strong>overage</strong>, usually billed through a <strong>change order</strong>. When your choice costs <strong>less</strong>, you may get a credit back, depending on how the contract is written. Allowances let a builder give you a real contract price before you have made every single finish decision.</p>
 <p>Allowances are normal on custom and semi-custom homes. The risk is that a stack of low allowances can make a bid look cheap, then balloon when you make real selections. Knowing how they work, and how overages get billed, is how you keep your final cost close to your contract price.</p>
 <h2>What a builder allowance actually is</h2>
@@ -8640,6 +8661,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-lot-loan-or-land-loan-and-how-is-it-different-from-a-construction-loan-in-arizona",
       question: "What is a lot loan or land loan, and how is it different from a construction loan in Arizona?",
+      seoTitle: "Lot Loan vs Construction Loan in Arizona",
       answerHtml: `<p>The dirt and the build are two different halves of the same project, and each has its own loan. A <strong>lot loan</strong>, also called a <strong>land loan</strong>, finances buying a piece of land by itself, with no house attached yet, while a <strong>construction loan</strong> finances building the home. They are two different products with different terms, down payments, and risk profiles, and you can use them at different times. Many Arizona buyers take a land loan first to lock down a lot in Rio Verde, Cave Creek, or the desert near Casa Grande, then come back later with a construction loan once their plans and budget are ready. Others combine both into one loan. Rates and terms change often, so confirm the current numbers with your lender.</p>
 <p>Below is what a lot loan is, how it differs from a construction loan, how the two work together, and when each one fits an Arizona build.</p>
 <h2>What a lot loan or land loan actually is</h2>
@@ -9966,6 +9988,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-you-design-indoor-outdoor-living-flow-for-an-arizona-custom-home",
       question: "How do you design indoor-outdoor living flow for an Arizona custom home?",
+      seoTitle: "Indoor-Outdoor Living Design for an Arizona Custom Home",
       answerHtml: `<p>The signature move is a <strong>pocket or sliding glass wall</strong> that opens an entire wall to the outdoors, so the inside and outside become one space. Connect the great room to a covered patio through that wide glass opening, match the floor levels and the flooring inside and out, and orient the patio away from the harsh west sun to design real <strong>indoor-outdoor living flow</strong>. Add deep shade over the opening, a continuous ceiling line from inside to out, and a level threshold, and the patio reads as another room rather than a slab you step down to.</p>
 <p>This page is about the architectural connection, the opening, the transition, and the orientation that make inside and outside flow. For what to put in the yard itself, the pool, misting, fire features, and landscaping, see <a href="/faq/what-should-i-include-in-an-arizona-backyard-for-indoor-outdoor-living">what to include in an Arizona backyard for indoor-outdoor living</a>. Below is how to design the opening, the flush transition, the orientation and shade, and the airflow that ties the whole thing together.</p>
 <h2>The opening: glass walls and the pass-through</h2>
@@ -11062,6 +11085,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-great-room-and-how-do-you-design-one-in-a-custom-home",
       question: "What is a great room and how do you design one in a custom home?",
+      seoTitle: "What Is a Great Room? Designing One in a Custom Home",
       answerHtml: `<p>Instead of a small separate living room, a closed formal dining room, and a walled-off kitchen, the <strong>great room</strong> combines all three into one connected space where a family lives, cooks, eats, and gathers together, usually under a tall ceiling. In Arizona custom homes the great room is almost always the heart of the house, the room that opens to the covered patio and the desert view through a wall of glass.</p>
 <p>Designing a good great room is about proportion and control. A space this big can feel grand or cavernous, comfortable or loud, cool or hard to cool, depending on a handful of decisions. Below is what a great room is, how to set its ceiling and proportions, how to handle the glass and patio connection, and how to keep it quiet and comfortable in the heat.</p>
 <h2>What a great room is and why it anchors the home</h2>
@@ -11386,6 +11410,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-santa-barbara-or-spanish-colonial-style-custom-home-in-arizona",
       question: "What is a Santa Barbara or Spanish Colonial style custom home in Arizona?",
+      seoTitle: "Santa Barbara and Spanish Colonial Homes in Arizona",
       answerHtml: `<p>Picture smooth light stucco walls, low-pitched red clay tile roofs, arched openings, wrought iron, and a shaded courtyard at the center of the plan. That combination is what builders mean by <strong>Santa Barbara</strong> or <strong>Spanish Colonial Revival</strong> style. The style copies the Spanish missions of California and the Southwest. The U.S. National Park Service describes the related Mission Revival look by its "large flat stucco surfaces," "arched doorways," and "gable and hip roofs" that "were typically sheathed with red clay tile." Santa Barbara style is the refined, residential version of that mission look, named for the California city where it was perfected. In Arizona it reads as warm, romantic, and timeless.</p>
 <p>This page covers what defines the style, how it handles the desert sun, where it shows up in the metro, the cost to build it, and one important HOA wrinkle: some Arizona communities ban the classic red tile roof. For the related Italian look, see <a href="/faq/what-is-a-tuscan-or-mediterranean-style-custom-home-in-arizona">what is a Tuscan or Mediterranean style custom home in Arizona</a>.</p>
 <h2>What defines a Santa Barbara or Spanish Colonial home</h2>
@@ -11567,6 +11592,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-tuscan-or-mediterranean-style-custom-home-in-arizona",
       question: "What is a Tuscan or Mediterranean style custom home in Arizona?",
+      seoTitle: "Tuscan and Mediterranean Style Custom Homes in Arizona",
       answerHtml: `<p>Warm earth-tone stucco walls, low-pitched clay tile roofs, arched openings, stone accents, and heavy timber details all trace back to the villas of Italy and Spain, which is exactly what a <strong>Tuscan</strong> or <strong>Mediterranean</strong> style custom home is built to copy. It is the romantic, old-world look that was Arizona's leading luxury style through the 2000s and into the 2010s. The U.S. National Park Service describes the related Mediterranean Revival style as "inspired by the design of Italian Renaissance palaces," built with a "simple stucco exterior" and the "grand but refined look of 16th-century palaces." Tuscan style is the rustic, country-villa version of that idea, and Mediterranean is the broader family it belongs to.</p>
 <p>This page covers the style's defining features, how it handles the desert sun, where it appears in the metro, what it costs, and how it fares in HOA design review. Because it overlaps heavily with Spanish Colonial, it also explains the difference. For that close cousin, see <a href="/faq/what-is-a-santa-barbara-or-spanish-colonial-style-custom-home-in-arizona">what is a Santa Barbara or Spanish Colonial style custom home in Arizona</a>.</p>
 <h2>What defines a Tuscan or Mediterranean home</h2>
@@ -11755,6 +11781,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-organic-architecture-or-frank-lloyd-wright-prairie-style-in-arizona",
       question: "What is organic architecture or Frank Lloyd Wright Prairie style in Arizona?",
+      seoTitle: "Organic Architecture and Prairie Style Homes in Arizona",
       answerHtml: `<p><strong>Organic architecture</strong> is the idea that a home should belong to its site, growing out of the land rather than being dropped onto it. <strong>Frank Lloyd Wright</strong> made the idea famous, and his <strong>Prairie style</strong> was its first great expression: long, low horizontal lines, deep overhanging eaves, bands of windows, and a strong central hearth, all hugging the ground. Wright then proved the idea could work in the harshest desert at <strong>Taliesin West</strong>, his winter home and studio near Scottsdale, which the Frank Lloyd Wright Foundation notes he established "in 1937" and built largely of "desert masonry": "local rock set in wooden forms and bound with cement and desert sand." Taliesin West is now a UNESCO World Heritage site, and it remains the touchstone for desert organic design in Arizona.</p>
 <p>This page covers the principles of organic and Prairie architecture, how they translate to the Arizona desert, where the influence shows up in the metro, what such a home costs, and how it fares in HOA design review. The style is the philosophical root of today's desert contemporary, so it also links there. For that descendant, see <a href="/faq/what-is-desert-contemporary-architecture-and-is-it-right-for-arizona">what is desert contemporary architecture and is it right for Arizona</a>.</p>
 <h2>What organic and Prairie architecture mean</h2>
@@ -11979,6 +12006,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "can-an-hoa-stop-me-from-putting-solar-on-my-house-in-arizona",
       question: "Can an HOA stop me from putting solar on my house in Arizona?",
+      seoTitle: "Can an Arizona HOA Stop You From Adding Solar?",
       answerHtml: `<p>State law settles this directly. <strong>A.R.S. 33-1816</strong> says that "notwithstanding any provision in the community documents, an association shall not prohibit the installation or use of a solar energy device." That word "notwithstanding" matters: it means the law overrides anything in your <strong>CC&amp;Rs</strong> (covenants, conditions, and restrictions) or HOA rules that tries to ban solar. The HOA can still adopt <strong>reasonable placement rules</strong>, but the same statute says those rules cannot prevent the install, impair how the device works, or drive up its cost or hurt its efficiency. So a flat ban is off the table, and the HOA is limited to minor placement requests.</p>
 <p>Here is exactly what the law says, what an HOA can and cannot do, and how to handle an HOA that pushes back.</p>
 <h2>What Arizona law actually says</h2>
@@ -12317,6 +12345,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-i-know-if-my-lot-is-in-the-city-or-unincorporated-county-arizona",
       question: "How do I know if my lot is in a city or unincorporated county in Arizona?",
+      seoTitle: "Is My Arizona Lot in a City or Unincorporated County?",
       answerHtml: `<p>This one fact decides which building codes apply, which office issues your permit, and whether you can even use septic and a well, so settle it before you draw a plan or write an offer. The fastest way is to pull up your parcel on the <strong>county assessor's map</strong> and read the jurisdiction it lists. If a city or town name shows up, your lot is inside that city's limits and the city governs your build. If the record reads <strong>unincorporated</strong> or names only the county, the county governs. In Maricopa County you can confirm this in two places: the Assessor's parcel viewer and the County's <strong>PlanNet</strong> zoning map, both reachable from the County's Interactive Parcel Maps page.</p>
 <h2>Why this question comes before everything else</h2>
 <p>Settle jurisdiction first because it sets every rule that follows. Arizona has <strong>no statewide building code</strong>. Each city, town, and county adopts its own code edition and runs its own permit office, so the agency that governs your lot decides the code year you build to, the permit process, the inspections, the setbacks, and whether you are even allowed to use a septic system. A lot one mile outside Scottsdale's city limits is not "basically Scottsdale." It is unincorporated Maricopa County, and the County's rules apply, not the city's. It is the first of seven checks in <a href="/faq/how-to-find-out-if-you-can-build-on-a-lot-in-arizona">finding out whether you can build on a lot in Arizona</a>.</p>
@@ -12402,6 +12431,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-does-hoa-design-review-affect-building-a-custom-home",
       question: "How does HOA architectural review affect building a custom home?",
+      seoTitle: "How HOA Design Review Affects a Custom Home Build",
       answerHtml: `<p>Before you can build in an Arizona <strong>planned community</strong>, a committee inside your homeowners association must approve your custom home's plans through <strong>HOA architectural review</strong>, also called <strong>design review</strong>, separate from and in addition to your city or county building permit. <strong>A.R.S. 33-1817</strong> sets out how this works: the association holds a <strong>final design approval meeting</strong>, can hold a <strong>security deposit</strong> in a trust account, and must run <strong>at least two on-site formal reviews</strong> during construction. The review checks your plans against the community's recorded rules, called <strong>CC&amp;Rs</strong> (covenants, conditions, and restrictions), and its design guidelines. It can add weeks to your schedule and rule out certain materials, colors, heights, or footprints.</p>
 <p>Here is what design review is, the Arizona law that governs it, how the process runs, and how to keep it from stalling your build.</p>
 <h2>What HOA design review is and why it exists</h2>
@@ -13240,6 +13270,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-need-a-grading-or-earthwork-permit-and-swppp-before-i-break-ground-in-arizona",
       question: "Do I need a grading or earthwork permit and a SWPPP before I break ground in Arizona?",
+      seoTitle: "Grading Permits and SWPPP Before You Break Ground in AZ",
       answerHtml: `<p>In Arizona, you often need a <strong>grading or drainage clearance</strong> and a <strong>stormwater SWPPP</strong> before you break ground, and both come due ahead of your building permit's first inspection. The grading side is local: if you cut or fill dirt beyond the limits of the building pad, your city or county usually requires <strong>engineered grading and drainage plans</strong> and a <strong>drainage clearance</strong> tied to your construction permit. The stormwater side is state: if your work will disturb <strong>one acre or more</strong>, the <strong>Arizona Department of Environmental Quality (ADEQ)</strong> requires coverage under the <strong>AZPDES Construction General Permit</strong>, which means writing a <strong>Stormwater Pollution Prevention Plan (SWPPP)</strong> and installing erosion controls before you turn dirt. These are sequencing gates. They control the order your build can start in, not just the paperwork.</p>
 <p>This page is about the <strong>order of operations</strong> on a desert lot. It is a companion to the permit comparison page, which explains how the dust permit and the SWPPP differ. Here the focus is when each earthwork step has to happen.</p>
 <h2>What "breaking ground" actually requires, in order</h2>
@@ -13982,6 +14013,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-often-must-stormwater-swppp-controls-be-inspected-during-an-arizona-build",
       question: "How often must stormwater SWPPP controls be inspected during an Arizona build?",
+      seoTitle: "SWPPP Inspection Frequency on an Arizona Build",
       answerHtml: `<p>During an active build, you must inspect your stormwater controls on <strong>one of two routine schedules</strong>. You pick which one at the start. The schedules come from the Arizona Department of Environmental Quality (ADEQ) <strong>Construction General Permit (CGP)</strong>. Either the site "will be inspected a minimum of once within seven (7) calendar days." Or it "will be inspected a minimum of once within 14-calendar days" plus "within 24-hours of a storm event producing 0.5 inches or more of rain in 24 hours." That is the core rule. The seven-day option is simpler to track. The 14-day option means fewer routine inspections, but you must also inspect after every half-inch storm. These inspections check that the controls in your <strong>Stormwater Pollution Prevention Plan (SWPPP)</strong> still work and that the plan is being followed. The schedule you choose has to be written into the SWPPP.</p>
 <p>This page covers the two routine schedules, the storm-event rule, when you can inspect less often, and how the inspection duty fits the rest of your stormwater permit. It is the operating companion to the front-end SWPPP gate and the back-end permit close-out.</p>
 <h2>The two routine inspection schedules</h2>
@@ -14421,6 +14453,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-drainage-clearance-and-the-maricopa-county-grading-matrix",
       question: "What is a drainage clearance and the Maricopa County grading matrix?",
+      seoTitle: "Maricopa County Drainage Clearance and Grading Matrix",
       answerHtml: `<p>Before Maricopa County issues your construction permit, it wants proof that your lot is graded to move stormwater safely off the home and across the parcel. That confirmation is the <strong>drainage clearance</strong>. The county's <strong>Grading Matrix</strong> is a screening tool. It estimates how much engineered plan detail that clearance will require, based on your lot size, its slope, and how much earth you plan to cut or fill. In plain terms: the drainage clearance is the approval. The Grading Matrix is the tool that tells you how much engineering you need to earn it. Maricopa County says a builder must "obtain a Drainage Clearance in connection with a construction permit," and that "the Drainage Plan Reviewer will use the tool for all new residential permits requiring a drainage clearance." For a custom home on unincorporated county land like <strong>Rio Verde Foothills</strong>, this is one of the first gates your build has to clear.</p>
 <p>This page explains what the drainage clearance is, how the Grading Matrix decides your plan level, and where both fit in the order of getting to the dozer. It is a companion to the broader earthwork-sequencing page, which covers grading permits and the state stormwater SWPPP together.</p>
 <h2>What a drainage clearance actually is</h2>
@@ -14548,6 +14581,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-special-inspection-on-a-custom-home-and-who-pays-for-it",
       question: "What is a special inspection on a custom home, and who pays for it?",
+      seoTitle: "Special Inspections on a Custom Home: Who Pays?",
       answerHtml: `<p>The rules come from <strong>Chapter 17 of the International Building Code (IBC)</strong>, and they define a <strong>special inspection</strong> as added, often full-time, checking of specific high-risk construction by an independent inspector you hire, separate from the routine inspections your city or county building official does. The key point that surprises owners is who pays. Under <strong>IBC Section 1704.2</strong>, "the owner or the owner's authorized agent, other than the contractor, shall employ one or more approved agencies to provide special inspections and tests during construction." So you, the owner, hire and pay the special inspector, not the builder, and not the city. On Arizona custom homes, special inspection most often covers <strong>concrete and post-tension slabs</strong>, structural steel and welding, and some soil and masonry work. It is a real line item and a scheduling step, and it is in addition to, not a replacement for, the city inspections.</p>
 <h2>What a special inspection actually checks</h2>
 <p>A special inspection puts a qualified third party on site to verify the work that, if it fails, is hardest and most dangerous to fix later. The IBC calls these the "types of work" in <strong>Section 1705</strong>, and they are structural and life-safety critical. The special inspector watches the work happen, takes measurements and samples, and documents that it matches the approved engineered plans.</p>
@@ -14592,6 +14626,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-the-azpdes-notice-of-termination-and-final-stabilization-at-the-end-of-a-build",
       question: "What is the AZPDES Notice of Termination and final stabilization at the end of a build?",
+      seoTitle: "AZPDES Notice of Termination and Final Stabilization",
       answerHtml: `<p>Every stormwater permit issued at the start of a build has to be closed at the end, and the filing that does it is the <strong>Notice of Termination (NOT)</strong>. It formally ends your <strong>ADEQ stormwater permit</strong>, but only once your site reaches <strong>final stabilization</strong>. That means the ground you disturbed during construction has been permanently stabilized, so it no longer sheds sediment into runoff, usually through re-established native vegetation or permanent cover like pavement and landscaping. The Arizona Department of Environmental Quality (ADEQ) is direct about the sequence: "Once final stabilization is in place, an NOT can be submitted in myDEQ, terminating stormwater coverage." Until you file an NOT that ADEQ approves, your permit stays active and you keep owing the <strong>annual permit fee</strong>. So the NOT is the back-end bookend of the stormwater permit, the same way the SWPPP and Notice of Intent are the front end.</p>
 <p>This page explains what the NOT is, what final stabilization requires, why an unterminated permit keeps costing you money, and how to close the permit out cleanly. It is the closing companion to the pages on the dust-versus-stormwater permits and the grading sequence.</p>
 <h2>What the Notice of Termination is</h2>
@@ -14887,6 +14922,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "can-i-tear-down-an-existing-house-and-rebuild-on-the-same-lot-in-arizona",
       question: "Can I tear down an existing house and rebuild on the same lot in Arizona?",
+      seoTitle: "Tearing Down a House and Rebuilding on the Lot in AZ",
       answerHtml: `<p>On many older Scottsdale, Arcadia, and Paradise Valley lots this is exactly what makes sense. This is called a <strong>scrape and rebuild</strong>. The land is worth the price, but the house on it is dated, so you remove the old home and start fresh. The work has to run in a set order. You pull a <strong>demolition permit</strong>, disconnect the utilities, complete an <strong>asbestos survey</strong> and file an <strong>ADEQ NESHAP notice</strong> if needed, properly abandon any <strong>well or septic</strong> system, then demolish and move into the new-build permit. Skip a step and the city stops you, so plan all of it before the first wall comes down.</p>
 <h2>The scrape-and-rebuild process, step by step</h2>
 <p>A scrape and rebuild is a sequence, not a single job, and each step gates the next. You cannot start demolition until the earlier steps are signed off. Here is the order it runs in Arizona.</p>
@@ -15312,6 +15348,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-asbestos-abatement-cost-on-an-arizona-teardown-or-remodel",
       question: "How much does asbestos abatement cost on an Arizona teardown?",
+      seoTitle: "Asbestos Abatement Cost on an Arizona Teardown",
       answerHtml: `<p>You will not get a real number here until a survey looks at your specific house, but the ranges are predictable. In 2026, the required <strong>asbestos survey</strong> usually runs a few hundred dollars, and the <strong>abatement</strong> itself ranges from about <strong>$1,500</strong> for a small, contained job to <strong>$15,000 or more</strong> for whole-house removal before a teardown. A federal <strong>NESHAP survey</strong> before demolition and a <strong>licensed abatement contractor</strong> are not optional, they are required by law. Budget a contingency until the survey comes back. Demolition and abatement prices move, so confirm current pricing with a licensed abatement firm before you set the line item.</p>
 <h2>What asbestos abatement actually costs in Arizona</h2>
 <p>Asbestos abatement cost lands across a wide range. It scales with the amount and type of material found, not the size of the house alone. As a 2026 planning guide, a small, isolated removal often runs <strong>$1,500 to $4,000</strong>. That covers a section of old floor tile or pipe wrap. A full teardown survey that finds asbestos throughout the flooring, ceilings, mastic, and insulation can push abatement to <strong>$10,000 to $15,000 or more</strong>. The <strong>survey</strong> that comes first is a separate, smaller cost. It usually runs a few hundred dollars, because it is an inspection and lab analysis, not removal.</p>
@@ -15871,6 +15908,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "does-a-well-or-hauled-water-affect-a-rio-verde-foothills-property-value-and-financing",
       question: "Does a well or hauled water affect a Rio Verde Foothills property value and financing?",
+      seoTitle: "Rio Verde Foothills Wells and Hauled Water: Value, Loans",
       answerHtml: `<p>The swing runs to tens of thousands of dollars. A working <strong>private well</strong> is the strongest position. Most lenders treat a well as a <strong>permanent water source</strong>, so the home finances like any normal rural property, and buyers pay more for it. <strong>Hauled water</strong> stored in a cistern is the weak position. <strong>FHA will not insure a new-construction home</strong> served by hauled water or a cistern, which removes a large slice of buyers and pushes the price down. Cash and certain portfolio loans can still work, but the smaller the buyer pool, the softer the value. On a Rio Verde lot, your water plan is also a finance plan.</p>
 <p>This page explains why lenders treat the two so differently, what FHA actually says, and how the water source shows up in resale value. For the underlying water rules, see <a href="/faq/building-in-rio-verde-foothills-water-rules">building in Rio Verde Foothills with the water rules</a>.</p>
 <h2>Why a well finances better than hauled water</h2>
@@ -16670,6 +16708,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "assured-vs-adequate-water-supply-and-the-100-year-rule",
       question: "What is the difference between assured and adequate water supply, and how does the 100-year rule work?",
+      seoTitle: "Assured vs Adequate Water Supply: The 100-Year Rule",
       answerHtml: `<p><strong>Arizona runs two parallel water-supply programs through the Arizona Department of Water Resources (ADWR): the Assured Water Supply program inside the state's Active Management Areas, and the Adequate Water Supply program outside them. Both ask whether there is a 100-year supply of water, but they have very different teeth, and within the assured program a "designation" and a "certificate" are not the same thing.</strong> Understanding which one applies to a parcel tells you how solid its long-term water really is.</p>
 <h2>Assured versus adequate</h2>
 <ul>
@@ -16984,6 +17023,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "design-build-vs-design-bid-build",
       question: "What is the difference between design-build and design-bid-build, and which is right for a custom home?",
+      seoTitle: "Design-Build vs Design-Bid-Build for a Custom Home",
       answerHtml: `<p><strong>These two delivery methods differ in who is responsible and when. With design-bid-build, you hire a designer or architect to finish the plans, then put those plans out to bid and hire a separate builder to construct them. In design-build, a single team is responsible for both the design and the construction under one contract. Design-build gives you one point of accountability, earlier and more reliable cost feedback, and usually a smoother schedule, which is why it is a popular choice for custom homes.</strong> Neither is universally right; the best fit depends on how much control, cost certainty, and coordination you want.</p>
     <h2>How does design-bid-build work?</h2>
     <p>The traditional, sequential path looks like this:</p>
