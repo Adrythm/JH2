@@ -4516,7 +4516,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-to-file-an-roc-complaint-and-recovery-fund-arizona",
       question: "What can I do if my Arizona builder does bad work (ROC complaint + Recovery Fund)?",
-      seoTitle: "Bad Builder Work in AZ: ROC Complaint Steps",
+      seoTitle: "ROC Complaint and Recovery Fund in Arizona",
       answerHtml: `<p>Arizona gives you a clear, two-step path through the state when a licensed builder's work falls short. First, file a complaint with the <strong>Arizona Registrar of Contractors</strong>, the agency that licenses and disciplines contractors, within <strong>two years</strong> of the close of escrow or move-in on a new home. The agency investigates, can order the builder to fix the work, and can suspend or revoke the license. Second, if the builder still will not make it right, you may claim from the <strong>Residential Contractors' Recovery Fund</strong>, a state fund that pays homeowners up to <strong>$30,000</strong> in actual damages caused by a licensed residential contractor.</p>
 <p>This path exists because Arizona licenses builders for exactly this reason. You do not have to start with an expensive lawsuit. The state has a process built to hold a licensed builder accountable, and a fund to pay you when the builder cannot or will not.</p>
 <h2>Step one: file a complaint with the Registrar of Contractors</h2>
