@@ -34,7 +34,7 @@ export default function Home() {
       <FeaturedProjects />
       <Reviews />
       <HomepageFloorPlans />
-      <CTA phone />
+      <CTA />
     </main>
   );
 }

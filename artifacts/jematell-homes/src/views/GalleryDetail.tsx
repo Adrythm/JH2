@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect, useCallback, lazy, Suspense, Fragment, type ReactNode } from "react";
 import { m, useReducedMotion } from "framer-motion";
-import { X, ChevronLeft, ChevronRight, ArrowLeft } from "lucide-react";
+import { X, ChevronLeft, ChevronRight, ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { GALLERY_BY_SLUG } from "../data/galleryProjects";
 import { locations, locationHref } from "../config/siteConfig";
@@ -30,7 +30,7 @@ function statHref(label: string, value: string): string | undefined {
   return undefined;
 }
 
-const statLinkStyle = { color: "inherit", textDecoration: "underline", textUnderlineOffset: "4px" } as const;
+const statLinkStyle = { color: "inherit", textDecoration: "none" } as const;
 
 /**
  * Many project photos were uploaded with their camera file name as the alt
@@ -238,6 +238,18 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
 
   // Compute the normalised image list up-front (always, to satisfy Rules of Hooks)
   const isCrist = slug === "skinner-custom";
+  const floorPlanId = ({
+    "rio-verde-farmhouse": "3610",
+    "modern-farmhouse": "2997",
+    "cave-creek": "2616",
+    "rio-verde-rv": "2194",
+    "twilight-house": "2616",
+    "desert-retreat": "2086",
+    "mccartney-spec-1849": "1849",
+    "mccartney-spec-1644": "1644",
+    "az-city-custom": "1604",
+    "cozy-comfort": "1644",
+  } as Record<string, string>)[slug];
   const cristImgs = isCrist ? cristImages() : [];
 
   const normalized: NormalizedImage[] = isCrist
@@ -287,7 +299,7 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
         </section>
         <div className="gallery-detail-stats">
           <div className="container">
-            <div className="gallery-detail-stats-layout">
+            <div className="gallery-detail-stats-layout gallery-detail-stats-layout--with-plan">
               <div className="gallery-detail-stats-nav">
                 <Link href="/gallery" className="dt-back gallery-detail-stats-back" data-testid="gallery-detail-back-crist" style={{ marginTop: 0 }}>
                   <ArrowLeft size={14} aria-hidden="true" />
@@ -310,7 +322,12 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
                   <span className="gallery-detail-stat-label">Completed</span>
                 </div>
               </div>
-              <div className="gallery-detail-stats-nav" />
+              <div className="gallery-detail-stats-nav gallery-detail-stats-nav--end">
+                <Link href="/floor-plans/3771" className="dt-back gallery-detail-stats-back" aria-label="View the 3771 floor plan" data-testid="gallery-detail-floor-plan" style={{ marginTop: 0 }}>
+                  Floor Plan
+                  <ArrowRight size={14} aria-hidden="true" />
+                </Link>
+              </div>
             </div>
           </div>
         </div>
@@ -387,7 +404,7 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
           isLocalPath(ogImage) ? (
             <picture className="gallery-detail-hero-picture">
               <source srcSet={webpPath(ogImage)} type="image/webp" />
-              <img src={ogImage} alt="" className="page-hero-bg" loading="eager" />
+              <img src={ogImage} alt="" className="page-hero-bg" loading="eager" style={slug === "cozy-comfort" ? { objectPosition: "center 70%" } : undefined} />
             </picture>
           ) : (
             <img src={ogImage} alt="" className="page-hero-bg" loading="eager" />
@@ -402,7 +419,7 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
       {stats.length > 0 && (
         <div className="gallery-detail-stats">
           <div className="container">
-            <div className="gallery-detail-stats-layout">
+            <div className={`gallery-detail-stats-layout${floorPlanId ? " gallery-detail-stats-layout--with-plan" : ""}`}>
               <div className="gallery-detail-stats-nav">
                 <Link href="/gallery" className="dt-back gallery-detail-stats-back" data-testid="gallery-detail-back" style={{ marginTop: 0 }}>
                   <ArrowLeft size={14} aria-hidden="true" />
@@ -420,7 +437,14 @@ export default function GalleryDetail({ slug, title = "", ogImage, images: rawIm
                   </Fragment>
                 ))}
               </div>
-              <div className="gallery-detail-stats-nav" />
+              <div className="gallery-detail-stats-nav gallery-detail-stats-nav--end">
+                {floorPlanId && (
+                  <Link href={`/floor-plans/${floorPlanId}`} className="dt-back gallery-detail-stats-back" aria-label={`View the ${floorPlanId} floor plan`} data-testid="gallery-detail-floor-plan" style={{ marginTop: 0 }}>
+                    Floor Plan
+                    <ArrowRight size={14} aria-hidden="true" />
+                  </Link>
+                )}
+              </div>
             </div>
           </div>
         </div>

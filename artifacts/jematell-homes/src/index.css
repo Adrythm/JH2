@@ -2057,6 +2057,9 @@ picture {
 .gallery-detail-stats-back {
   margin-top: 0;
 }
+.gallery-detail-stats-nav--end {
+  justify-content: flex-end;
+}
 .gallery-detail-stats-inner {
   display: flex;
   align-items: center;
@@ -2108,6 +2111,20 @@ picture {
   }
   .gallery-detail-stats-nav:last-child {
     display: none;
+  }
+  .gallery-detail-stats-layout--with-plan {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 18px;
+  }
+  .gallery-detail-stats-layout--with-plan .gallery-detail-stats-nav:last-child {
+    display: flex;
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .gallery-detail-stats-layout--with-plan .gallery-detail-stats-inner {
+    grid-column: 1 / -1;
+    grid-row: 2;
   }
   .gallery-detail-stats-back {
     display: inline-flex;
@@ -5538,17 +5555,70 @@ a.dt-source-card:hover { transform: translateY(-2px); }
 
 .spec-coming-intro { max-width: 780px; margin-inline: auto; }
 
+.spec-map-wrap {
+  position: relative;
+  margin-top: clamp(24px, 3vw, 40px);
+}
 .spec-map {
   position: relative;
   z-index: 0;
   height: clamp(320px, 46vh, 480px);
   width: 100%;
-  margin-top: clamp(24px, 3vw, 40px);
   border: 1px solid var(--color-border);
   border-radius: 6px;
   overflow: hidden;
   background: #e8e6e1;
 }
+.spec-map-legend {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 400;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 7px 12px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text);
+  pointer-events: none;
+}
+.spec-map-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.spec-map-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+.spec-map-legend-dot--available { background: #9c5a3c; }
+.spec-map-legend-dot--other { background: #3b617f; }
+.spec-map-legend-dot--sold { background: #525860; }
+.spec-map-popup-status--sold { color: #525860; }
+.spec-map .spec-map-available-tag,
+.spec-map .spec-map-sold-tag {
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 4px;
+  padding: 2px 7px;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+.spec-map .spec-map-available-tag { background: #9c5a3c; }
+.spec-map .spec-map-available-tag::before { border-right-color: #9c5a3c; }
+.spec-map .spec-map-sold-tag { background: #525860; }
+.spec-map .spec-map-sold-tag::before { border-right-color: #525860; }
 .spec-map .leaflet-container { height: 100%; width: 100%; background: #e8e6e1; }
 .spec-map-pin { background: transparent; border: 0; }
 .spec-map-popup { font-size: 14px; line-height: 1.6; }
@@ -5562,6 +5632,10 @@ a.dt-source-card:hover { transform: translateY(-2px); }
   gap: 32px;
   max-width: 860px;
   margin: clamp(32px, 4vw, 48px) auto 0;
+}
+.spec-homes-cards.single {
+  grid-template-columns: 1fr;
+  max-width: 440px;
 }
 @media (max-width: 720px) {
   .spec-homes-cards { grid-template-columns: 1fr; max-width: 460px; }
@@ -6076,6 +6150,22 @@ a.dt-source-card:hover { transform: translateY(-2px); }
 .il-rail-go { margin-top: auto; padding-top: 8px; color: var(--color-accent); }
 .il-rail-go svg { transition: transform 0.25s ease; }
 .il-rail-card:hover .il-rail-go svg { transform: translateX(4px); }
+
+/* FAQ recommendations wrap instead of hiding part of the last card. */
+.faq-detail .il-rail {
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 244px), 1fr));
+  overflow: visible;
+  scroll-snap-type: none;
+}
+.faq-detail .il-rail-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 720px) {
+  .faq-detail .il-rail { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* --- variant: chips ------------------------------------------------------ */
 .il-chips { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -6595,7 +6685,7 @@ a.dt-source-card:hover { transform: translateY(-2px); }
 
 /* 0.01, not 0: elements first-painted at opacity 0 are permanently invisible
    to Chrome's LCP tracker, and `both` fill paints the from-frame during the
-   stagger delays — see the entrance note in transitions.css. */
+   stagger delays — see the entrance note in the transitions below. */
 @keyframes est-rise {
   from {
     opacity: 0.01;
@@ -7389,4 +7479,97 @@ a.dt-source-card:hover { transform: translateY(-2px); }
    next section's top border is suppressed and ours is the single divider. */
 .why-build + section {
   border-top: 0;
+}
+
+/*
+ * Page and content transitions live in the global stylesheet so Next emits
+ * them in the same request, keeping the blocking-stylesheet budget intact.
+ * Cross-route fades only run when navigation opts into View Transitions.
+ */
+::view-transition-old(root) {
+  animation-name: vt-fade-out;
+}
+::view-transition-new(root) {
+  animation-name: vt-fade-in;
+}
+@keyframes vt-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes vt-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Start at 0.01, not 0: Chrome excludes first-paint opacity:0 from LCP. */
+@keyframes rise-in {
+  0% { opacity: 0.01; transform: translateY(24px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.hero-eyebrow,
+.hero-title,
+.hero-subtitle,
+.hero-cta {
+  opacity: 0.01;
+  animation: rise-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.hero-eyebrow  { animation-delay: 0.10s; }
+.hero-title    { animation-delay: 0.25s; animation-duration: 0.8s; }
+.hero-subtitle { animation-delay: 0.55s; }
+.hero-cta      { animation-delay: 0.75s; animation-duration: 0.6s; }
+
+/* On-mount fade. Scroll-triggered reveals use FADE_IN_UP_PROPS instead. */
+@keyframes fade-in-up {
+  from { opacity: 0.01; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in-up {
+  animation: fade-in-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.fade-in-up-delayed {
+  animation: fade-in-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+.nav-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-accent, #3b617f) 20%,
+    var(--color-accent, #3b617f) 60%,
+    transparent 100%
+  );
+  background-size: 40% 100%;
+  background-repeat: no-repeat;
+  animation: nav-slide 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
+}
+@keyframes nav-slide {
+  0% { background-position: -40% 0; }
+  100% { background-position: 140% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+  .hero-eyebrow,
+  .hero-title,
+  .hero-subtitle,
+  .hero-cta,
+  .fade-in-up,
+  .fade-in-up-delayed {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .nav-progress {
+    animation: none;
+    opacity: 0.6;
+  }
 }

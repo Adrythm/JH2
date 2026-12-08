@@ -20,13 +20,26 @@ export interface SpecMapHome {
   href: string;
 }
 
-const PIN_SVG =
+const makePinSvg = (fill: string) =>
   '<svg width="30" height="42" viewBox="0 0 30 42" xmlns="http://www.w3.org/2000/svg">' +
-  '<path d="M15 0C6.7 0 0 6.7 0 15c0 11.25 15 27 15 27s15-15.75 15-27C30 6.7 23.3 0 15 0z" fill="#3b617f"/>' +
+  `<path d="M15 0C6.7 0 0 6.7 0 15c0 11.25 15 27 15 27s15-15.75 15-27C30 6.7 23.3 0 15 0z" fill="${fill}"/>` +
   '<circle cx="15" cy="15" r="5.5" fill="#fff"/></svg>';
 
-export function SpecHomesMap({ homes }: { homes: SpecMapHome[] }) {
+const PIN_SVG = makePinSvg("#3b617f");
+const AVAILABLE_PIN_SVG = makePinSvg("#9c5a3c");
+const SOLD_PIN_SVG = makePinSvg("#525860");
+
+export function SpecHomesMap({
+  homes,
+  ariaLabel = "Map of Jematell Homes spec homes coming soon in Casa Grande, Arizona",
+  testId = "spec-homes-map",
+}: {
+  homes: SpecMapHome[];
+  ariaLabel?: string;
+  testId?: string;
+}) {
   const ref = useRef<HTMLDivElement>(null);
+  const homesKey = homes.map((h) => `${h.lat},${h.lon},${h.status},${h.plan},${h.address}`).join("|");
 
   useEffect(() => {
     let cancelled = false;
@@ -38,8 +51,12 @@ export function SpecHomesMap({ homes }: { homes: SpecMapHome[] }) {
       if (cancelled || !ref.current || !homes.length) return;
 
       map = L.map(ref.current, { scrollWheelZoom: false, attributionControl: true });
-      const bounds = L.latLngBounds(homes.map((h) => [h.lat, h.lon] as [number, number]));
-      map.fitBounds(bounds, { padding: [50, 50], maxZoom: 18 });
+      if (homes.length === 1) {
+        map.setView([homes[0].lat, homes[0].lon], 16);
+      } else {
+        const bounds = L.latLngBounds(homes.map((h) => [h.lat, h.lon] as [number, number]));
+        map.fitBounds(bounds, { padding: [50, 50], maxZoom: 18 });
+      }
 
       const satellite = L.tileLayer(
         "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
@@ -67,6 +84,22 @@ export function SpecHomesMap({ homes }: { homes: SpecMapHome[] }) {
 
       const icon = L.divIcon({
         html: PIN_SVG,
+        className: "spec-map-pin",
+        iconSize: [30, 42],
+        iconAnchor: [15, 42],
+        popupAnchor: [0, -38],
+      });
+
+      const availableIcon = L.divIcon({
+        html: AVAILABLE_PIN_SVG,
+        className: "spec-map-pin",
+        iconSize: [30, 42],
+        iconAnchor: [15, 42],
+        popupAnchor: [0, -38],
+      });
+
+      const soldIcon = L.divIcon({
+        html: SOLD_PIN_SVG,
         className: "spec-map-pin",
         iconSize: [30, 42],
         iconAnchor: [15, 42],
@@ -102,13 +135,32 @@ export function SpecHomesMap({ homes }: { homes: SpecMapHome[] }) {
       }
 
       homes.forEach((h, i) => {
-        L.marker(map.unproject(pts[i], z), { icon, title: `${h.plan} — ${h.address}` })
+        const lower = h.status.toLowerCase();
+        const isAvailable = lower.includes("available");
+        const isSold = lower.includes("sold");
+        const pinIcon = isAvailable ? availableIcon : isSold ? soldIcon : icon;
+        const marker = L.marker(map.unproject(pts[i], z), { icon: pinIcon, title: `${h.plan} — ${h.address}` })
           .addTo(map)
           .bindPopup(
             `<div class="spec-map-popup"><strong>${h.plan}</strong><br/>${h.address}` +
-              `<br/><span class="spec-map-popup-status">${h.status}</span>` +
+              `<br/><span class="spec-map-popup-status${isSold ? " spec-map-popup-status--sold" : ""}">${h.status}</span>` +
               `<br/><a href="${h.href}">View plan &rarr;</a></div>`,
           );
+        if (isAvailable) {
+          marker.bindTooltip("Available Now", {
+            permanent: true,
+            direction: "right",
+            offset: [12, -24],
+            className: "spec-map-available-tag",
+          });
+        } else if (isSold) {
+          marker.bindTooltip("Sold", {
+            permanent: true,
+            direction: "right",
+            offset: [12, -24],
+            className: "spec-map-sold-tag",
+          });
+        }
       });
     })();
 
@@ -116,17 +168,49 @@ export function SpecHomesMap({ homes }: { homes: SpecMapHome[] }) {
       cancelled = true;
       if (map) map.remove();
     };
-    // homes is a stable, page-level constant; the map is built once.
+    // Rebuild map when the homes list or statuses change (including HMR).
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [homesKey]);
+
+  const hasAvailable = homes.some((h) => h.status.toLowerCase().includes("available"));
+  const hasSold = homes.some((h) => h.status.toLowerCase().includes("sold"));
+  const otherStatus = homes.find((h) => {
+    const lower = h.status.toLowerCase();
+    return !lower.includes("available") && !lower.includes("sold");
+  })?.status;
+  const distinctCount = Number(hasAvailable) + Number(hasSold) + Number(Boolean(otherStatus));
 
   return (
-    <div
-      ref={ref}
-      className="spec-map"
-      role="application"
-      aria-label="Map of Jematell Homes spec homes coming soon in Casa Grande, Arizona"
-      data-testid="spec-homes-map"
-    />
+    <div className="spec-map-wrap">
+      <div
+        ref={ref}
+        className="spec-map"
+        role="application"
+        aria-label={ariaLabel}
+        data-testid={testId}
+      />
+      {distinctCount > 1 ? (
+        <div className="spec-map-legend" aria-label="Map legend">
+          {hasAvailable ? (
+            <span className="spec-map-legend-item">
+              <span className="spec-map-legend-dot spec-map-legend-dot--available" aria-hidden="true" />
+              Available Now
+            </span>
+          ) : null}
+          {otherStatus ? (
+            <span className="spec-map-legend-item">
+              <span className="spec-map-legend-dot spec-map-legend-dot--other" aria-hidden="true" />
+              {otherStatus}
+            </span>
+          ) : null}
+          {hasSold ? (
+            <span className="spec-map-legend-item">
+              <span className="spec-map-legend-dot spec-map-legend-dot--sold" aria-hidden="true" />
+              Sold
+            </span>
+          ) : null}
+        </div>
+      ) : null}
+    </div>
   );
 }

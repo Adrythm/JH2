@@ -175,17 +175,6 @@ export default function Financing() {
 
       <section className="dt-section fin-page" style={{ paddingTop: "clamp(24px, 3vw, 40px)" }}>
         <div className="container">
-          <div className="fin-guide fin-guide-intro" data-testid="financing-intro">
-            <h2>Arizona construction loans for a custom home</h2>
-            <p>
-              An Arizona construction loan pays for building a home in stages as the work gets done, and it usually
-              turns into a regular mortgage once the house is finished. The main choices are a one-time-close
-              construction-to-permanent loan, a two-time-close loan, and loans made for owner-builders and for land.
-              Jematell Homes is a builder, not a lender: you can use any construction lender licensed in Arizona, and we
-              coordinate the draws, inspections and closing paperwork with them. Below is how each loan works, what
-              lenders ask for, and how to choose one, with a calculator to estimate your payment.
-            </p>
-          </div>
           <h2 className="fin-h2" style={{ textTransform: "uppercase", textAlign: "center", marginBottom: "clamp(24px, 3vw, 40px)" }}>How construction financing works</h2>
           <div className="fin-steps">
             {steps.map((step, i) => (

@@ -75,7 +75,7 @@ const LAYOUTS: Record<SourceKind, BucketSpec[]> = {
     {
       bucket: "faqs",
       label: "Related questions",
-      kicker: "Scroll for more answers on this topic.",
+      kicker: "More answers on this topic.",
       variant: "carousel",
     },
     { bucket: "references", label: "The rules behind this answer", variant: "cards" },
