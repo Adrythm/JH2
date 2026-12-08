@@ -87,6 +87,18 @@ export function faqPageJsonLd(opts: {
 }
 
 /**
+ * Google's Q&A rich result reads its dates as DateTime: a bare day such as
+ * 2026-11-27 is reported as "Invalid datetime value" and "missing a timezone"
+ * (URL Inspection, 2026-12-08). lastmod.json holds days, so a bare day is
+ * written as the start of that day in Arizona time, which has no daylight
+ * saving and is always UTC-7. A value that already carries a time is kept.
+ */
+function qaDateTime(value?: string): string | undefined {
+  if (!value) return undefined;
+  return /^\d{4}-\d{2}-\d{2}$/.test(value) ? `${value}T00:00:00-07:00` : value;
+}
+
+/**
  * A page that asks and answers exactly one question, which is what every
  * /faq/<slug> page is.
  *
@@ -110,9 +122,11 @@ export function qaPageJsonLd(opts: {
   topic?: string;
 }): object {
   const pageUrl = absoluteUrl(opts.url);
+  const datePublished = qaDateTime(opts.datePublished);
+  const dateModified = qaDateTime(opts.dateModified);
   const dates = {
-    ...(opts.datePublished ? { datePublished: opts.datePublished } : {}),
-    ...(opts.dateModified ? { dateModified: opts.dateModified } : {}),
+    ...(datePublished ? { datePublished } : {}),
+    ...(dateModified ? { dateModified } : {}),
   };
   return {
     "@context": "https://schema.org",
@@ -132,7 +146,7 @@ export function qaPageJsonLd(opts: {
       inLanguage: "en-US",
       answerCount: 1,
       author: { "@id": SITE_URL + "/#organization" },
-      ...(opts.datePublished ? { dateCreated: opts.datePublished } : {}),
+      ...(datePublished ? { dateCreated: datePublished } : {}),
       acceptedAnswer: {
         "@type": "Answer",
         "@id": pageUrl + "#answer",
