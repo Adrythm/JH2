@@ -327,6 +327,7 @@ export function Footer() {
           <nav className="footer-links" aria-label="Footer navigation">
             <Link href="/contact">Contact</Link>
             <Link href="/custom-homes">Custom Homes</Link>
+            <Link href="/luxury-home-builder">Luxury Home Builder</Link>
             <Link href="/where-we-build">Where We Build</Link>
             <Link href="/spec-homes">Spec Homes</Link>
             <Link href="/build-on-your-lot">Build on Your Lot</Link>
