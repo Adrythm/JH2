@@ -463,6 +463,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "attached-vs-detached-garage-for-an-arizona-custom-home",
       question: "Attached vs detached garage: which is better for an Arizona custom home?",
+      seoTitle: "Attached vs Detached Garage for an Arizona Custom Home",
       answerHtml: `<p>For most Arizona custom homes, an <strong>attached garage</strong> is the more convenient and usually cheaper choice, while a <strong>detached garage</strong> buys design freedom and keeps fumes, heat, and noise away from the house. An attached garage shares a wall, a roof section, and utility runs with the home, so you step from the house straight into the garage and the build costs a little less. A detached garage stands on its own, which lets you place it where the lot works best, keep the home's roofline clean, and isolate car exhaust and shop noise. Neither is automatically right. The best choice depends on your lot size, your floor plan, and how you plan to use the garage.</p>
 <p>This page covers the general attached-versus-detached decision for a standard car garage. If you are planning a tall garage for a motorhome, the trade-offs shift, and our guide on <a href="/faq/attached-vs-detached-rv-garage-arizona">attached vs detached RV garages in Arizona</a> covers that case, where detached usually wins on height and fumes. Below is how the two compare on convenience, zoning, fire and air rules, and cost.</p>
 <h2>Convenience, design, and daily use</h2>
@@ -1047,6 +1048,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-large-glass-walls-and-sliding-pocket-doors-perform-in-arizona-heat",
       question: "How do large glass walls and sliding pocket doors perform in Arizona heat?",
+      seoTitle: "Glass Walls and Pocket Doors in Arizona Heat",
       answerHtml: `<p>The open, walls-of-glass look is one of the most requested features in Scottsdale and Paradise Valley custom homes, and it can work in the desert, but only if you specify the glass and the shading correctly. The catch is that glass is the weakest part of a wall for heat. A poorly chosen wall of west-facing glass is the single biggest heat gain in a desert home and will make the room hot no matter how good the air conditioner is. The fix is <strong>low-SHGC, low U-factor, low-E glass</strong>, smart <strong>orientation</strong>, and real <strong>shading</strong>.</p>
 <p>The numbers tell the story. The U.S. Department of Energy reports that "heat gain and heat loss through windows are responsible for 25%-30% of residential heating and cooling energy use." In a glass-heavy home, that share climbs higher. Arizona's energy code knows this, which is why it sets hard limits on how much heat your glass can let in. Below is how the glass performs, what the code requires, and how to make a big glass wall comfortable in July.</p>
 <h2>Why glass is the weak point in a desert wall</h2>
@@ -1344,6 +1346,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-a-backyard-sport-court-or-putting-green-cost-in-arizona",
       question: "How much does a backyard sport court or putting green cost in Arizona?",
+      seoTitle: "Backyard Sport Court and Putting Green Cost in Arizona",
       answerHtml: `<p>Size and surface choice swing these two projects in very different directions. A backyard <strong>sport court</strong> in the Phoenix and Scottsdale metro usually costs about <strong>$20,000 to $75,000 or more</strong> in 2026, and a custom <strong>putting green</strong> typically runs about <strong>$15 to $40 per square foot</strong> installed. So a 500-square-foot green often lands near <strong>$8,000 to $20,000</strong>, while a full multi-sport court runs much higher. These are 2026 planning ranges, not quotes, because surface, base, and labor costs move. The biggest hidden cost for both is the part you cannot see: a properly graded, compacted base that drains and stays flat in Arizona's expansive soils.</p>
 <p>A sport court and a putting green are different projects with one thing in common. A <strong>sport court</strong> is a hard surface, usually a concrete or asphalt slab with a snap-together athletic tile or coating, sized for basketball, pickleball, or multiple sports. A <strong>putting green</strong> is artificial turf laid over a drainage base, contoured with cups and fringe. Both live or die on the base beneath them. Below is what each costs, what drives the price, and the Arizona-specific rules.</p>
 <h2>What a sport court costs in Arizona</h2>
@@ -1426,6 +1429,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-a-home-steam-shower-cost-to-add-in-an-arizona-custom-home",
       question: "How much does a home steam shower cost to add in an Arizona custom home?",
+      seoTitle: "Home Steam Shower Cost in an Arizona Custom Home",
       answerHtml: `<p>The price tag has less to do with the steam head you see than with what is hidden behind the tile. Expect <strong>$4,000 to $12,000</strong> above the cost of a standard tiled shower, with large stone enclosures and high-end controls pushing the number higher. The real cost drivers are the <strong>steam generator</strong> sized to your enclosure, the <strong>vapor-tight waterproofing</strong> that keeps moisture out of the walls and ceiling, a dedicated <strong>240-volt electrical circuit</strong>, and the venting that dries the room after use. Built into the original plan, a steam shower is a manageable upgrade. Added to a finished bath later, it means tearing out tile and opening walls, which costs far more.</p>
 <p>Here is what drives the cost, how the generator gets sized, and how to keep the project on budget in a desert custom build.</p>
 <h2>What drives the cost of a steam shower</h2>
@@ -2831,6 +2835,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-nema-14-50-outlet-and-should-i-install-one-in-an-arizona-garage",
       question: "What is a NEMA 14-50 outlet and should I install one in an Arizona garage?",
+      seoTitle: "NEMA 14-50 Outlet in an Arizona Garage: When to Add One",
       answerHtml: `<p>The name comes from the National Electrical Manufacturers Association (NEMA), which sets the standard plug and outlet shapes for a <strong>four-prong, 240-volt, 50-amp electrical outlet</strong>, the same heavy-duty receptacle long used for electric ranges and for the power pedestals at RV parks. The "14" describes a configuration with two hot wires, a neutral, and a ground, and the "50" means it is rated for 50 amps. That combination delivers far more power than a standard wall outlet, which is why it has become the go-to outlet for charging an electric vehicle, plugging in a large RV, or running a 240-volt welder. For a new Arizona custom home, installing at least one NEMA 14-50 in the garage is usually a smart, low-cost move, because the wiring is cheap during construction and expensive to add later.</p>
 <p>Here is what the outlet does, when an Arizona garage should have one, and how to size and future-proof it.</p>
 <h2>What a NEMA 14-50 outlet actually is</h2>
@@ -3230,6 +3235,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "why-does-my-new-ac-run-constantly-in-the-arizona-summer",
       question: "Why does my new AC run constantly in the Arizona summer (and is that bad)?",
+      seoTitle: "Why a New AC Runs Constantly in the Arizona Summer",
       answerHtml: `<p>Your new air conditioner running almost nonstop in the Arizona summer is usually normal, and in most cases it is exactly what a correctly sized system is supposed to do. A unit sized for the Phoenix metro is engineered to handle a <strong>design temperature near 110 degrees</strong>. On a day that hot, holding your home at 75 means the AC has to run long, steady cycles, often near-continuously through the afternoon peak. That long runtime is how it keeps up and how it pulls humidity out of the air. So constant running is not a sign of failure by itself. It becomes a problem only in two cases: when the home is no longer actually cooling, or when an <strong>oversized</strong> unit is cycling on and off fast instead of running steadily.</p>
 <p>This surprises new homeowners because they expect the AC to click off the way a smaller home's unit might in a milder climate. In Arizona, long runtime is the design, not the defect. Below is why a right-sized system runs so much, when long runtime is healthy, when it signals a real problem, and how to tell the difference. This page is about whether constant running is bad. If your AC genuinely cannot hold the temperature, see our separate guide on <a href="/faq/why-cant-my-new-homes-ac-keep-up-in-the-arizona-summer">why a new AC can't keep up in the Arizona summer</a>.</p>
 <h2>A right-sized AC is built to run long in extreme heat</h2>
@@ -3718,6 +3724,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-have-to-use-an-approved-builder-list-in-a-gated-arizona-community",
       question: "Do I have to use an approved builder list in a gated Arizona community?",
+      seoTitle: "Approved Builder Lists in Gated Arizona Communities",
       answerHtml: `<p>The answer depends on the community, and most do not run a closed list. The common rule is simpler. Your builder must hold a current <strong>Arizona contractor's license</strong> and often post a <strong>bond</strong> before construction starts. <strong>Troon North</strong> in Scottsdale states that "all builders must hold an Arizona contractor's license." <strong>FireRock</strong> in Fountain Hills requires that "all contractors shall be properly licensed and bonded within the State of Arizona." A few of the most exclusive communities are the exception. <strong>Silverleaf</strong> and <strong>Desert Mountain</strong> run approved-builder or registered-builder programs that limit who can build there. So the rule ranges from "any licensed Arizona builder" to "only builders on our list," and you need to check your own community.</p>
 <p>This page explains the common licensing-and-bond rule, where closed lists do exist, and how to confirm a builder qualifies. For how the build is reviewed once your builder is set, see <a href="/faq/how-does-hoa-design-review-affect-building-a-custom-home">how HOA design review affects building a custom home</a>.</p>
 <h2>The common rule: a licensed, bonded Arizona builder</h2>
@@ -3851,6 +3858,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-i-compare-custom-home-builder-bids-and-quotes-in-arizona",
       question: "How do I compare custom home builder bids and quotes in Arizona?",
+      seoTitle: "How to Compare Custom Home Builder Bids in Arizona",
       answerHtml: `<p>Compare custom home builder bids by lining them up term for term, not by reading the bottom number. Three things decide whether two bids are really comparable: the <strong>allowances</strong> (the dollars set aside for items you have not picked yet), the <strong>inclusions and exclusions</strong> (what each bid does and does not cover), and the <strong>contract type</strong> (fixed-price or cost-plus). When those three line up, the totals mean something. When they do not, the lowest bid is often the one that left the most out. The Arizona Registrar of Contractors recommends getting written estimates from at least <strong>three</strong> contractors with a detailed description of the project and price spelled out, which only works if you can read them apples to apples.</p>
 <h2>Match the allowances before you compare totals</h2>
 <p>The fastest way two bids drift apart is unequal allowances, so check those first. An <strong>allowance</strong> is a placeholder dollar amount your builder puts in the contract for a choice you have not made yet, like flooring, cabinets, countertops, or appliances. If Builder A budgets $18 per square foot for flooring and Builder B budgets $9, Builder B's total looks lower, but you will pick the same tile in either house. The gap is not a real savings. It is a lower starting number that you pay back later as an <strong>overage</strong>.</p>
@@ -4873,6 +4881,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-builder-warranty-service-request-and-how-do-i-submit-a-claim",
       question: "What is a builder warranty service request, and how do I submit a claim?",
+      seoTitle: "How to Submit a Builder Warranty Service Request",
       answerHtml: `<p>Filing one is what turns a defect you noticed into a claim your builder has to act on. Submit a <strong>builder warranty service request</strong> through the builder's <strong>warranty form, online portal, or a dated email</strong>, describe exactly what is wrong, add photos and the date you noticed it, and keep your own copy. The builder then confirms whether the item is covered, schedules the repair, and closes it out. The whole system runs on writing, because a documented claim is the one that gets tracked and fixed. If a builder ignores valid requests, Arizona gives you a backstop: you have <strong>two years</strong> to file a complaint with the Registrar of Contractors.</p>
 <p>This page is about the mechanics of submitting and escalating a claim. For how builders organize and prioritize the repairs on their end, see <a href="/faq/how-do-builders-handle-warranty-callbacks-and-the-one-year-walkthrough">how builders handle warranty callbacks and the one-year walkthrough</a>.</p>
 <h2>What a warranty service request is</h2>
@@ -5393,6 +5402,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-questions-should-i-ask-a-custom-home-builder-before-hiring",
       question: "What questions should I ask a custom home builder before hiring them?",
+      seoTitle: "Questions to Ask a Custom Home Builder Before Hiring",
       answerHtml: `<p>Before you hire a custom home builder, ask a focused set of questions across eight areas: their <strong>license</strong>, their <strong>references and finished homes</strong>, their <strong>contract and pricing</strong>, their <strong>allowances</strong>, their <strong>change-order process</strong>, the <strong>schedule</strong>, how they <strong>communicate</strong>, and their <strong>warranty</strong>. The goal is not to trip the builder up. It is to confirm the person who will run a year-long, several-hundred-thousand-dollar project is licensed, transparent, and willing to put answers in writing. A good builder welcomes every question on this list. A weak one gets vague or annoyed, and that reaction is its own answer.</p>
 <p>This page is the consolidated checklist. Each section links to the deeper page on that single topic, so you can ask the question here and dig into the detail when you need it. Bring this list to the first real meeting and write down what you hear.</p>
 <h2>Questions about license, references, and past work</h2>
@@ -5435,6 +5445,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-should-a-custom-builders-client-portal-or-project-management-software-show-you",
       question: "What should a custom builder's client portal or project management software show you?",
+      seoTitle: "What a Custom Builder's Client Portal Should Show You",
       answerHtml: `<p>A custom builder's <strong>client portal</strong> should give you a single, live window into your project: the <strong>schedule</strong>, your <strong>selections and allowances</strong>, every <strong>change order</strong> with its price, the <strong>draw schedule</strong> and payment status, <strong>lien waivers</strong>, <strong>progress photos</strong>, and a written <strong>message and approval log</strong>. The whole reason a portal exists is to put one shared record in front of both you and the builder, so a decision, a price, or an approval is never trapped in a phone call nobody wrote down. Most modern custom builders run software like this. A builder who tracks your year-long build in scattered texts and a paper folder is a builder more likely to lose track of a change, a payment, or a promise.</p>
 <p>Not every builder uses the same product, and a great builder can run a clean job on simple tools. But the information below is what an organized build produces, whatever the software. Use this list to ask a builder what their system shows before you hire them.</p>
 <h2>Schedule, selections, and allowances</h2>
@@ -5690,6 +5701,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "who-pays-the-re-inspection-fee-the-builder-or-the-owner-in-arizona",
       question: "Who pays the re-inspection fee, the builder or the owner, in Arizona?",
+      seoTitle: "Who Pays Re-Inspection Fees in Arizona, Builder or Owner",
       answerHtml: `<p>Who pays the re-inspection fee comes down to your <strong>contract type</strong>, not Arizona law. The city or county bills the fee to whoever holds the permit, which on a custom home is almost always the <strong>builder</strong>. From there, the contract decides who really carries it. Under a <strong>fixed-price contract</strong>, the builder typically absorbs re-inspection fees as part of the lump sum they already committed to. Under a <strong>cost-plus contract</strong>, those fees usually pass through to you as one more job cost on the open-book invoice. Arizona's contract statute, <strong>A.R.S. 32-1158</strong>, lists the terms a home construction contract must contain, but it does not assign who pays re-inspection fees, so the allocation lives entirely in your agreement. If you want to know who eats a failed-inspection fee on your build, read the contract, not the statute.</p>
 <p>This page is about the <strong>money question</strong>: who bears the cost. For what a re-inspection fee is and why it is charged, see <a href="/faq/what-are-re-inspection-fees-and-why-am-i-charged-for-a-failed-inspection">what re-inspection fees are and why you are charged for a failed inspection</a>. Here the focus is the pass-through, and how fixed-price and cost-plus split the bill differently.</p>
 <h2>The city bills the permit holder, then the contract decides</h2>
@@ -8706,6 +8718,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-mechanics-lien-and-how-do-lien-releases-work-on-a-new-home-in-arizona",
       question: "What is a mechanics lien and how do lien releases work on a new home in Arizona?",
+      seoTitle: "Mechanics Liens and Lien Releases on a New Arizona Home",
       answerHtml: `<p>A contractor, subcontractor, or material supplier who is not paid for labor or materials on your home can record a legal claim against the property itself to force payment, a claim called a <strong>mechanics lien</strong>. The Cornell Legal Information Institute defines it as "a security interest that may be acquired in property by someone who spends material or labor working on that property," and notes it "usually stays in effect until the lien holder gets paid." A <strong>lien release</strong>, which Arizona law calls a <strong>lien waiver</strong>, is the signed document where that person gives up the lien claim for a payment they received. The way you keep liens off a new home is simple in concept: collect the correct waiver from everyone you pay, every time you pay them. Get this right and you reach move-in day with no one able to lien the house.</p>
 <p>Below is what creates a lien right in Arizona, the early-warning notice that flags who can lien you, the four official waiver forms, and how a special protection for owner-occupied homes fits in.</p>
 <h2>What a mechanics lien is and how it arises in Arizona</h2>
@@ -9004,6 +9017,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "single-close-vs-two-close-construction-loan-in-arizona",
       question: "What is the difference between a single-close and two-close construction loan?",
+      seoTitle: "Single-Close vs Two-Close Construction Loans",
       answerHtml: `<p>The number of trips to the closing table is what separates these two loan structures. A <strong>single-close construction loan</strong>, also called a <strong>one-time-close</strong>, funds your build and your permanent mortgage in one signing: you qualify once, lock your terms once, and the construction loan converts to a regular mortgage when the home is finished. A <strong>two-close</strong> uses two separate loans and two closings. You take a short-term construction loan to build, then close a second time on a permanent mortgage that pays it off, which means you <strong>re-qualify</strong> at the end. The single-close saves you one full set of closing costs and removes the risk that you cannot qualify for the takeout loan once the house is built. The two-close lets you shop for the permanent rate at the end, which can help if rates fall sharply during a long build. For most Arizona custom builds, the single-close wins on cost and certainty. Rates and terms change often, so confirm your numbers with your lender.</p>
 <p>Below is how each structure works, the real re-qualification risk on a two-close, and how to choose for a build in Scottsdale, Cave Creek, Rio Verde, or anywhere in the Valley.</p>
 <h2>How a single-close construction loan works</h2>
@@ -9769,6 +9783,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-i-choose-an-architectural-style-for-my-arizona-custom-home",
       question: "How do I choose an architectural style for my Arizona custom home?",
+      seoTitle: "Choosing an Architectural Style for an Arizona Home",
       answerHtml: `<p>Choose an architectural style for your Arizona custom home by running each option through three filters in order: what your community's design guidelines actually allow, how the style performs in desert heat and sun, and how well it fits your taste and budget. In North Scottsdale and the surrounding luxury market, the leading style is <strong>desert contemporary</strong>, but Spanish Colonial, Pueblo Revival, Territorial, Tuscan or Mediterranean, transitional, and organic styles all work here when they are adapted for the climate. The right answer is the one that satisfies all three filters at once, not just the look you like on a phone screen.</p>
 <p>This hub explains the three filters, walks through the main styles built in the metro, and links to a deep page on each so you can compare them. Use it as your starting point, then dig into the styles that pass your first filter.</p>
 <h2>Filter 1: what your community design review allows</h2>
@@ -9813,6 +9828,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-you-design-a-home-office-in-a-custom-home-for-working-from-home",
       question: "How do you design a home office in a custom home for working from home?",
+      seoTitle: "Designing a Home Office in a Custom Home",
       answerHtml: `<p>Four things separate a real home office from a desk shoved in a spare room: quiet, wiring, light, and privacy. Soundproof the walls and hang a solid-core door so calls stay private and the house stays out of your meetings. Run hardwired data and extra power so the room never fights your equipment. Place it for soft, even daylight without glare on your screen. And if you meet clients, give it a <strong>private entrance</strong> so they never walk through the house. A room around <strong>10 by 12 feet</strong> holds a real desk, storage, and a small seating area with room to think.</p>
 <p>A good home office is the difference between working from home and just answering email at the kitchen table. In an Arizona custom home you can build it right the first time, with the sound, the wiring, the light, and the access all planned before the walls close. Below is how to handle each one.</p>
 <h2>Sound and acoustics</h2>
@@ -9947,6 +9963,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-do-you-design-an-arizona-custom-home-for-aging-in-place-or-universal-design",
       question: "How do you design an Arizona custom home for aging in place or universal design?",
+      seoTitle: "Aging-in-Place and Universal Design for Arizona Homes",
       answerHtml: `<p>You design an Arizona custom home for aging in place by building in five features from the very first plan: a <strong>zero-step entry</strong>, <strong>36-inch interior doors</strong>, a <strong>single-level main living area</strong>, a <strong>curbless roll-in shower</strong>, and <strong>grab-bar blocking</strong> in the bathroom walls. This approach is called <strong>universal design</strong>, and the point is that these features cost very little when the home is being framed and a fortune to add later. They also serve everyone, not just seniors: a parent with a stroller, a guest on crutches, or anyone carrying groceries benefits from a step-free entry and wide doors. For the 55-plus buyers building in Tonto Verde, Trilogy, and Desert Mountain, designing for aging in place means staying in the home you love for decades, instead of being forced to move when stairs or a step-over tub become a problem.</p>
 <h2>The five core features to build in from the start</h2>
 <p>The foundation of an aging-in-place home is five features, and all five are cheapest when designed in before construction. The National Association of Home Builders (NAHB), which runs the <strong>Certified Aging-in-Place Specialist (CAPS)</strong> program, lists these as the core of a barrier-free home.</p>
@@ -10599,6 +10616,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "open-concept-vs-split-bedroom-floor-plan-which-is-right-for-an-arizona-home",
       question: "Open-concept vs split-bedroom floor plan: which is right for an Arizona home?",
+      seoTitle: "Open-Concept vs Split-Bedroom Plans for Arizona Homes",
       answerHtml: `<p>Open concept and split bedroom are not two choices you pick between. They answer two different questions, so most Arizona custom homes use both at once. <strong>Open concept</strong> describes the shared living area: the kitchen, dining, and living rooms flow together as one big space with few or no walls. <strong>Split bedroom</strong> describes where the bedrooms sit: the <strong>primary suite</strong> goes on one side of the home and the secondary bedrooms go on the other, with the shared living space in the middle. The plan you see again and again in Scottsdale, Cave Creek, and Fountain Hills custom homes is an open great room in the center with a split-bedroom layout wrapped around it. You get the openness for everyday life and the separation for sleep and privacy.</p>
 <p>Below is what each layout really means, why the combination suits desert living, the trade-offs of each, and how to decide what fits your family.</p>
 <h2>What open concept and split bedroom actually mean</h2>
@@ -11273,6 +11291,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-mudroom-or-drop-zone-and-how-do-you-design-one-in-arizona",
       question: "What is a mudroom or drop zone, and how do you design one in Arizona?",
+      seoTitle: "Mudroom and Drop Zone Design for an Arizona Home",
       answerHtml: `<p>A <strong>mudroom</strong>, also called a <strong>drop zone</strong>, is the transition room between the garage and the main house, where you drop shoes, bags, keys, and coats on the way in. In Arizona, its most important job is catching desert dust at the door before it spreads through the house. To design one well, put it on the garage entry, give it hard washable floors and a walk-off mat to trap grit, add cubbies, hooks, and a bench to organize the family, and often a sink or a pet-wash. Tie it into the home's air system so dust and garage fumes stay out of the living space.</p>
 <p>The mudroom is one of the most useful rooms in a desert home, even though it is small. It is the filter between the dusty outside world and the clean inside. Below is what a mudroom includes, how to design it for Arizona dust and heat, the storage that keeps a family organized, and the air and finishes that make it work.</p>
 <h2>What a mudroom or drop zone is</h2>
@@ -11828,6 +11847,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-should-i-include-in-an-arizona-backyard-for-indoor-outdoor-living",
       question: "What should I include in an Arizona backyard for indoor-outdoor living?",
+      seoTitle: "Arizona Backyard Design for Indoor-Outdoor Living",
       answerHtml: `<p>In a climate that hits 115 degrees, the order you plan these features in matters as much as the features themselves. Start with <strong>shade</strong>, a <strong>covered patio or ramada</strong>, the right <strong>orientation</strong> away from the harsh west sun, and a wide <strong>pass-through</strong> opening that connects the house to the yard. After those, add <strong>misting</strong>, a <strong>pool or water feature</strong>, low-water <strong>desert landscaping</strong>, and good <strong>lighting</strong>. Shade and orientation decide whether you actually use the space. A beautiful patio in full afternoon sun sits empty all summer, while a shaded, well-placed one gets used nine months a year.</p>
 <p>The goal of indoor-outdoor living is to make the backyard feel like another room you can use, not a hot slab you avoid. In Arizona, that means designing for the heat first, then layering in the features that make the space comfortable and worth stepping into.</p>
 <h2>Shade and a covered patio or ramada</h2>
@@ -11872,6 +11892,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "where-should-you-place-a-casita-or-guest-suite-in-a-custom-home-layout",
       question: "Where should you place a casita or guest suite in a custom home layout?",
+      seoTitle: "Where to Place a Casita or Guest Suite in Your Layout",
       answerHtml: `<p>Two rules matter most when siting a <strong>casita</strong> or guest suite: keep it away from the primary suite so noise does not cross, and give guests their own outdoor space and a way in and out that does not run through the main living area. In practice that usually means placing it near the <strong>entry courtyard</strong> with its own separate entrance, or attaching it to the main house through a shared courtyard or breezeway. Where you place it depends on whether it is for occasional guests, long-term family, or a private home office, and whether you want it attached or fully detached.</p>
 <p>This page is about siting and layout, where the casita goes and how its entrance works. For the rules, cost, and systems, see <a href="/faq/casita-vs-guest-house-vs-adu-arizona">casita vs guest house vs ADU</a>, the <a href="/faq/cost-to-build-casita-arizona">cost to build a casita</a>, and <a href="/faq/how-do-you-cool-a-casita-or-guest-suite-separately-from-the-main-house-in-arizona">how to cool a casita separately</a>. Below is where to place it, how the entrance should work, the privacy rules, and the code basics that make a casita a real living space.</p>
 <h2>Where to place a casita on the lot</h2>
@@ -11961,6 +11982,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "why-are-arizona-luxury-communities-favoring-desert-contemporary-over-mediterranean",
       question: "Why are Arizona luxury communities favoring desert contemporary over Mediterranean?",
+      seoTitle: "Desert Contemporary vs Mediterranean in Arizona Communities",
       answerHtml: `<p>Arizona luxury communities are favoring <strong>desert contemporary</strong> over <strong>Mediterranean</strong> for two reasons that feed each other. First, high-end buyer taste has shifted toward contemporary styles. Second, many community design guidelines now steer new homes toward low rooflines, earth-tone colors, and natural materials, which is the contemporary desert look. National data backs the taste shift. The National Association of Home Builders (NAHB) reports that contemporary style is "preferred by 57% of high-end buyers," while traditional is "preferred by 50% of entry-level buyers." That high-end tilt toward contemporary is the market force behind the shift you see across North Scottsdale.</p>
 <p>This page explains the buyer data, the design-guideline trend, the desert-performance angle, and what it means for resale. It frames these as trends and preferences, not absolutes, because a well-built Mediterranean home still has a real buyer pool.</p>
 <h2>What the buyer data shows</h2>
@@ -12519,6 +12541,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-tall-can-a-custom-home-be-in-a-gated-or-hillside-community-in-arizona",
       question: "How tall can a custom home be in a gated or hillside community in Arizona?",
+      seoTitle: "Height Limits in Arizona Gated and Hillside Communities",
       answerHtml: `<p>City zoning is rarely the number that controls your roofline here. The community's <strong>Design Review Committee (DRC)</strong> usually caps height well below the city limit, measuring from <strong>natural grade</strong>, the original undisturbed ground, and applying that limit to every point of the home. <strong>FireRock</strong> in Fountain Hills holds homes to "no single wall plane or ridgeline to exceed 20 feet above natural grade." <strong>Carefree Ranch</strong> caps things tighter still: "no portion of the Residence or other Improvements, except for chimneys, may exceed a height of 24'-0" above the existing natural grade." On sloping land these rules often force a single-story or stepped design that follows the hill, not a flat-pad two-story home.</p>
 <p>This is the gated-community and hillside answer. For the city-zoning version (R1 districts, Phoenix and Scottsdale base limits, and how cities measure height), see <a href="/faq/how-tall-can-a-custom-home-be-in-arizona">how tall can a custom home be in Arizona</a>. This page covers the stricter private rules that usually control on a luxury lot.</p>
 <h2>Why gated communities cap height below the city</h2>
@@ -12827,6 +12850,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-defensible-space-and-how-much-do-i-need-for-an-arizona-home",
       question: "What is defensible space and how much do I need for an Arizona home?",
+      seoTitle: "Defensible Space for an Arizona Home: How Much You Need",
       answerHtml: `<p>The National Fire Protection Association (NFPA) splits the ground around a home into three zones measured out from the house. The <strong>immediate zone</strong>, 0 to 5 feet, is noncombustible and the most vulnerable to embers. The <strong>intermediate zone</strong>, 5 to 30 feet, is where you remove or reduce things that catch fire. The <strong>extended zone</strong>, 30 to 100 feet, is landscaped to keep flames low and on the ground. Clearing and thinning all three is what creates <strong>defensible space</strong>, the buffer that lets a home run out of fuel before a wildfire reaches its walls. Together those zones make up the <strong>home ignition zone</strong>, which reaches 100 feet around the home. On an Arizona lot that backs to open desert or forest, like Cave Creek, Carefree, or the Rio Verde foothills, you plan for that full 100-foot buffer.</p>
 <h2>The three defensible-space zones and their distances</h2>
 <p>Defensible space is organized into three zones, and the work gets more intense the closer you are to the house. The NFPA describes the <strong>home ignition zone</strong> as the home and everything around it out to 100 feet, because the condition of the house and the land within 100 feet decides how easily the structure ignites.</p>
@@ -14056,6 +14080,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-are-re-inspection-fees-and-why-am-i-charged-for-a-failed-inspection",
       question: "What are re-inspection fees, and why am I charged for a failed inspection?",
+      seoTitle: "Re-Inspection Fees: Why a Failed Inspection Costs You",
       answerHtml: `<p>Your permit pays for a set number of inspection visits at each stage, and a <strong>re-inspection fee</strong> is what your city or county bills when an inspector has to come back to your site a second time for the same one. When an inspection <strong>fails</strong>, or the work is <strong>not ready</strong>, or the inspector <strong>cannot get access</strong> to the site, that visit is used up, and the return trip is billed as a re-inspection. It is charged to whoever holds the permit, which on a custom home is usually the builder, though the cost can pass through to you. The amounts are set in each city's fee schedule and they change, so the number to budget is the current one your jurisdiction publishes.</p>
 <h2>Why a re-inspection costs money</h2>
 <p>The fee exists because an inspector's return trip is real work the permit fee did not already cover. When you pull a permit, the fee is calculated to cover a normal number of inspections: roughly one visit per required stage. The building department staffs and routes inspectors based on that. When a stage fails and the inspector has to drive back out, that is an extra visit beyond what the permit paid for, so the city charges for it to recover the cost.</p>
@@ -14538,6 +14563,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-setback-or-foundation-location-spot-survey-and-why-does-the-inspector-require-one",
       question: "What is a setback or foundation-location (spot) survey, and why does the inspector require one?",
+      seoTitle: "Setback or Spot Survey: Why the Inspector Requires One",
       answerHtml: `<p>A <strong>foundation-location survey</strong>, often called a <strong>spot survey</strong> or <strong>form survey</strong>, is a check by a licensed surveyor that proves your foundation forms sit exactly where the approved plans say, inside the <strong>building envelope</strong> and outside every <strong>setback</strong> and easement, before the concrete is poured. The inspector requires it because of what the foundation inspection has to confirm. Under <strong>IRC Section R109.1.1</strong>, at the foundation inspection "the inspector will verify that the foundation is located as shown on the approved plans and in accordance with the jurisdictional requirements for building setbacks and easements." A spot survey is the document that lets them verify that, while it can still be fixed.</p>
 <h2>What a spot survey is</h2>
 <p>A spot survey is a surveyor's measured proof that your foundation forms are in the right place on the lot. The foundation gets staked and the forms get set. Then, <strong>before the concrete is poured</strong>, a licensed surveyor measures where the forms actually sit and compares that to the approved site plan. They check the distance from each property line. They check the position inside the <strong>building envelope</strong>. They check the clearance from any recorded <strong>easements</strong>. The result is a stamped drawing, the spot survey. It shows where the house actually sits versus where it was approved to sit.</p>
@@ -14712,6 +14738,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-the-scottsdale-pre-site-inspection-and-what-does-the-inspector-check",
       question: "What is the Scottsdale pre-site inspection and what does the inspector check?",
+      seoTitle: "Scottsdale Pre-Site Inspection: What the Inspector Checks",
       answerHtml: `<p>The <strong>Pre-Site (42) Inspection</strong> is Scottsdale's required first inspection, where a city building inspector meets you on the lot to review your approved plans and site conditions before construction begins. The city is plain about its purpose. "The purpose of the pre-site inspection is to review the approved plans, stipulations, ordinance requirements and existing site conditions with the inspector prior to commencement of construction." On a lot inside the <strong>Environmentally Sensitive Lands (ESL)</strong> overlay, this inspection is a true gate. The city requires that "a pre-site (42) inspection must be scheduled and approved prior to scheduling additional inspections for all new construction that involves or affects site grading and drainage, native plant salvage, NAOS, or Development Review Board stipulations." So on an ESL custom-home lot, nothing else moves until the Pre-Site (42) passes. The inspector confirms your protected open space is roped off, your native plants are inventoried, and your grading, drainage, and setbacks match the approved plans, all before a dozer touches the ground.</p>
 <p>This page covers what the Pre-Site (42) Inspection is, when it is required, exactly what the inspector checks, and how to pass it cleanly on a North Scottsdale ESL lot.</p>
 <h2>What the Pre-Site (42) Inspection is</h2>
@@ -14839,6 +14866,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "why-did-the-plan-reviewer-reject-my-casita-or-guest-house-bedroom-egress",
       question: "Why did the plan reviewer reject my casita or guest-house bedroom egress?",
+      seoTitle: "Casita Bedroom Egress: Why Plan Review Rejects It",
       answerHtml: `<p>Your casita bedroom got rejected because a window does not meet <strong>IRC Section R310</strong>, the rule that sizes the emergency escape window every sleeping room must have. The reviewer is not judging your design taste. They are checking four hard numbers, and the window has to hit all four at once. The opening needs <strong>5.7 square feet</strong> of net clear space, must be at least <strong>24 inches</strong> tall and <strong>20 inches</strong> wide, and the sill can sit no more than <strong>44 inches</strong> above the finished floor. Miss any one number and the room is not a <a href="/faq/one-bedroom-and-two-bedroom-adu-in-arizona">legal bedroom</a>, even if the window is large and the room is beautiful. This is the single most common reason a guest-house or casita plan bounces back, and it is almost always fixable by changing the window before you build.</p>
 <p>Below is what each number means, why a gorgeous design fails on a technicality, the Arizona window styles that pass or fail, and how to fix it before the reviewer ever sees it.</p>
 <h2>The four numbers your window has to hit</h2>
@@ -15689,6 +15717,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "can-you-build-a-custom-home-in-rio-verde-foothills-without-city-water",
       question: "Can you build a custom home in Rio Verde Foothills without city water?",
+      seoTitle: "Building in Rio Verde Foothills Without City Water",
       answerHtml: `<p>Rio Verde Foothills is <strong>unincorporated Maricopa County</strong> with no municipal water line, so every home in the area runs on one of two sources: a private <strong>well</strong>, or <strong>hauled water</strong> trucked into an onsite <strong>storage tank</strong>. The county will permit and inspect a home on either source as long as your site plan shows a legal, working water supply. The real complication is not whether you can build, it is how you finance and appraise it. A standard <strong>FHA loan will not accept a hauled-water cistern on new construction</strong>, so a tank-only home is usually built with a well, with cash, or with a portfolio lender that allows it. Plan the water source and the loan together, because the two are linked.</p>
 <p>Here is what building without city water actually requires, how the financing works, and how appraisal and insurance fit in.</p>
 <h2>What "no city water" requires on the lot</h2>
@@ -16407,6 +16436,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-permitting-works-in-pinal-county",
       question: "How does building permitting work in Pinal County, around Casa Grande and Apache Junction?",
+      seoTitle: "How Building Permits Work in Pinal County, Arizona",
       answerHtml: `<p><strong>In Pinal County the first question is always the same: is your lot inside a city or in unincorporated county land? Inside Casa Grande or Apache Junction city limits, the city is your Authority Having Jurisdiction. Just outside, Pinal County Community Development issues the permit. The two run separate processes, fees, and adopted codes.</strong> Because these markets straddle that line, getting jurisdiction right up front prevents weeks of wasted effort.</p>
 <h2>City limits versus unincorporated county</h2>
 <p>Casa Grande and Apache Junction are incorporated cities with their own building departments. If your parcel is inside city limits, you apply to the city, build to the city's adopted code, and the city inspects. If your parcel is in the unincorporated areas around those cities, Pinal County Community Development is the AHJ, with its own application packet, code edition, and review queue. A parcel can sit a few hundred feet outside a city boundary and fall entirely under the county, so confirm the boundary with the jurisdiction or the county assessor before you design.</p>
@@ -16536,6 +16566,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "earth-fissures-and-land-subsidence-in-pinal-county",
       question: "Should I check for earth fissures before buying a lot in Pinal County?",
+      seoTitle: "Earth Fissures and Subsidence: Pinal County Lot Checks",
       answerHtml: `<p><strong>Decades of groundwater pumping in parts of Pinal County, including areas around <a href="/where-we-build/casa-grande">Casa Grande</a> and the edges of <a href="/where-we-build/apache-junction">Apache Junction</a>, have caused the land to settle and crack, producing earth fissures. Checking the Arizona Geological Survey (AZGS) earth fissure mapping before you buy is a basic and free step of due diligence.</strong> A fissure on or near a parcel does not always make it unbuildable, but it changes where the house can safely sit and what the site work will cost, so it belongs in your research before you make an offer.</p>
 <h2>What earth fissures are and why Pinal County has them</h2>
 <p>An earth fissure is a crack in the ground that opens when the land surface subsides unevenly. The mechanism is well documented by the AZGS: when groundwater is withdrawn faster than it is replenished, the aquifer sediments compact and the land above them sinks. This is called land subsidence. Where the underlying bedrock is irregular, the subsidence is uneven, and the surface pulls apart at the weak points. The result can start as a hairline crack and, over time and especially after heavy monsoon runoff funnels water into it, widen and deepen into a gully many feet across.</p>
@@ -16951,6 +16982,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "lot-grading-and-drainage-keeping-water-away-from-the-house",
       question: "How does lot grading and drainage protect a desert home from monsoon flooding?",
+      seoTitle: "Lot Grading and Drainage Against Desert Monsoon Floods",
       answerHtml: `<p><strong>Grading is the deliberate shaping of the ground so that water runs away from the house instead of toward it. The International Residential Code makes it a requirement, not a preference: under IRC Section R401.3, the lot must be graded so the surface falls away from the foundation. In the desert that rule earns its keep during the summer monsoon, when months of dry, hard-baked ground meet an inch of rain in an hour.</strong></p>
 <h2>What the code actually requires</h2>
 <p>IRC R401.3 calls for the ground immediately around the foundation to slope down and away. The widely adopted standard is a fall of at least <strong>6 inches within the first 10 feet</strong> measured out from the foundation (roughly a 5 percent slope). Where physical obstructions such as property lines or adjacent structures make that impossible, the code allows swales or drains to be installed to carry water away instead, with a minimum slope to a point of collection or discharge. The adopted edition and any local amendment set the exact figures, so the controlling numbers are jurisdiction-specific.</p>
@@ -16982,6 +17014,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "protecting-a-desert-home-from-monsoon-and-dust",
       question: "How do I protect a desert home from monsoon storms, dust, and flash flooding?",
+      seoTitle: "Protecting a Desert Home from Monsoons, Dust and Floods",
       answerHtml: `<p><strong>Protecting a desert home from the monsoon and from blowing dust is mostly about how the building itself is detailed: a water-resistive barrier and correct flashing behind the cladding, windows and doors that are pan-flashed and sealed against wind-driven rain, a low-slope roof with redundant drainage, and an air-tight envelope that keeps fine dust out. Site grading and drainage keep water away from the foundation; this answer covers the rest of the house, the envelope and the openings, that has to keep water and dust out once the storm arrives.</strong> (For the lot-level grading and drainage rules, see the separate grading and drainage answer.)</p>
 <h2>What a monsoon actually does to a building</h2>
 <p>The Arizona monsoon, roughly mid-June through September, brings the year's most violent weather in short bursts: an inch of rain in an hour, 60-mile-per-hour gusts, and walls of dust. Rain does not just fall, it is driven sideways into walls, windows, and door frames. The pressure of that wind-driven rain finds any gap in the flashing or sealant. A home that handles a calm day fine can leak badly in a 20-minute storm if the openings were not detailed for it.</p>
