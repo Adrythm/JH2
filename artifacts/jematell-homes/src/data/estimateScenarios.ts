@@ -130,9 +130,18 @@ export function noindexEstimateRoutes(): string[] {
     .map((s) => `/financing/estimate/${s.slug}`);
 }
 
-/** Title used for the page, its metadata, and the links that point at it. */
+/** Title used for the page's heading and the links that point at it. */
 export function scenarioTitle(s: EstimateScenario): string {
   return `Monthly payment on a ${s.price.label} home in ${s.location.name}, AZ with ${s.downPct}% down`;
+}
+
+/**
+ * The search title: the same price, town and down payment in words Google
+ * shows whole (under 600px before the brand ending, the site audit's T16).
+ * The heading keeps scenarioTitle.
+ */
+export function scenarioSeoTitle(s: EstimateScenario): string {
+  return `${s.price.label} home in ${s.location.name}, AZ: payment at ${s.downPct}% down`;
 }
 
 /**
