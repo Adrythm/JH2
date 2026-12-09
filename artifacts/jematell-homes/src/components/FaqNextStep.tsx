@@ -126,13 +126,20 @@ const BY_GLOSSARY_CATEGORY: Record<string, Step> = {
  */
 const GLOSSARY_SKIP = new Set(["weep-screed", "roc", "build-on-your-lot"]);
 
+/** The luxury guide's readers are pricing a luxury build: send them to the luxury builder page. */
+const LUXURY: Step = {
+  lead: "Planning a luxury custom home in Scottsdale or the Phoenix area?",
+  linkLabel: "See how we build luxury homes",
+  href: "/luxury-home-builder",
+};
+
 /** Guides that are not city guides, by slug. City guides go to their town page. */
 const BY_GUIDE: Record<string, Step> = {
   "building-a-custom-home-on-rural-arizona-land": BUILD_ON_YOUR_LOT,
   "choosing-a-custom-home-builder-in-arizona-complete-guide": BUILDER,
   "custom-home-design-guide-arizona": CUSTOM_BUILD,
   "arizona-home-styles-guide": CUSTOM_BUILD,
-  "luxury-home-construction-arizona": CUSTOM_BUILD,
+  "luxury-home-construction-arizona": LUXURY,
   "how-to-build-a-custom-home-in-arizona": CUSTOM_BUILD,
   "the-pre-construction-permit-layer-in-arizona": PERMITS,
 };
