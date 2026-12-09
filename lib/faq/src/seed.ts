@@ -1130,6 +1130,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-to-design-a-custom-home-to-stay-cool-in-the-arizona-heat",
       question: "How do you design a custom home to stay cool in the Arizona heat?",
+      seoTitle: "Designing a Home to Stay Cool in Arizona",
       answerHtml: `<p>You design a custom home to stay cool in the Arizona heat by stopping heat before it gets inside, using six passive moves: smart <strong>orientation</strong>, deep <strong>roof overhangs and shading</strong>, <strong>low-SHGC glazing</strong>, heavy <strong>insulation</strong>, <strong>thermal mass</strong>, and <strong>light, reflective colors</strong>. Each one cuts the heat load the house has to fight, so the air conditioner runs less and your bills drop. These design choices cost little to nothing when built into the plan, and they are nearly impossible to add later. Getting them right at the design stage is the difference between a home that holds 75 degrees easily and one that struggles every July afternoon.</p>
 <p>Below is each strategy, why it works in the desert, and the numbers that make it real.</p>
 <h2>Orient the house to control sun on the glass</h2>
@@ -2436,6 +2437,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-are-the-best-luxury-garage-interior-finishes-epoxy-floors-cabinets-lifts",
       question: "What are the best luxury garage interior finishes: epoxy floors, cabinets, and lifts?",
+      seoTitle: "Luxury Garage Interiors: Floors, Cabinets, Lifts",
       answerHtml: `<p>The finishes that define a <strong>luxury garage</strong> are a coated floor, full storage cabinets, and car lifts, backed by insulation and a cooled interior that protects all of it. In the Arizona desert, the order matters. <strong>Climate control</strong> comes first, because heat and sun are hard on an uncooled garage, and every finish you install lasts longer in conditioned space. After that, the three upgrades most owners want are a <strong>coated floor</strong> such as epoxy or polyaspartic, a wall of <strong>cabinets and storage</strong>, and one or more <strong>car lifts</strong> to stack vehicles or lift them for service. Each one changes how the garage looks and works, and each one is easier and cheaper to plan into a new build than to add later.</p>
 <p>Below is what each finish does, why it matters in Arizona heat, and how the pieces fit together, so you can decide where to spend on a garage you will actually use.</p>
 <h2>Coated floors: epoxy vs polyaspartic</h2>
@@ -2707,6 +2709,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-courtyard-home-and-does-the-design-work-in-the-arizona-desert",
       question: "What is a courtyard home and does the design work in the Arizona desert?",
+      seoTitle: "What Is a Courtyard Home? Desert Design",
       answerHtml: `<p>Rooms wrapping partly or fully around a patio, garden, or pool open to the sky define the <strong>courtyard home</strong>. The courtyard can sit in the center of the home, surrounded on all four sides, or open on one side in a U or L shape. The design works very well in the Arizona desert. It is not a trend here, it is a tradition that goes back centuries, because a shaded, enclosed courtyard is one of the oldest and best ways to make a hot, dry climate comfortable.</p>
 <p>The reason it works is building science as much as style. A courtyard creates a protected microclimate: shaded by the surrounding walls for much of the day, cooled by a fountain or pool, and sheltered from wind and dust. Rooms that open onto it get soft, indirect light and a buffer from the harsh sun. Below is the history, the passive cooling, the orientation that makes it work, and the trade-offs in the desert.</p>
 <h2>What a courtyard home is and its desert history</h2>
@@ -4930,6 +4933,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-builders-bond-or-completion-deposit-on-an-arizona-custom-home",
       question: "What is a builder's bond or completion deposit on an Arizona custom home?",
+      seoTitle: "Builder's Bond and Completion Deposit in AZ",
       answerHtml: `<p>"Builder's bond" and "completion deposit" describe two different protections on an Arizona custom home, and people mix them up constantly. The first is a <strong>contractor's license bond</strong>, a surety the state requires your builder to post under <strong>A.R.S. 32-1152</strong> before it will license them, so customers and suppliers harmed by the contractor have money to claim against. The second is a <strong>completion deposit</strong>, which a gated community or HOA often calls a "builders bond." That one is a refundable cash deposit you, the owner or your builder, post with the association before construction, held to make sure you finish to the approved plans and leave the common areas undamaged. <strong>Carefree Ranch</strong>, for example, requires a <strong>$2,000 Builders Bond</strong> on top of its design review fee. Under <strong>A.R.S. 33-1817</strong>, that kind of construction deposit must sit in a trust account. So one is state-required protection for you against the builder, and the other is community-required security to make sure the build gets finished right.</p>
 <p>Here is what each one is, who posts it, who it protects, and how the two fit together on a custom build.</p>
 <h2>The contractor's license bond (A.R.S. 32-1152)</h2>
@@ -6400,6 +6404,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-long-does-the-construction-phase-of-a-loan-last-in-arizona",
       question: "How long does the construction phase of a construction loan last in Arizona?",
+      seoTitle: "How Long Construction Loans Last in Arizona",
       answerHtml: `<p>The Consumer Financial Protection Bureau (CFPB) calls a construction loan "a short-term loan," and that short term is exactly the construction phase: <strong>6 to 12 months</strong> in Arizona, set to roughly match how long your home takes to build. Most lenders write a <strong>12-month construction term</strong>, and a custom home often uses most of it. A simpler or smaller build can finish in 6 to 9 months. This phase is the window when the lender releases money in stages and you pay <strong>interest only</strong> on what has been drawn. When the home is done, the loan either converts to a permanent mortgage or is paid off and refinanced.</p>
 <p>Here is what sets the length, how it compares to actual Arizona build times, what happens if you run past the term, and how the phase ends.</p>
 <h2>What sets the length of the construction phase</h2>
@@ -7813,6 +7818,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-it-cost-to-build-a-ramada-or-covered-patio-in-arizona",
       question: "How much does it cost to build a ramada or covered patio in Arizona?",
+      seoTitle: "Ramada and Covered Patio Cost in Arizona",
       answerHtml: `<p>Whether the structure attaches to the house or stands alone is the single biggest swing factor in price. Plan on roughly <strong>$5,000 to $30,000 or more</strong> in 2026 for the Phoenix and Scottsdale metro. A small attached aluminum or wood patio cover over an existing slab lands at the low end. A large freestanding ramada with its own footings, a tile or foam roof, recessed lighting, and a ceiling fan lands at the top or beyond. These are 2026 planning ranges, not quotes, because lumber, steel, and labor costs move within a single building season.</p>
 <p>Two things separate a cheap cover from an expensive one. First, an <strong>attached</strong> patio cover that ties into the house is usually cheaper than a <strong>detached</strong> ramada, because the ramada needs four posts, its own footings, and a full roof structure. Second, the finishes and the power decide the rest. A bare shade roof costs far less than a matching tile roof with lights, fans, and an outlet. Below is how the dollars and the permit rules break down.</p>
 <h2>What an attached patio cover costs</h2>
@@ -7944,6 +7950,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-it-cost-to-landscape-a-new-custom-home-in-arizona",
       question: "How much does it cost to landscape a new custom home in Arizona?",
+      seoTitle: "Landscaping Cost for a New Arizona Home",
       answerHtml: `<p>Expect to pay <strong>$10,000 to $50,000 or more</strong> in 2026 to landscape a new custom home in the Phoenix and Scottsdale metro, depending on lot size, design, and how much hardscape and water you build in. A simple desert front yard with <strong>decomposed granite</strong> and a few plants lands at the low end. A full front-and-back design with mature trees, pavers, irrigation, lighting, and a turf area lands at the top or beyond. As a rough planning figure, budget <strong>$5 to $15 per square foot</strong> of landscaped area. These are 2026 ranges, not quotes, because plants, stone, and labor costs move within a single building season.</p>
 <p>The single biggest choice is <strong>desert xeriscape versus turf</strong>. Xeriscape (low-water desert landscaping) costs less to install and dramatically less to water and maintain over time. A grass lawn costs more up front for sod and irrigation, and then drinks water every month for the life of the home. In a climate with eight inches of annual rain, that water bill is a real cost. Below is how the dollars, the water, and the local rules break down.</p>
 <h2>What landscaping costs by scope</h2>
@@ -9704,6 +9711,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-big-should-a-custom-home-be-and-how-do-you-plan-the-room-program",
       question: "How big should a custom home be and how do you plan the room program?",
+      seoTitle: "How Big Should a Custom Home Be?",
       answerHtml: `<p>The <strong>room program</strong> is the list of every room you need and how you use it, and it should drive your square footage, not the other way around. You write that list first, set your bedroom and bathroom counts, decide on the extras like an office or a <a href="/casitas-and-guest-houses">casita</a>, and then the plan adds up to a square footage. A home built this way is the right size because every foot earns its place. As a reference point, the U.S. Census Bureau reports the median new single-family home completed in 2024 was <strong>2,146 square feet</strong>, and most custom homes in luxury Arizona markets run well above that.</p>
 <p>Picking a number first and forcing rooms into it leads to wasted space or cramped rooms. Building the program first gives you a home that fits your life. Below is how to build the room program, how to set bedroom and bathroom counts, how to brief square footage to your builder, and how the desert and your lot shape the final size.</p>
 <h2>Build the room program first</h2>
@@ -11761,6 +11769,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-desert-contemporary-architecture-and-is-it-right-for-arizona",
       question: "What is desert contemporary architecture, and is it right for Arizona?",
+      seoTitle: "Desert Contemporary Architecture in Arizona",
       answerHtml: `<p>Flat or low shed roofs, long horizontal lines, big planes of glass, and an open floor plan that blurs the line between inside and the yard define the signature luxury style of North Scottsdale: <strong>desert contemporary</strong>. It is a desert-tuned branch of modern architecture, and yes, it fits Arizona as well as any style can. What makes it "desert" rather than just "modern" is the palette and the climate response. The materials are natural and local, such as honed stone, board-formed concrete, rusted steel, and stucco in muted earth tones, and the design leans hard on deep roof overhangs, shaded glass, and heavy walls to fight the sun. When it is detailed right for the desert, it stays cool and comfortable in July while framing mountain and Sonoran Desert views.</p>
 <p>This page covers what defines the style, how it performs in Arizona heat, where it shows up in the metro, the cost and complexity to expect, and how it clears HOA design review in gated communities.</p>
 <h2>What defines desert contemporary architecture</h2>
@@ -12422,6 +12431,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-does-a-rural-arizona-home-with-no-fire-hydrant-meet-fire-protection",
       question: "How does a rural Arizona home with no fire hydrant meet fire protection?",
+      seoTitle: "Fire Protection With No Hydrant in Rural AZ",
       answerHtml: `<p>There is no city main to draw from on a lot in <a href="/where-we-build/rio-verde">Rio Verde</a>, Cave Creek, or Carefree, so the water has to come from somewhere on or near the property, and the home is designed to need less of it. That combination, <strong>on-site water storage</strong>, <strong>residential fire sprinklers</strong>, and the <strong>fire flow</strong> the local fire authority requires, is how a rural Arizona home without a hydrant meets fire protection. The fire codes connect these pieces. A required fire-flow figure sets how much water the department wants available, an <strong>NFPA 13D</strong> sprinkler system can cut that figure and control a fire at the source, and on-site storage or a tanker shuttle supplies what the hoses still need. The exact numbers and which pieces are required depend on your fire district, so this page covers the model-code framework and flags where a local rule decides the rest.</p>
 <p>Below is why hydrants are missing on rural lots, what fire flow means without a public main, how sprinklers change the math, and how on-site water supply fills the gap.</p>
 <h2>Why rural Arizona lots have no hydrant</h2>
@@ -12950,6 +12960,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-naos-revegetation-and-how-much-of-my-open-space-can-i-revegetate-in-scottsdale",
       question: "What is NAOS revegetation and how much of my open space can I revegetate in Scottsdale?",
+      seoTitle: "NAOS Revegetation Limits in Scottsdale",
       answerHtml: `<p>You cannot simply replant your protected open space with whatever you like in Scottsdale. <strong>NAOS revegetation</strong> is the specific, city-controlled process of replanting a disturbed piece of your lot with native desert plants so it can count again as <strong>Natural Area Open Space (NAOS)</strong>, the protected desert the city requires you to preserve. Under Scottsdale's <strong>Environmentally Sensitive Lands (ESL)</strong> ordinance, revegetated areas can make up <strong>no more than 30 percent</strong> of your required NAOS, and the planting has to follow a city-approved program using plant species and density that match the surrounding natural desert. The rest of your NAOS has to stay as undisturbed, original desert. This surprises owners who assume the protected part of their lot is theirs to garden. It is not. It is held to a preservation standard the city enforces.</p>
 <p>Below is what NAOS revegetation actually is, the 30 percent cap and how it works, the planting-program rules, a special break for land that was already scarred, and how to plan around all of it.</p>
 <h2>What NAOS revegetation means</h2>
@@ -12995,6 +13006,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-plant-salvage-or-cactus-boxing-before-grading-on-a-scottsdale-esl-lot",
       question: "What is plant salvage or cactus boxing before grading on a Scottsdale ESL lot?",
+      seoTitle: "Plant Salvage and Cactus Boxing in Scottsdale",
       answerHtml: `<p>A saguaro, ocotillo, or ironwood tree standing where your grader is about to cut a pad has to survive the build instead of being bulldozed, and Scottsdale has a rule that makes sure it does: <strong>plant salvage</strong>, the process of tagging, boxing, and relocating protected native plants off the part of your lot you are about to grade. In Scottsdale, this is not optional cleanup. The city's <strong>Native Plant Ordinance</strong> requires you to submit a city-approved <strong>native plant program</strong> and pass an inspection before salvage starts. And salvage has to happen before any earthmoving. The ordinance, adopted in 1981 as Ordinance No. 2262, Section 7.500, protects "major native plant specimens" and "applies to the entire city." So it covers far more of a lot than the protected open space alone. The rule is direct. Plants that must be moved "are required to be salvaged unless the applicant can demonstrate how conditions such as poor health or orientation make successful relocation impossible." For an Environmentally Sensitive Lands (ESL) lot in North Scottsdale, salvage is one of the first physical steps of the build. It is done before the grader arrives.</p>
 <p>This page covers what salvage and "cactus boxing" mean, which plants are protected, the city-approved program and inspection that gate the work, and how salvage ties into the rest of your ESL site plan.</p>
 <h2>What plant salvage and cactus boxing mean</h2>
@@ -13658,6 +13670,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-need-a-soils-or-geotechnical-report-and-what-triggers-special-foundation-requirements-in-arizona",
       question: "Do I need a soils or geotechnical report, and what triggers special foundation requirements in Arizona?",
+      seoTitle: "Soils and Geotechnical Reports in Arizona",
       answerHtml: `<p>In Arizona, you almost always need a <strong>soils report</strong>, also called a <strong>geotechnical report</strong>, and the building code spells out what forces one. Under the <strong>International Residential Code (IRC)</strong>, the building official can require a soil test wherever weak, expansive, or shifting soils are likely to be present, and across the Phoenix and Tucson areas they usually are. Two specific code triggers drive most special foundation work: <strong>expansive soil</strong>, which forces an engineered foundation under IRC Section R403.1.8, and a foundation designed for <strong>soil bearing above 1,500 pounds per square foot</strong>, which pushes you off the code's generic table and onto a real report. This page covers the code side of the report, which is different from the lender side. For why your construction loan demands one, see <a href="/faq/do-i-need-a-soils-report-for-a-construction-loan-in-arizona">do I need a soils report for a construction loan in Arizona</a>.</p>
 <p>Below is what the code actually requires, the specific triggers for special foundations, how Arizona soil makes those triggers common, and where this fits in the permit and inspection process.</p>
 <h2>What the building code requires</h2>
@@ -14922,6 +14935,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "why-does-my-post-tension-foundation-need-its-own-special-inspection-certificate",
       question: "Why does my post-tension foundation need its own special-inspection certificate?",
+      seoTitle: "Post-Tension Slab Special Inspection",
       answerHtml: `<p>Your <strong>post-tension foundation</strong> needs its own <strong>special-inspection certificate</strong> because the county treats a post-tension slab as an engineered <strong>alternate foundation</strong>, not a standard slab, and it wants independent proof the slab was built to the engineer's design before the concrete is buried for good. In <strong>Maricopa County</strong>, all post-tension slabs require a special inspection certificate, and that certificate must be <strong>given to the building inspector at the time of the foundation inspection</strong>. An inspector you hire, separate from the county, watches the cables get placed and tensioned and certifies it matches the approved plans. No certificate at the foundation inspection means the foundation inspection does not pass, and you cannot pour or move on.</p>
 <h2>What the certificate proves</h2>
 <p>The certificate is a signed record from an independent inspector. It states that the tensioned cables and concrete in your slab went in exactly as the structural engineer designed them. A <strong>post-tension (PT) slab</strong> uses steel cables threaded through the concrete and pulled tight after the pour. That keeps the slab stiff so it does not crack as Arizona's expansive clay swells and shrinks. But it only works if three things are right: the cable layout, the concrete strength, and the tensioning force. The certificate documents that all three were correct.</p>
@@ -15432,6 +15446,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-it-cost-to-add-a-second-story-in-arizona",
       question: "How much does it cost to add a second story to a house in Arizona?",
+      seoTitle: "Second Story Addition Cost in Arizona",
       answerHtml: `<p>Expect to pay <strong>$300 to $600 per square foot</strong> in 2026 to add a second story to a house in Arizona, more than a ground-floor addition of the same size. A typical <strong>1,000 square foot second story</strong> often runs <strong>$300,000 to $600,000</strong> all in. The single biggest cost variable is whether your existing <strong>foundation</strong> and walls can carry the new weight. If an engineer finds they cannot, reinforcing them, or rebuilding parts of them, can add tens of thousands of dollars. These are 2026 planning ranges, not quotes, and prices move with material and labor costs, so confirm the current figure with your builder before you budget.</p>
 <h2>Why a second story costs more than a ground-floor addition</h2>
 <p>A second story costs more per square foot than a ground-floor addition because of what holds it up and what it takes to build it. A ground-floor addition sits on its own new slab. A second story has to be carried by the house already standing under it, and getting all that weight down to the ground safely is the expensive part. Three things drive the premium:</p>
