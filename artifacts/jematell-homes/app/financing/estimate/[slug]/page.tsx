@@ -35,6 +35,7 @@ import {
   getEstimateScenario,
   isIndexedScenario,
   scenarioSlug,
+  scenarioSeoTitle,
   scenarioTitle,
   type EstimateScenario,
 } from "@/data/estimateScenarios";
@@ -96,7 +97,7 @@ export async function generateMetadata({
   if (!s) return {};
   const est = computeFor(s);
   const meta = pageMetadata({
-    title: scenarioTitle(s),
+    title: scenarioSeoTitle(s),
     description:
       `A ${s.price.label} custom home in ${s.location.name}, AZ with ${s.downPct}% down: about ` +
       `${money(est.allInMonthly)} a month for the loan, taxes and insurance. ` +

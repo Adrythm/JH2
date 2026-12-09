@@ -4015,6 +4015,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-arizonas-90-day-notice-and-right-to-repair-works",
       question: "How does Arizona's 90-day notice and right-to-repair process work?",
+      seoTitle: "Arizona's 90-Day Notice and Right-to-Repair Process",
       answerHtml: `<p>Before you can sue a builder over a home defect in Arizona, a required set of steps has to run first. Many people call it the <strong>"90-day notice,"</strong> but the current statute, <strong>A.R.S. 12-1363</strong>, sets the clock at <strong>60 days</strong> for the builder's response, not 90. Here is the core: before filing a lawsuit (a <strong>dwelling action</strong>), you mail the builder written notice by certified mail describing each defect "in reasonable detail." The builder may then ask to inspect the home, and you must make it available within <strong>10 days</strong> of the request. The builder has <strong>60 days</strong> from receiving your notice to send a "good faith written response," which can offer to repair, offer money, or decline. This notice-and-repair step is a <strong>jurisdictional prerequisite</strong> under A.R.S. 12-1362, meaning a court will dismiss a defect lawsuit filed without it.</p>
 <p>The process exists to give both sides a chance to fix a home without a courtroom. It does not erase your other rights. You keep your warranty rights and can still complain to the Arizona Registrar of Contractors. But to sue over a defect, you have to walk through these steps first and in the right order.</p>
 <h2>Why people say "90 days" but the law says 60</h2>
@@ -15588,6 +15589,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "whats-the-difference-between-a-remodel-a-renovation-and-an-addition-in-arizona",
       question: "What's the difference between a remodel, a renovation, and an addition in Arizona?",
+      seoTitle: "Remodel vs Renovation vs Addition in Arizona",
       answerHtml: `<p>A <strong>renovation</strong> updates or restores existing space without changing its use or layout, like new paint, flooring, cabinets, and fixtures in the same room shape. A <strong>remodel</strong> changes the layout or function of existing space, like knocking out a wall to combine a kitchen and dining room or turning a bedroom into an office. An <strong>addition</strong> adds brand-new square footage to the house, like building on a bedroom or expanding the primary suite. The words renovation and remodel get used interchangeably in everyday speech, but the real dividing lines are whether you change the layout and whether you add new space. Those lines drive cost, permits, and how Arizona's building code treats the work.</p>
 <h2>Renovation: refreshing what is already there</h2>
 <p>A renovation keeps the space exactly as it is and makes it look and work better. You are not moving walls or changing what the room is for. You are replacing the surfaces and fixtures inside the existing shell. Typical renovation work includes new flooring, paint, countertops, cabinet fronts, light fixtures, and plumbing fixtures swapped one for one.</p>
