@@ -1214,6 +1214,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-does-temporary-construction-power-and-the-meter-spot-work-on-a-new-arizona-home",
       question: "How does temporary construction power and the meter spot work on a new Arizona home?",
+      seoTitle: "Temporary Construction Power and Meter Spot in Arizona",
       answerHtml: `<p>Temporary construction power on a new Arizona home runs through three steps: a <strong>meter spot</strong>, a <strong>temporary power pole</strong>, and a <strong>utility release after a city inspection</strong>. First, your builder asks the utility for a <strong>meter spot</strong>. That is <strong>SRP</strong> or <strong>APS</strong>, depending on the lot. The meter spot marks where the permanent meter and service will go. Then the electrician sets a <strong>temporary power pole</strong> so crews have power for tools during the build. The utility will not turn that power on until your local building department inspects and clears the service. So "why isn't there power on site yet" usually traces back to one of three things: a missing meter spot, an unset pole, or an inspection that has not cleared. It is a coordination dance between the utility, the builder, the electrician, and the city.</p>
 <p>This page walks the sequence in order, who does what, and why the timing trips up so many builds.</p>
 <h2>What a meter spot is and why it comes first</h2>
@@ -2201,6 +2202,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "should-i-prewire-a-new-home-for-solar-and-automation",
       question: "Should I pre-wire a new home for solar and smart-home automation?",
+      seoTitle: "Pre-Wiring a New Home for Solar and Automation",
       answerHtml: `<p>Pre-wiring a new home for solar and automation is one of the best low-cost decisions you can make during a build, because the work is cheap now and expensive later. While the walls are open at the framing stage, running <strong>conduit</strong> for future solar and pulling <strong>low-voltage cable</strong> for automation costs a fraction of what it costs to retrofit. Once drywall is up, the same job means cutting open finished walls, fishing wire, and patching, which can cost ten times more. Modern energy codes already define <strong>solar-ready</strong> rough-in, so your builder knows exactly what to install.</p>
 <p>Pre-wiring does not commit you to anything. It just leaves a clean path so you can add solar panels or smart features later without tearing into your home. For an Arizona house, where solar makes sense and summers are long, that path is cheap insurance. Here is what each part covers.</p>
 <h2>What solar-ready pre-wiring includes</h2>
@@ -2244,6 +2246,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "should-i-rough-in-a-future-elevator-shaft-when-building-an-arizona-custom-home",
       question: "Should I rough in a future elevator shaft when building an Arizona custom home?",
+      seoTitle: "Roughing In a Future Elevator Shaft in a Custom Home",
       answerHtml: `<p>The cheap version is simple: stack two closets, one above the other, and frame the floors and structure so the opening is ready for a future <strong>elevator shaft</strong>. That costs a few thousand dollars now. Retrofitting an elevator into a finished house can cost many thousands more, because the crew has to cut through floors, reroute framing, and work around a slab that was never meant to hold a pit.</p>
 <p>The decision comes down to two numbers. Roughing in a shaft is cheap insurance taken during a build that is already open to the framing. A retrofit is expensive surgery on a finished home. You do not have to install the elevator now. You just have to leave the door open for it. This page covers the stacked-closet method, what rough-in actually involves, and the cost gap. For whether an elevator itself is worth it, see our guide on <a href="/faq/are-home-elevators-worth-it-in-an-arizona-custom-home">home elevators in an Arizona custom home</a>.</p>
 <h2>The stacked-closet method</h2>
@@ -2662,6 +2665,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-a-butlers-pantry-or-prep-kitchen-and-is-it-worth-it-in-a-custom-home",
       question: "What is a butler's pantry or prep kitchen, and is it worth it in a custom home?",
+      seoTitle: "Butler's Pantry or Prep Kitchen: Is It Worth It?",
       answerHtml: `<p>These two rooms solve the same problem, an open kitchen on display to every guest, in different ways. A <strong>butler's pantry</strong> is a small service room set between the main kitchen and the dining room, used for staging meals, extra storage, and often a second sink and counter. A <strong>prep kitchen</strong>, also called a back kitchen or messy kitchen, takes the idea further by adding a second range, a hood, and real cooking space behind the scenes. The difference is simple: a butler's pantry stages and stores, while a prep kitchen actually cooks. Both are worth it in a custom home if you entertain often and want the main kitchen to stay clean and beautiful while the real work happens out of sight.</p>
 <p>These rooms have become one of the most requested features in higher-end Arizona custom homes, and for a clear reason. A large kitchen is the center of an open floor plan, on display to every guest, so homeowners want a place to hide the mess. A butler's pantry or prep kitchen is that place. Below is what each one includes, the ventilation a second cooking space needs, and how to decide if it earns its space and cost in your plan.</p>
 <h2>Butler's pantry versus prep kitchen</h2>
@@ -5317,6 +5321,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-is-the-arizona-purchaser-dwelling-act",
       question: "What is the Arizona Purchaser Dwelling Act (construction defect right-to-repair)?",
+      seoTitle: "Arizona Purchaser Dwelling Act: Defect Right to Repair",
       answerHtml: `<p>You cannot file a lawsuit over a home's <strong>construction defect</strong> first. Arizona's right-to-repair statute, found at A.R.S. 12-1361 through 12-1366 and known as the <strong>Purchaser Dwelling Act</strong>, requires you to mail the builder written notice that describes the defect "in reasonable detail" before you sue. The builder then has <strong>60 days</strong> to send a written response and may ask to inspect and repair the problem. Only after that process runs out can you take a defect claim to court. The law calls that court case a <strong>dwelling action</strong>.</p>
 <p>The Act exists to give both sides a chance to fix a home without a lawsuit. It does not replace your other rights. You can still file a complaint with the <strong>Arizona Registrar of Contractors (ROC)</strong>, and you keep your warranty rights. But if you want to sue over a defect, the Purchaser Dwelling Act is the gate you have to pass through first.</p>
 <h2>What counts as a construction defect under the Act</h2>
@@ -5535,6 +5540,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-should-i-do-in-the-first-year-in-a-new-custom-home",
       question: "What should I do in the first year in a new custom home (the 11-month warranty walkthrough)?",
+      seoTitle: "First Year in a New Custom Home: 11-Month Walkthrough",
       answerHtml: `<p>Three things protect you during the first twelve months in a new custom home: <strong>track every defect in writing</strong>, <strong>keep up routine maintenance</strong>, and <strong>do an 11-month warranty walkthrough</strong> before your one-year builder warranty expires. The first year of a builder warranty is the broadest coverage you will ever have, covering workmanship and finishes, and it ends at the <strong>12-month mark</strong> from your certificate of occupancy. For the full coverage tiers, see what a <a href="/faq/new-home-builder-warranty-arizona">new home builder warranty in Arizona</a> covers. The 11-month walkthrough is your scheduled chance to catch and submit every covered item while the builder is still on the hook to fix it for free. It follows the <a href="/faq/what-is-a-builder-home-orientation-or-handoff-walkthrough">home orientation walkthrough</a> at handoff, where the builder showed you how the house works.</p>
 <p>A new home also settles in its first year. Small cracks and a few sticking doors are normal as materials adjust to Arizona's heat and dry air. The skill is telling normal settling from a real defect, and getting the real defects on a written list before the clock runs out.</p>
 <h2>Settling: what is normal in the first year</h2>
@@ -9616,6 +9622,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-cave-creek-fountain-hills-and-carefree-allow-casitas-and-adus",
       question: "Do Cave Creek, Fountain Hills, and Carefree allow casitas and ADUs?",
+      seoTitle: "Casita and ADU Rules: Cave Creek, Fountain Hills, Carefree",
       answerHtml: `<p>Cave Creek, Fountain Hills, and Carefree allow <strong>casitas and guest houses</strong>, but mostly as space for your own household and guests, <strong>not as separately rentable accessory dwelling units (ADUs)</strong>. The reason is population. Arizona's ADU mandate, <strong>A.R.S. 9-461.18</strong>, "applies to a municipality with a population of more than seventy-five thousand persons." All three towns sit well under that line, so the state does not force them to allow rentable ADUs. Each town keeps its own zoning rule instead. Cave Creek allows <strong>detached accessory living quarters</strong> only in its large-lot <strong>Desert Rural</strong> zones. Fountain Hills and Carefree allow <strong>guest houses</strong> but bar renting them on their own.</p>
 <p>So a backyard casita is legal in all three towns, but what you can do with it is narrower than in Phoenix or Scottsdale. Below is each town's actual rule and what it means for your lot.</p>
 <h2>Why the state ADU law does not bind these towns</h2>
@@ -12632,6 +12639,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-are-lrv-paint-color-rules-in-north-scottsdale-luxury-communities",
       question: "What are LRV paint color rules in North Scottsdale luxury communities?",
+      seoTitle: "LRV Paint Color Rules in North Scottsdale Communities",
       answerHtml: `<p>Luxury communities across North Scottsdale control the color of your custom home with a number called <strong>Light Reflectance Value (LRV)</strong>. LRV measures how much visible light a paint color reflects, on a scale from <strong>0 (absorbs all light, true black) to 100 (reflects all light, pure white)</strong>. A lower LRV means a darker, more muted color. The design committees in these communities set a maximum LRV (and sometimes a minimum) so every home reads as a quiet desert tone instead of a bright object on the hillside. <strong>Troon North</strong> requires the body color to fall <strong>between an LRV of 14 and 40</strong>. <strong>FireRock</strong> in Fountain Hills caps body paint at an <strong>LRV of 50 or less</strong>. The exact band depends on your community, but the goal is always the same: subdued earth tones that blend into the Sonoran Desert.</p>
 <p>This page explains what LRV is, the real caps two North Scottsdale communities publish, why the rule exists, and how to pick a color that passes the first time. These caps sit inside a wider design review, so also see <a href="/faq/how-does-hoa-design-review-affect-building-a-custom-home">how HOA design review affects building a custom home</a>.</p>
 <h2>What LRV is and how the scale works</h2>
@@ -13252,6 +13260,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-need-a-floodplain-use-permit-to-build-near-a-wash-in-maricopa-county",
       question: "Do I need a floodplain use permit to build near a wash in Maricopa County?",
+      seoTitle: "Floodplain Use Permit Near a Wash in Maricopa County",
       answerHtml: `<p>You need a <strong>Floodplain Use Permit (FUP)</strong> if any part of your project falls inside a <strong>delineated floodplain</strong>, and building near a wash often puts you there. The Flood Control District of Maricopa County is direct in its <strong>Floodplain Regulations</strong>: "Where the watercourse is a delineated floodplain, no development shall take place in the floodplain without written authorization from the Board." That written authorization "is established herein as the Floodplain Use Permit signed by the Floodplain Administrator." A <strong>wash</strong> is a desert watercourse that carries runoff during storms. Many lots in North Scottsdale, Rio Verde, Cave Creek, and the unincorporated county sit next to one. If the wash and its floodplain are mapped, and your house, grading, or fill reaches into that mapped area, you need the permit before you build. The first step is a floodplain determination to find out whether your lot is affected at all. If it is, the FUP comes before construction, not after.</p>
 <p>This page covers when the permit is required, how a wash triggers it, what the application takes, and the extra rules if your lot touches a floodway. It pairs with the drainage and flood-insurance pages for the full picture of building near water in Arizona.</p>
 <h2>When a floodplain use permit is required</h2>
@@ -13339,6 +13348,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-need-a-permit-for-a-backyard-sport-court-or-pickleball-court-in-arizona",
       question: "Do I need a permit for a backyard sport court or pickleball court in Arizona?",
+      seoTitle: "Sport Court and Pickleball Court Permits in Arizona",
       answerHtml: `<p>Often yes. A backyard <strong>sport court</strong> or <strong>pickleball court</strong> usually needs a building permit for the concrete slab, and any court <strong>lighting</strong> needs a separate electrical permit. Even when the playing surface itself is small enough to be exempt, you still have to meet your city's <strong>setback</strong>, drainage, and lighting rules, and clear <strong>HOA design review</strong> in a planned community. The exact answer depends on your city and your court's size, lighting, and any fencing or structures, so the safe move is to check with your local permit office before you build.</p>
 <p>The reason this trips people up is that a court looks like landscaping but acts like construction. A real sport court is a reinforced concrete slab, sometimes with fencing, netting, and lights, and those are the parts that trigger permits and zoning rules. This page covers when a permit is required, the setback and lighting limits, the HOA layer, and how it differs by city. For what a court actually costs to build, see our guide on <a href="/faq/how-much-does-a-backyard-sport-court-or-putting-green-cost-in-arizona">backyard sport court and putting green costs in Arizona</a>.</p>
 <h2>When a permit is required</h2>
@@ -14824,6 +14834,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "who-can-design-a-fire-sprinkler-system-in-arizona-nicet-certification",
       question: "Who can design a fire sprinkler system in Arizona, and what NICET certification is needed?",
+      seoTitle: "Who Can Design a Fire Sprinkler System in Arizona",
       answerHtml: `<p>A fire sprinkler system in Arizona can be designed by a <strong>registered design professional</strong> (a licensed engineer) or by a <strong>NICET-certified technician</strong> in water-based systems layout. Which one, and how, depends on your city's rule and how the plans are submitted. In Phoenix, the fire code official "may accept a NICET Level 3 or 4 certification in lieu of an examination" for <strong>automatic sprinkler systems</strong>. But the city ties the full design to a registrant in one common case. When a sealed design narrative is part of the package, "the remaining fire sprinkler or fire alarm shop drawings may be prepared and sealed by a NICET 3 or 4." Without that sealed narrative, "the design and hydraulic calculations are required to be sealed by a" registrant. So here is the short version. A NICET Level 3 or 4 technician can lay out and seal your sprinkler plans. But a licensed engineer often has to seal the design narrative first. The credential is <strong>NICET certification in water-based systems layout</strong>. The level that matters most for design is <strong>Level 3 or higher</strong>.</p>
 <p>This page covers who is allowed to design the system, what NICET certifies, the Phoenix rule on the sealed narrative, and how to make sure your designer actually qualifies before plans are drawn.</p>
 <h2>Who is allowed to design the system</h2>
@@ -16471,6 +16482,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-house-plans-need-an-engineer-or-architect-stamp",
       question: "Do my house plans need an engineer's or architect's stamp in Arizona?",
+      seoTitle: "Engineer or Architect Stamp on Arizona House Plans",
       answerHtml: `<p><strong>For a typical single-family home, Arizona law usually does not force you to hire a registered architect, thanks to a long-standing residential exemption in the state's registration statutes. A licensed engineer's stamp is a different story: the structural parts of your plans frequently need one, and whether that applies depends on your design, your soils, and the rules of the jurisdiction reviewing the project.</strong> The two questions, "do I need an architect" and "do I need an engineer," have different answers, so it helps to take them one at a time.</p>
 <h2>The architect question</h2>
 <p>Architects and engineers in Arizona are regulated by the State Board of Technical Registration under A.R.S. Title 32, Chapter 1. Those statutes include a residential exemption that allows plans for certain one- and two-family dwellings to be prepared without a registered architect's seal. In practice this is why many custom homes are designed by a residential designer or a design-build builder rather than a licensed architect. The exemption is specific, however, and it does not switch off other requirements, so it is not a blanket "no professional needed" rule.</p>
@@ -16885,6 +16897,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "desert-and-dark-sky-design-rules-cave-creek-carefree",
       question: "What desert and dark-sky design rules apply in Cave Creek and Carefree?",
+      seoTitle: "Desert and Dark-Sky Design Rules: Cave Creek, Carefree",
       answerHtml: `<p><strong>The Towns of Cave Creek and Carefree both protect their Sonoran Desert character through local zoning and building ordinances, with outdoor-lighting (dark-sky) standards, native-desert and grading provisions, and a development review process that shapes how a custom home looks and how it sits on the land.</strong> Each town is its own Authority Having Jurisdiction, so the rules differ from Scottsdale's and from each other.</p>
 <h2>Dark-sky lighting</h2>
 <p>Both communities place a high value on a dark night sky, and their lighting standards reflect that. Outdoor lighting on a new home generally must be shielded and aimed downward, kept within brightness limits, and designed to avoid light trespass onto neighbors and the sky. This affects exterior fixtures, landscape lighting, and security lighting, and it is reviewed as part of the plans rather than added as an afterthought. Designing fixtures and a lighting plan that comply from the start avoids redoing them later.</p>
