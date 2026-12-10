@@ -642,7 +642,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://basc.pnnl.gov/resource-guides/high-thermal-mass-construction" target="_blank" rel="noopener noreferrer">PNNL Building America Solution Center, High-Thermal-Mass Construction</a></li>
 </ul>`,
       shortAnswer: "Yes. Adobe and rammed earth homes are legal and traditional in Arizona. The building code covers adobe directly under IBC Section 2109, and counties like Coconino have adopted earthen building codes. Thick earth walls store heat well, which suits the desert, but they still need a permit and often an engineer.",
-      metaDescription: "Can you build an adobe or rammed earth home in Arizona? Yes. See the code (IBC 2109), county earthen codes, permits, and how thermal mass works in the desert.",
+      metaDescription: "Can you build an adobe or rammed earth home in Arizona? Yes. The code (IBC 2109), county earthen codes, permits and how thermal mass works in the desert.",
       categorySlug: "building-in-the-desert",
       topicSlugs: ["desert-build-essentials"],
       tags: ["desert-build", "research-phase"],
@@ -1750,7 +1750,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://basc.pnnl.gov/resource-guides/whole-house-ventilation-strategies-new-homes" target="_blank" rel="noopener noreferrer">PNNL Building America Solution Center: Whole-House Ventilation Strategies for New Homes</a></li>
 </ul>`,
       shortAnswer: "About the same amount of air the hood pulls out. Under IRC Section M1503.6, any range hood that can exhaust more than 400 CFM needs makeup air at roughly the same rate, with an automatic damper. A scullery or second kitchen has its own hood, so each hood over 400 CFM gets its own makeup air.",
-      metaDescription: "A scullery or second-kitchen hood over 400 CFM needs makeup air at about the same rate under IRC M1503.6. Here is how much, and how Arizona homes supply it.",
+      metaDescription: "A scullery or second-kitchen hood over 400 CFM needs makeup air at about the same rate under IRC M1503.6. See how much, and how Arizona homes supply it.",
       categorySlug: "building-in-the-desert",
       topicSlugs: ["desert-build-essentials"],
       tags: ["desert-build", "research-phase"],
@@ -2613,7 +2613,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://basc.pnnl.gov/resource-guides/air-conditioning" target="_blank" rel="noopener noreferrer">PNNL Building America Solution Center: Air Conditioning</a></li>
 </ul>`,
       shortAnswer: "For most Arizona custom homes, a high-efficiency electric heat pump or a gas-furnace-and-AC split system is best. Both must meet the federal SEER2 14.3 minimum for the South region. The deciding factor is correct sizing by a Manual J load calculation, not the brand or system type.",
-      metaDescription: "The best HVAC for an Arizona custom home is a right-sized heat pump or AC split system meeting SEER2 14.3, sized by Manual J. Here is how to choose the system.",
+      metaDescription: "The best HVAC for an Arizona custom home is a right-sized heat pump or AC split system meeting SEER2 14.3, sized by Manual J. Here is how to choose one.",
       categorySlug: "building-in-the-desert",
       topicSlugs: ["desert-build-essentials"],
       tags: ["desert-build", "research-phase"],
@@ -9744,7 +9744,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://codes.iccsafe.org/s/IRC2018P7/chapter-3-building-planning/IRC2018P7-Pt03-Ch03-SecR305.1" target="_blank" rel="noopener noreferrer">2018 IRC R305.1 (Minimum ceiling height)</a></li>
 </ul>`,
       shortAnswer: "Size a custom home from the rooms you need, not a square-foot target. List the rooms and how you use them, set bedroom and bathroom counts, then let the plan add up the area. For reference, the median new single-family home completed in 2024 was 2,146 square feet, and most custom homes run larger.",
-      metaDescription: "Size a custom home from your room program, not a square-foot guess. See how to set bedroom counts, plan rooms, and brief square footage with US home-size data.",
+      metaDescription: "Size a custom home from your room program, not a square-foot guess: set bedroom counts, plan rooms, and brief square footage with US home-size data.",
       categorySlug: "design-zoning-adus",
       topicSlugs: ["zoning-setbacks-adus"],
       tags: ["design", "research-phase"],
@@ -16793,7 +16793,7 @@ export const faqSeed: FaqSeed = {
 <h2>How Jematell Homes helps</h2>
 <p>On a new build we coordinate the soil evaluation, the system design, and the county permitting, and we place the system to work with your home and any well. Wells, septic and hauled water are routine on the rural lots we build in, from the <a href="/where-we-build/rio-verde">Rio Verde Foothills</a> to Cave Creek and unincorporated Maricopa County, and <a href="/build-on-your-lot">building on your lot</a> with us starts with that check. If you are weighing a parcel that already has a system, we can help you read the inspection and records. Because septic rules and fees are set under ADEQ and administered locally, and both change, we confirm the current requirements with Maricopa County Environmental Services for your parcel. <a href="/contact">Send us the parcel</a> when you are ready.</p>`,
       shortAnswer: "A septic system needs county permitting before construction under ADEQ's R18-9 rules, handled locally by Maricopa County Environmental Services. When the home later sells, a transfer-of-ownership inspection confirms the system works, and a Notice of Transfer moves the authorization to the new owner. Confirm specifics with the county.",
-      metaDescription: "What permits does a septic system need in Arizona? County permitting under ADEQ R18-9 before building, plus a transfer-of-ownership inspection when the home is sold.",
+      metaDescription: "What permits does a septic system need in Arizona? County permitting under ADEQ R18-9 before you build, and a transfer-of-ownership inspection at sale.",
       categorySlug: "water-septic-utilities",
       topicSlugs: ["rural-water-and-septic"],
       tags: ["septic", "onsite-wastewater", "adeq", "transfer-inspection", "research-phase"],
