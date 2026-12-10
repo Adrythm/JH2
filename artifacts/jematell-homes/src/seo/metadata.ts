@@ -47,9 +47,11 @@ export function pageMetadata(p: PageSeo): Metadata {
     title: { absolute: fullTitle },
     description,
     ...(isRoot ? {} : { alternates: { canonical } }),
+    // Indexable pages let Google show a large image preview in Search and
+    // Discover (RULES.md rule 36); noindex pages are left as they were.
     robots: p.noindex
       ? { index: false, follow: false }
-      : { index: true, follow: true },
+      : { index: true, follow: true, "max-image-preview": "large" },
     openGraph: {
       title: fullTitle,
       description,

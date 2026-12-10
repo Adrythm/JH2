@@ -24,7 +24,7 @@ const PROOF_SLUG = "rio-verde-rv";
 export const metadata = pageMetadata({
   title: "RV Garage Builder in Arizona: Sizes, Cost, Rules",
   description:
-    "Custom RV garages and RV garage homes in Scottsdale, Rio Verde and the Phoenix metro: door heights by RV class, 2026 costs, zoning limits and a Rio Verde build.",
+    "Custom RV garages and RV garage homes in Scottsdale, Rio Verde and the Phoenix metro: door heights by RV class, 2026 costs and zoning limits.",
   canonical: PATH,
   image: "/images/rv-garage-rio-verde.jpg",
 });

@@ -407,7 +407,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.census.gov/construction/soc/index.html" target="_blank" rel="noopener noreferrer">U.S. Census Bureau, Survey of Construction (SOC)</a></li>
 </ul>`,
       shortAnswer: "A spec home can be excellent quality. It is built to the same code, permits, and inspections as a custom home, and a licensed Arizona builder is held to the same workmanship standards. Quality depends on the builder, not on the fact that it was built before a buyer signed.",
-      metaDescription: "Are spec homes good quality? Yes, when built by a licensed builder. They meet the same code and inspections as custom homes. Here is how to judge spec quality.",
+      metaDescription: "Are spec homes good quality? Yes, when a licensed builder builds them: they meet the same code and inspections as custom homes. How to judge spec quality.",
       categorySlug: "building-in-the-desert",
       topicSlugs: ["desert-build-essentials"],
       tags: ["desert-build", "research-phase"],
@@ -491,7 +491,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.maricopa.gov/6353/Accessory-Structures-Equipment-and-Setba" target="_blank" rel="noopener noreferrer">Maricopa County: Accessory Structures, Equipment, and Setbacks</a></li>
 </ul>`,
       shortAnswer: "An attached garage is more convenient and usually cheaper, since it shares a wall, a roof section, and utilities with the house. A detached garage gives more design freedom, keeps fumes and noise away, and can use more flexible setbacks. For most Arizona custom homes the choice comes down to lot size, layout, and use.",
-      metaDescription: "Attached vs detached garage for an Arizona custom home: compare cost, setbacks, fumes, and design. See the IRC separation rules and how to choose for your lot.",
+      metaDescription: "Attached vs detached garage for an Arizona custom home: cost, setbacks, fumes and design compared, with the IRC separation rules and how to choose.",
       categorySlug: "building-in-the-desert",
       topicSlugs: ["desert-build-essentials"],
       tags: ["desert-build", "research-phase"],
@@ -8264,7 +8264,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://selling-guide.fanniemae.com/sel/b5-3.1-02/conversion-construction-permanent-financing-single-closing-transactions" target="_blank" rel="noopener noreferrer">Fannie Mae Selling Guide B5-3.1: Construction-to-Permanent Financing: Single-Closing Transactions</a></li>
 </ul>`,
       shortAnswer: "Most Arizona conventional construction loans want 20 to 25 percent down and a credit score near 680. Government-backed programs lower both: FHA allows as little as 3.5 percent down, and VA construction loans can require zero down for eligible Veterans. Each lender sets its own minimums, so the exact numbers vary.",
-      metaDescription: "Arizona construction loans usually want 20 to 25 percent down and a 680 score, but FHA, VA, and USDA lower both. See the real down payment and credit numbers.",
+      metaDescription: "Arizona construction loans usually want 20 to 25 percent down and a 680 score, but FHA, VA and USDA lower both. The real down payment and credit numbers.",
       categorySlug: "costs-and-budget",
       topicSlugs: ["budgeting-a-custom-home", "construction-financing"],
       tags: ["cost", "research-phase"],
@@ -9832,7 +9832,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.britannica.com/art/International-Style-architecture" target="_blank" rel="noopener noreferrer">Britannica: International Style (architecture); basis of modern and desert contemporary design</a></li>
 </ul>`,
       shortAnswer: "Start with three filters: what your gated community's design guidelines allow, how the style handles desert heat and sun, and your own taste and budget. In North Scottsdale the leading luxury style is desert contemporary, but Spanish Colonial, Pueblo, Territorial, Mediterranean, transitional, and organic styles all work well when adapted for the desert.",
-      metaDescription: "How to choose an architectural style for your Arizona custom home: match your HOA design rules, desert performance, and budget. Compare the metro's main styles.",
+      metaDescription: "How to choose an architectural style for an Arizona custom home: match your HOA design rules, desert performance and budget, and compare the main styles.",
       categorySlug: "design-zoning-adus",
       topicSlugs: ["zoning-setbacks-adus", "architectural-styles"],
       tags: ["design", "research-phase"],
@@ -12593,7 +12593,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.scottsdaleaz.gov/codes-and-ordinances/foothills-overlay" target="_blank" rel="noopener noreferrer">City of Scottsdale: Foothills Overlay District (hillside desert preservation)</a></li>
 </ul>`,
       shortAnswer: "In a gated or hillside Arizona community, the design committee usually caps height well below city zoning, measured from natural grade. FireRock in Fountain Hills limits homes to 20 feet above natural grade. Carefree Ranch caps every point at 24 feet above existing natural grade. These rules often force a single-story or stepped design.",
-      metaDescription: "Gated and hillside Arizona communities cap custom home height from natural grade, often 20 to 24 feet. See FireRock and Carefree Ranch limits and how they work.",
+      metaDescription: "Gated and hillside Arizona communities cap custom home height from natural grade, often 20 to 24 feet. FireRock and Carefree Ranch limits, and how they work.",
       categorySlug: "land-and-due-diligence",
       topicSlugs: ["buying-land-to-build"],
       tags: ["land", "research-phase"],
@@ -12694,6 +12694,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "what-do-i-need-to-build-on-rural-land-in-rio-verde-arizona",
       question: "What do I need to build a home on rural land in Rio Verde, Arizona?",
+      seoTitle: "Building on Rural Land in Rio Verde, Arizona",
       answerHtml: `<p>To build a home on rural land in Rio Verde, Arizona, you need four things the lot does not come with: a water source, a way to handle waste, a power connection, and a county building permit. Rio Verde Foothills is <strong>unincorporated Maricopa County</strong>, so there is no city to serve it. That usually means a private <strong>well</strong> for water, an onsite <strong>septic system</strong> sized by a soil test, a <strong>power</strong> line extension, and a permit reviewed by <strong>Maricopa County</strong> to the <strong>2018 building code</strong>. Each one costs money and takes time, so plan all four before you build.</p>
 <h2>Water: drilling a private well</h2>
 <p>Most Rio Verde homes get water from a private well, because no municipal water line serves the Foothills. A well used for a single home is usually an <strong>exempt well</strong>, which the <strong>Arizona Department of Water Resources (ADWR)</strong> defines as a well pumping <strong>35 gallons per minute or less</strong> for domestic use.</p>
@@ -13347,7 +13348,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.maricopa.gov/1629/Construction-Permit-Information" target="_blank" rel="noopener noreferrer">Maricopa County: Construction Permit Information</a></li>
 </ul>`,
       shortAnswer: "Often yes. Moving dirt beyond the building pad usually needs a grading or drainage clearance from your city or county, and disturbing one acre or more needs an ADEQ stormwater permit with a SWPPP. Both come due before you break ground, ahead of your building permit's first inspection.",
-      metaDescription: "Grading and drainage clearance plus an ADEQ SWPPP often come due before you break ground in Arizona. Here is the earthwork sequence and what gates each step.",
+      metaDescription: "Grading and drainage clearance plus an ADEQ SWPPP often come due before you break ground in Arizona. The earthwork sequence and what gates each step.",
       categorySlug: "permits-and-codes",
       topicSlugs: ["building-permits-arizona", "pre-construction-permits"],
       tags: ["permits", "research-phase"],
@@ -16669,6 +16670,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "buying-raw-land-vs-a-finished-lot",
       question: "Should I buy raw land or a finished lot to build my custom home on?",
+      seoTitle: "Raw Land vs a Finished Lot for a Custom Home",
       answerHtml: `<p><strong>The difference between raw land and a finished lot is the work that still has to happen before you can build, and that work can add tens of thousands of dollars and months of time. A finished lot already has utilities, legal access, and entitlements in place; raw land may need a power extension, a well or water provider, a septic system, recorded access, and grading before a house can go up.</strong> Neither is automatically the better choice, but you cannot compare two parcels on price alone. You compare them on the all-in cost to make each one ready to build.</p>
 <h2>What "finished" actually means</h2>
 <p>A finished or improved lot, the kind common in a master-planned community, typically comes with power, water, and sewer (or an approved septic area) brought to the property, a paved or recorded access, graded buildable area, and zoning and subdivision approvals already secured. Raw or unimproved land may have none of these. The price gap between the two usually reflects exactly that missing work, which is why a cheap parcel can end up costing more once you add what it lacks.</p>
