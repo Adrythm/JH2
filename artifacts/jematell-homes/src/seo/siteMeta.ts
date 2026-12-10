@@ -25,12 +25,19 @@ export const OFFICE_GEO = { latitude: 33.6189919, longitude: -111.8989709 };
 /**
  * Days the office is closed that the regular hours would show as open, as the
  * owner confirmed them (closed on Thanksgiving and Christmas Day, answered
- * 2026-11-19). Each becomes an all-day-closed OpeningHoursSpecification
+ * 2026-11-19; closed on Christmas Eve, New Year's Eve and New Year's Day,
+ * answered 2026-12-08). Each becomes an all-day-closed OpeningHoursSpecification
  * (opens and closes 00:00, valid that one day), the form Google's
  * LocalBusiness documentation gives for holiday hours. Add a day only once
  * the owner has said which hours they keep on it; never a guessed one.
  */
-export const HOLIDAY_CLOSURES: readonly string[] = ["2026-11-26", "2026-12-25"];
+export const HOLIDAY_CLOSURES: readonly string[] = [
+  "2026-11-26",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-31",
+  "2027-01-01",
+];
 
 /** Turn a site-relative path (or pass-through absolute URL) into an absolute URL. */
 export function absoluteUrl(pathOrUrl: string): string {
