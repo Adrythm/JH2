@@ -14,6 +14,7 @@ import {
   SCENARIO_MORTGAGE_RATE_PCT,
   SCENARIO_TERM_YEARS,
   featuredScenarios,
+  isIndexedScenario,
   scenarioTitle,
 } from "@/data/estimateScenarios";
 
@@ -225,7 +226,11 @@ export default function Financing() {
                   {examples.map(({ scenario, est }) => (
                     <tr key={scenario.slug}>
                       <th scope="row">
-                        <Link href={`/financing/estimate/${scenario.slug}`} title={scenarioTitle(scenario)}>
+                        <Link
+                          href={`/financing/estimate/${scenario.slug}`}
+                          title={scenarioTitle(scenario)}
+                          rel={isIndexedScenario(scenario) ? undefined : "nofollow"}
+                        >
                           {scenario.price.label} in {scenario.location.name}
                         </Link>
                       </th>

@@ -8,7 +8,7 @@ import { CUSTOM_HOMES_SHOWCASE } from "@/lib/customHomesShowcase";
 export const metadata = pageMetadata({
   title: "3132 Floor Plan",
   description:
-    "The Jematell Homes 3,132 sq ft floor plan: 4 bedrooms, an office, 3.5 baths, and a 2-car garage. View the floor plan and all four elevations, and build it on your lot.",
+    "The Jematell Homes 3,132 sq ft floor plan: 4 bedrooms, an office, 3.5 baths and a 2-car garage. See the plan and four elevations, then build it on your lot.",
   canonical: "/floor-plans/3102",
   image: "/images/plans/3102-rendering.png",
 });
