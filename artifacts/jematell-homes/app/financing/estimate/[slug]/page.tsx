@@ -173,7 +173,10 @@ export default async function EstimateScenarioPage({
    */
   const related = (o: EstimateScenario | undefined, label: string) => {
     if (!o) return null;
-    return { slug: o.slug, label, monthly: money(computeFor(o).allInMonthly) };
+    // indexed: whether the target is one of the indexed scenarios. A row to a
+    // noindexed one stays for readers but carries rel="nofollow", so crawlers
+    // spend their visits on the indexed pages (item 6361).
+    return { slug: o.slug, label, monthly: money(computeFor(o).allInMonthly), indexed: isIndexedScenario(o) };
   };
   const byBudget = SCENARIO_PRICES.filter((p) => p.slug !== s.price.slug)
     .map((p) => related(getEstimateScenario(scenarioSlug(p, s.location, s.downPct)), `${p.label} home`))
@@ -380,7 +383,9 @@ export default async function EstimateScenarioPage({
             <ContactCta className="est-cta est-cta--primary" testid="estimate-lead-cta">
               Get a real quote
             </ContactCta>
-            <Link className="est-cta" href={`${calculatorHref(s)}#calculator`}>
+            {/* The calculator address with this scenario's figures is canonical to
+                /financing, so crawlers are told not to follow it (item 6361). */}
+            <Link className="est-cta" href={`${calculatorHref(s)}#calculator`} rel="nofollow">
               Adjust this estimate
             </Link>
             <Link className="est-cta" href="/contact">
@@ -463,7 +468,11 @@ export default async function EstimateScenarioPage({
                 <ul className="est-compare-list">
                   {group.items.map((o) => (
                     <li key={o.slug}>
-                      <Link className="est-compare-row" href={`/financing/estimate/${o.slug}`}>
+                      <Link
+                        className="est-compare-row"
+                        href={`/financing/estimate/${o.slug}`}
+                        rel={o.indexed ? undefined : "nofollow"}
+                      >
                         <span className="est-compare-label">{o.label}</span>
                         <span className="est-compare-value">{o.monthly}/mo</span>
                         <ArrowRight size={14} aria-hidden="true" />
