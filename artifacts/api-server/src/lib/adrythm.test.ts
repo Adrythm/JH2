@@ -163,3 +163,47 @@ test("reports failure without throwing when the endpoint is unreachable", async 
   const outcome = await postLeadToAdRhythm(FULL_LEAD);
   assert.equal(outcome, "failed", "must resolve, never reject");
 });
+
+test("forwards what the Adrythm tag and the visitor's browser knew", async () => {
+  await withServer(ok, async (url, captured) => {
+    process.env.ADRYTHM_WEBHOOK_URL = url;
+    await postLeadToAdRhythm({
+      ...FULL_LEAD,
+      gbraid: "0AAAAA-test",
+      utm_term: "custom home builder",
+      adrythm_vid: "3f1c2a9e-0000-4000-8000-000000000001",
+      ga_client_id: "1234567890.1765600000",
+      ga_session_id: "G-TEST:1765600000",
+      fbp: "fb.1.1765600000000.123456789",
+      fbc: "",
+      client_user_agent: "Mozilla/5.0 (test)",
+      client_ip_address: "203.0.113.7",
+    });
+
+    const sent = JSON.parse(captured[0].body);
+    assert.equal(sent.gbraid, "0AAAAA-test");
+    assert.equal(sent.utm_term, "custom home builder");
+    assert.equal(sent.adrythm_vid, "3f1c2a9e-0000-4000-8000-000000000001");
+    assert.equal(sent.ga_client_id, "1234567890.1765600000");
+    assert.equal(sent.ga_session_id, "G-TEST:1765600000");
+    assert.equal(sent.fbp, "fb.1.1765600000000.123456789");
+    assert.ok(!("fbc" in sent), "blank fbc should be omitted");
+    assert.equal(sent.client_user_agent, "Mozilla/5.0 (test)");
+    assert.equal(sent.client_ip_address, "203.0.113.7");
+  });
+});
+
+test("keeps an empty referrer only when the Adrythm tag saw the visitor", async () => {
+  await withServer(ok, async (url, captured) => {
+    process.env.ADRYTHM_WEBHOOK_URL = url;
+    await postLeadToAdRhythm({ email: "a@example.com", referrer: "", adrythm_vid: "v-1" });
+    await postLeadToAdRhythm({ email: "b@example.com", referrer: "" });
+
+    const withTag = JSON.parse(captured[0].body);
+    const without = JSON.parse(captured[1].body);
+    // "" is direct traffic to Adrythm; absent is unknown. Without the tag the
+    // old behaviour stands.
+    assert.equal(withTag.referrer, "");
+    assert.ok(!("referrer" in without));
+  });
+});

@@ -1,3 +1,4 @@
+import { isIP } from "node:net";
 import { Router, type IRouter, type Request, type Response } from "express";
 import { SubmitContactBody, SubmitContactResponse } from "@workspace/api-zod";
 // Gmail integration (connection: google-mail). Sends lead notifications via the
@@ -541,6 +542,19 @@ async function sendMail(raw: string): Promise<void> {
   }
 }
 
+/**
+ * The visitor's address, for Adrythm's server-sent conversions (matched on it
+ * beside the hashed email and phone). The first entry of X-Forwarded-For is
+ * the browser's as the hosting proxy received it; a visitor can only put
+ * someone else's there on their own lead. Anything that is not an address is
+ * left out.
+ */
+function visitorIp(req: Request): string {
+  const forwarded = req.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "";
+  const ip = forwarded || req.socket.remoteAddress || "";
+  return isIP(ip) ? ip : "";
+}
+
 router.post("/contact", async (req: Request, res: Response): Promise<void> => {
   const parsed = SubmitContactBody.safeParse(req.body);
   if (!parsed.success) {
@@ -607,6 +621,17 @@ router.post("/contact", async (req: Request, res: Response): Promise<void> => {
   // would spend its whole retry budget while the visitor waits — seconds added
   // to every submission, which is exactly the visitor-facing change this
   // integration must not make. Kicked off here so it still overlaps the sends.
+  // When the Adrythm tag saw this visitor and this visit came with no ad click
+  // and no tagged link, the resolved source and medium below are only a guess
+  // from this visit's referrer. Leave them out so Adrythm reads the visit
+  // history the tag kept (an ad click on an earlier visit), and, failing
+  // that, the referrer as the browser gave it.
+  const taggedVisit = Boolean(
+    t.gclid || t.gbraid || t.wbraid || t.msclkid || t.fbclid ||
+      t.utm_source || t.utm_medium || t.utm_campaign,
+  );
+  const fromHistory = Boolean(t.adrythm_vid) && !taggedVisit;
+
   void postLeadToAdRhythm({
     name: data.name,
     email: data.email,
@@ -617,18 +642,29 @@ router.post("/contact", async (req: Request, res: Response): Promise<void> => {
     // reading — not /contact.
     page_url: t.trigger_url || t.landing_page,
     gclid: t.gclid,
+    gbraid: t.gbraid,
+    wbraid: t.wbraid,
     msclkid: t.msclkid,
     fbclid: t.fbclid,
-    source: t.source,
-    medium: t.medium,
+    source: fromHistory ? undefined : t.source,
+    medium: fromHistory ? undefined : t.medium,
     utm_source: t.utm_source,
     utm_medium: t.utm_medium,
     utm_campaign: t.utm_campaign,
+    utm_term: t.utm_term,
+    utm_content: t.utm_content,
     referrer: t.referrer,
     landing_page: t.landing_page,
     request_action: data.selection?.action,
     request_topic: data.selection?.topic,
     transaction_id: data.transaction_id,
+    adrythm_vid: t.adrythm_vid,
+    ga_client_id: t.ga_client_id,
+    ga_session_id: t.ga_session_id,
+    fbp: t.fbp,
+    fbc: t.fbc,
+    client_user_agent: req.get("user-agent")?.slice(0, 500),
+    client_ip_address: visitorIp(req),
   })
     .then((adrythm) => {
       req.log.info({ adrythm }, "AdRhythm lead forwarding finished");

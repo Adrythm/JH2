@@ -310,6 +310,31 @@ components:
           type: string
         utm_campaign:
           type: string
+        utm_term:
+          type: string
+        utm_content:
+          type: string
+        gbraid:
+          type: string
+          description: Google Ads click id for iOS app-to-web clicks.
+        wbraid:
+          type: string
+          description: Google Ads click id for iOS web-to-app clicks.
+        adrythm_vid:
+          type: string
+          description: The Adrythm tag's visitor id, which joins the lead to the visits the tag saw before it.
+        ga_client_id:
+          type: string
+          description: Google Analytics' visitor id (the _ga cookie without its prefix).
+        ga_session_id:
+          type: string
+          description: Google Analytics' session id for each property, as the Adrythm tag reports it.
+        fbp:
+          type: string
+          description: Meta pixel's browser id cookie (_fbp), as the pixel set it.
+        fbc:
+          type: string
+          description: Meta pixel's click id cookie (_fbc), as the pixel set it.
         source:
           type: string
           description: Resolved source (UTM if present, else derived from referrer).

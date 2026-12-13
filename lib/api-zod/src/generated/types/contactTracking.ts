@@ -18,6 +18,22 @@ export interface ContactTracking {
   utm_source: string;
   utm_medium: string;
   utm_campaign: string;
+  utm_term?: string;
+  utm_content?: string;
+  /** Google Ads click id for iOS app-to-web clicks. */
+  gbraid?: string;
+  /** Google Ads click id for iOS web-to-app clicks. */
+  wbraid?: string;
+  /** The Adrythm tag's visitor id, which joins the lead to the visits the tag saw before it. */
+  adrythm_vid?: string;
+  /** Google Analytics' visitor id (the _ga cookie without its prefix). */
+  ga_client_id?: string;
+  /** Google Analytics' session id for each property, as the Adrythm tag reports it. */
+  ga_session_id?: string;
+  /** Meta pixel's browser id cookie (_fbp), as the pixel set it. */
+  fbp?: string;
+  /** Meta pixel's click id cookie (_fbc), as the pixel set it. */
+  fbc?: string;
   /** Resolved source (UTM if present, else derived from referrer). */
   source: string;
   /** Resolved medium (UTM if present, else derived from referrer). */

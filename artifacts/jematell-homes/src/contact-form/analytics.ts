@@ -21,14 +21,30 @@ export interface TrackingData {
   utm_source: string;
   utm_medium: string;
   utm_campaign: string;
+  utm_term: string;
+  utm_content: string;
+  /** Google Ads click ids for iOS clicks, sent in place of gclid. */
+  gbraid: string;
+  wbraid: string;
   source: string;
   medium: string;
   referrer: string;
   landing_page: string;
   trigger_url: string;
+  /**
+   * Read from the Adrythm tag at submit time (see `tagFields`), not stored:
+   * the tag's visitor id, Google Analytics' ids and Meta's pixel cookies.
+   */
+  adrythm_vid: string;
+  ga_client_id: string;
+  ga_session_id: string;
+  fbp: string;
+  fbc: string;
 }
 
-type Attribution = Omit<TrackingData, "trigger_url">;
+type TagFields = Pick<TrackingData, "adrythm_vid" | "ga_client_id" | "ga_session_id" | "fbp" | "fbc">;
+
+type Attribution = Omit<TrackingData, "trigger_url" | keyof TagFields>;
 
 const STORAGE_KEY = "jh_attribution";
 
@@ -39,11 +55,20 @@ const EMPTY: TrackingData = {
   utm_source: "",
   utm_medium: "",
   utm_campaign: "",
+  utm_term: "",
+  utm_content: "",
+  gbraid: "",
+  wbraid: "",
   source: "",
   medium: "",
   referrer: "",
   landing_page: "",
   trigger_url: "",
+  adrythm_vid: "",
+  ga_client_id: "",
+  ga_session_id: "",
+  fbp: "",
+  fbc: "",
 };
 
 // Token -> canonical source name. Matched as a substring of the referrer host,
@@ -85,14 +110,14 @@ const SOCIAL_NETWORKS: Record<string, string> = {
 
 function classifyReferrer(
   referrer: string,
-  ids: { gclid: string; msclkid: string; fbclid: string },
+  ids: { gclid: string; gbraid: string; wbraid: string; msclkid: string; fbclid: string },
 ): { source: string; medium: string } {
   // Platform click ids are checked FIRST, before the referrer host. An
   // auto-tagged ad click usually arrives WITH a search/social referrer
   // (google.com, googleadservices.com, bing.com, facebook.com), so testing the
   // host first classified paid clicks as organic/social — exactly the
   // paid-vs-organic confusion this data exists to prevent.
-  if (ids.gclid) return { source: "google", medium: "cpc" };
+  if (ids.gclid || ids.gbraid || ids.wbraid) return { source: "google", medium: "cpc" };
   if (ids.msclkid) return { source: "bing", medium: "cpc" };
   if (ids.fbclid) return { source: "facebook", medium: "paid-social" };
 
@@ -127,7 +152,11 @@ function detectAttribution(): Attribution {
   const utm_source = params.get("utm_source") || "";
   const utm_medium = params.get("utm_medium") || "";
   const utm_campaign = params.get("utm_campaign") || "";
+  const utm_term = params.get("utm_term") || "";
+  const utm_content = params.get("utm_content") || "";
   const gclid = params.get("gclid") || "";
+  const gbraid = params.get("gbraid") || "";
+  const wbraid = params.get("wbraid") || "";
   const msclkid = params.get("msclkid") || "";
   const fbclid = params.get("fbclid") || "";
   const referrer = document.referrer || "";
@@ -135,18 +164,22 @@ function detectAttribution(): Attribution {
   let source = utm_source;
   let medium = utm_medium;
   if (!source || !medium) {
-    const derived = classifyReferrer(referrer, { gclid, msclkid, fbclid });
+    const derived = classifyReferrer(referrer, { gclid, gbraid, wbraid, msclkid, fbclid });
     if (!source) source = derived.source;
     if (!medium) medium = derived.medium;
   }
 
   return {
     gclid,
+    gbraid,
+    wbraid,
     msclkid,
     fbclid,
     utm_source,
     utm_medium,
     utm_campaign,
+    utm_term,
+    utm_content,
     source,
     medium,
     referrer,
@@ -182,7 +215,54 @@ export function getTrackingData(): TrackingData {
   // Fallback if init never ran (e.g. storage blocked): detect on the spot.
   const attr = stored ?? detectAttribution();
 
-  return { ...EMPTY, ...attr, trigger_url: window.location.href };
+  return { ...EMPTY, ...attr, ...tagFields(), trigger_url: window.location.href };
+}
+
+interface AdrythmTag {
+  get?: () => Record<string, unknown>;
+  lead?: (opts: { transaction_id: string }) => unknown;
+}
+
+function adrythmTag(): AdrythmTag | null {
+  if (typeof window === "undefined") return null;
+  const tag = (window as Window & { adrythm?: AdrythmTag }).adrythm;
+  return tag && typeof tag === "object" ? tag : null;
+}
+
+/**
+ * What the Adrythm tag (loaded by Tag Manager) knows that this page does not:
+ * its visitor id, which lets the Adrythm App join the lead to the visits the
+ * tag saw before it (an ad click last week, not only this session), Google
+ * Analytics' visitor and session ids, and Meta's pixel cookies. Read as the
+ * form submits. Empty when the tag has not loaded or the visitor opted out of
+ * tracking: the lead posts the same as before.
+ */
+function tagFields(): TagFields {
+  const out: TagFields = { adrythm_vid: "", ga_client_id: "", ga_session_id: "", fbp: "", fbc: "" };
+  try {
+    const values = adrythmTag()?.get?.();
+    if (!values) return out;
+    for (const key of Object.keys(out) as (keyof TagFields)[]) {
+      const value = values[key];
+      if (typeof value === "string") out[key] = value.slice(0, 500);
+    }
+  } catch {
+    // The tag is a reporting aid; it must never stop a lead.
+  }
+  return out;
+}
+
+/**
+ * Tells the Adrythm tag a lead was sent, with the same order id the post and
+ * the conversion carry, so its count of leads matches the form's. Called only
+ * once the submission succeeded.
+ */
+export function noteLeadToTag(transactionId: string): void {
+  try {
+    adrythmTag()?.lead?.({ transaction_id: transactionId });
+  } catch {
+    // Same as above: never in the lead's way.
+  }
 }
 
 /**

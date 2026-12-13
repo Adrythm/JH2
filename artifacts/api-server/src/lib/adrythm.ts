@@ -44,6 +44,10 @@ export interface AdRhythmLead {
   utm_source?: string;
   utm_medium?: string;
   utm_campaign?: string;
+  utm_term?: string;
+  utm_content?: string;
+  gbraid?: string;
+  wbraid?: string;
   referrer?: string;
   landing_page?: string;
   request_action?: string;
@@ -53,6 +57,22 @@ export interface AdRhythmLead {
    * reads it to find the Google Ads conversion when a lead is marked junk.
    */
   transaction_id?: string;
+  /**
+   * From the Adrythm tag: its visitor id (joins the lead to the visits the tag
+   * saw before it), Google Analytics' visitor and session ids, and Meta's
+   * pixel cookies.
+   */
+  adrythm_vid?: string;
+  ga_client_id?: string;
+  ga_session_id?: string;
+  fbp?: string;
+  fbc?: string;
+  /**
+   * The visitor's browser and address. This server forwards the lead, so the
+   * request Adrythm receives carries this server's own, not the visitor's.
+   */
+  client_user_agent?: string;
+  client_ip_address?: string;
 }
 
 const sleep = (ms: number): Promise<void> => new Promise((resolve) => setTimeout(resolve, ms));
@@ -60,12 +80,18 @@ const sleep = (ms: number): Promise<void> => new Promise((resolve) => setTimeout
 /**
  * Drop blanks. The tracking payload uses "" for "not captured", which would
  * otherwise arrive as a present-but-empty field and read as real data.
+ *
+ * One exception: an empty referrer is kept when the Adrythm tag saw the
+ * visitor. The browser then did report one, and reported none, which is how
+ * direct traffic looks; Adrythm reads "" as direct and a missing referrer as
+ * unknown.
  */
 function compact(lead: AdRhythmLead): Record<string, string> {
   const out: Record<string, string> = {};
   for (const [key, value] of Object.entries(lead)) {
     if (typeof value === "string" && value.trim() !== "") out[key] = value;
   }
+  if (out.adrythm_vid && lead.referrer === "") out.referrer = "";
   return out;
 }
 
