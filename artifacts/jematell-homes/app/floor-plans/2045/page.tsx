@@ -8,7 +8,7 @@ import { CUSTOM_HOMES_SHOWCASE } from "@/lib/customHomesShowcase";
 export const metadata = pageMetadata({
   title: "2045 Floor Plan",
   description:
-    "2045 sq ft floor plan: 2 bedrooms, 2.5 baths, a 2.5-car garage, and an RV garage. View the floor plan and all four elevations, and build it on your lot.",
+    "A 2,045 sq ft single-level plan with 2 bedrooms, 2.5 baths, an attached casita bedroom, and an oversized RV garage beside a 2.5-car bay.",
   canonical: "/floor-plans/2045",
   image: "/images/plans/2045-rendering.png",
 });
