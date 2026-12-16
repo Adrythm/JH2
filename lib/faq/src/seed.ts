@@ -6493,7 +6493,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "cost-to-add-a-pool-to-a-new-home-in-arizona",
       question: "How much does it cost to add a pool to a new home in Arizona?",
-      seoTitle: "Pool Cost on a New Home in Arizona (2026)",
+      seoTitle: "Pool Cost on a New Home in Arizona",
       answerHtml: `<p>A basic play pool with simple decking sits at the low end of the Phoenix-metro market. A larger custom pool with a spa, a rock waterfall, travertine decking, and a heater climbs well past <strong>$100,000</strong>. Between those two, a new in-ground pool in the Phoenix and Scottsdale metro usually costs about <strong>$50,000 to $100,000 or more</strong> in 2026. These are 2026 planning ranges, not quotes, since pool prices move with concrete, steel, and labor costs. The number depends on size, depth, materials, and the features you add.</p>
 <p>Two facts shape the whole decision. First, building the pool <strong>during home construction</strong> is often cheaper and cleaner than adding it after you move in. Second, Arizona law requires a <strong>pool barrier</strong> on almost every residential pool, and that fence or wall is a real line item you cannot skip. Below is how the dollars and the rules break down.</p>
 <h2>What a new pool costs in Arizona</h2>
@@ -7863,7 +7863,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "cost-to-build-an-rv-garage-in-arizona",
       question: "How much does it cost to build an RV garage in Arizona?",
-      seoTitle: "RV Garage Cost in Arizona: $40K to $120K+ (2026)",
+      seoTitle: "RV Garage Cost in Arizona: $40K to $120K+",
       answerHtml: `<p>The spread on an <strong>RV garage</strong> is wide, <strong>$40,000 to $120,000 or more</strong> in Arizona in 2026, because the size jump between options is large. A simple tall detached garage for a single motorhome sits near the bottom. A large, finished, climate-controlled RV garage with a workshop, a bathroom, and a high-clearance door climbs past <strong>$120,000</strong>. These are 2026 planning ranges, not quotes, since prices move with steel, concrete, and labor costs. The two things that make an RV garage cost more than a normal garage are the <strong>tall door</strong> and the <strong>extra-tall walls and roof</strong> needed to fit a 12 to 14 foot Class A motorhome.</p>
 <p>Before you design one, you have to check <strong>local zoning</strong>, because height and setback limits decide how tall and where you can build. A tall RV garage can run into a city or county height cap. Below is how the cost breaks down and what the rules require.</p>
 <h2>What an RV garage costs in Arizona</h2>
@@ -10216,7 +10216,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "cost-to-build-casita-arizona",
       question: "How much does it cost to build a casita in Arizona?",
-      seoTitle: "Casita Cost in Phoenix and Arizona (2026)",
+      seoTitle: "Casita Cost in Phoenix and Arizona",
       answerHtml: `<p>Expect to pay <strong>$200 to $400 per square foot</strong> in the Phoenix and Scottsdale metro to build a <strong>casita</strong> in 2026. A common <strong>400 to 800 square foot detached casita</strong> runs roughly <strong>$100,000 to $280,000</strong>. Luxury Scottsdale casitas with premium finishes and a hard lot pass <strong>$400 per square foot</strong>. A simple <strong>guest house</strong> with no kitchen costs less, because it skips the second kitchen, the separate utilities, and some of the code requirements that a full rentable casita carries. These are 2026 planning ranges, not quotes, since prices move with material and labor costs.</p>
 <p>A casita is the Arizona word for a small detached second home, usually built as an <strong>accessory dwelling unit (ADU)</strong>. Where your build lands depends on size, whether it has a full kitchen, your finish level, and how much utility work the lot needs. Below is how the dollars break down.</p>
 <h2>What a casita costs per square foot in Arizona</h2>
@@ -14016,7 +14016,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "building-permit-cost-arizona",
       question: "How much does a building permit cost in Arizona?",
-      seoTitle: "How Much Is a Building Permit for a House in AZ? 2026",
+      seoTitle: "How Much Is a Building Permit for a House in AZ?",
       answerHtml: `<p>There is no single statewide permit fee in Arizona. Each city sets its own schedule, so the exact number depends on three things: which city or county issues the permit, how big the home is, and the <strong>valuation</strong> (the dollar value of the labor and materials). Run those variables together and a building permit for a new custom home usually costs between <strong>$2,000 and $10,000 or more</strong>. Some cities, like <strong>Scottsdale</strong>, base the building permit fee on <strong>square footage</strong>. Others base it on the construction value of the project. On top of the building permit, you almost always pay a separate <strong>plan review fee</strong> and, for new construction, <strong>development (impact) fees</strong>. Because these schedules change, confirm the current cost with your city before you budget.</p>
 <h2>What goes into an Arizona building permit cost</h2>
 <p>Your permit cost is rarely one fee. It is a stack of fees, and knowing each one keeps the final invoice from surprising you. For a new home, the main pieces are the building permit fee, the plan review fee, the trade permits, and development fees.</p>
@@ -15173,7 +15173,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-a-garage-conversion-cost-in-arizona",
       question: "How much does a garage conversion cost in Arizona?",
-      seoTitle: "Garage Conversion Cost in Arizona (2026)",
+      seoTitle: "Garage Conversion Cost in Arizona",
       answerHtml: `<p>A garage conversion in the Phoenix and Scottsdale metro usually costs about <strong>$20,000 to $70,000</strong> in 2026, which works out to roughly <strong>$80 to $200 per square foot</strong>. A basic conversion that turns the garage into a heated and cooled bedroom or office sits at the low end. A full conversion into a legal <strong>accessory dwelling unit (ADU)</strong> with its own kitchen and bathroom runs higher, often <strong>$60,000 to $120,000</strong>, because plumbing, a kitchen, and a separate entrance add real money. These are 2026 planning ranges, not quotes. Labor and material prices move, so confirm the current figure with your builder before you set a budget.</p>
 <h2>Factors affecting garage conversion costs</h2>
 <p>A garage conversion costs what it does because you are turning a rough, unconditioned box into finished living space that meets current building code. A garage has a bare slab, open framing, no insulation in the walls, no heating or cooling, and a big roll-up door where a wall should be. Every one of those gaps has to be closed to make the room legal and comfortable in Arizona heat. The price reflects that work, not just paint and flooring.</p>
@@ -15521,7 +15521,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-it-cost-to-tear-down-and-rebuild-a-house-in-arizona",
       question: "How much does it cost to tear down and rebuild a house in Arizona?",
-      seoTitle: "Teardown and Rebuild Cost in Arizona (2026)",
+      seoTitle: "Teardown and Rebuild Cost in Arizona",
       answerHtml: `<p>Tearing down and rebuilding a house in Arizona has two cost halves. The <strong>demolition</strong> itself usually runs about <strong>$8,000 to $25,000</strong> in 2026 for a typical single-family home, plus separate charges for <strong>asbestos abatement</strong>, <strong>well or septic abandonment</strong>, and <strong>debris hauling</strong>. The <strong>rebuild</strong> then costs the same as any new home, roughly <strong>$350 to $600 or more per square foot</strong> for a custom home in the Phoenix and Scottsdale metro. So a scrape and rebuild is mostly a new-construction budget with a demolition line on top. These are 2026 planning ranges, not quotes. Demolition and material prices move, so confirm the current figures with your builder before you set a budget.</p>
 <h2>What demolition itself costs</h2>
 <p>The demolition line on a scrape and rebuild usually lands between <strong>$8,000 and $25,000</strong> for a standard Arizona house, and the number is driven by size, structure, and what the crew finds. A small slab-on-grade ranch comes down fast and cheap. A larger two-story home, a home with a basement, or one built with block and tile takes longer and costs more. Demolition pricing tends to scale with square footage and the volume of debris hauled to the landfill, which is why a 1,200 square foot teardown costs a fraction of a 3,500 square foot one.</p>
