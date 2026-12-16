@@ -1,0 +1,8 @@
+# site-ship.mjs checks for JH2, one command a line ({audit} is adrythm-seo's seo-audit.mjs).
+# JH2 has no CI; these are its gates. The proxy variables let the build reach the network from a cloud session.
+pnpm run typecheck
+pnpm --filter @workspace/jematell-homes run lastmod:check
+cd artifacts/jematell-homes && NODE_USE_ENV_PROXY=1 SSL_CERT_FILE=/root/.ccr/ca-bundle.crt NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt NODE_ENV=production pnpm run build
+cd artifacts/jematell-homes && node scripts/audit.mjs
+cd artifacts/jematell-homes && node scripts/content-lint.mjs
+node {audit} --dir artifacts/jematell-homes/out
