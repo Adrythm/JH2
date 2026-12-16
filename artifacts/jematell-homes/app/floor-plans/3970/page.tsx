@@ -8,7 +8,7 @@ import { CUSTOM_HOMES_SHOWCASE } from "@/lib/customHomesShowcase";
 export const metadata = pageMetadata({
   title: "3970 Floor Plan",
   description:
-    "3970 sq ft floor plan: 4 bedrooms, a study, 4.5 baths, and a 3-car garage. View the floor plan and all four elevations, and build it on your lot.",
+    "A 3,970 sq ft single-level plan for entertaining: 4 bedrooms, 4.5 baths, a formal dining room, a morning room, two covered patios and a 3-car garage.",
   canonical: "/floor-plans/3970",
   image: "/images/plans/3970-rendering.png",
 });

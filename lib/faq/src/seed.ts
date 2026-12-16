@@ -8264,7 +8264,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://selling-guide.fanniemae.com/sel/b5-3.1-02/conversion-construction-permanent-financing-single-closing-transactions" target="_blank" rel="noopener noreferrer">Fannie Mae Selling Guide B5-3.1: Construction-to-Permanent Financing: Single-Closing Transactions</a></li>
 </ul>`,
       shortAnswer: "Most Arizona conventional construction loans want 20 to 25 percent down and a credit score near 680. Government-backed programs lower both: FHA allows as little as 3.5 percent down, and VA construction loans can require zero down for eligible Veterans. Each lender sets its own minimums, so the exact numbers vary.",
-      metaDescription: "Arizona construction loans usually want 20 to 25 percent down and a 680 score, but FHA, VA and USDA lower both. The real down payment and credit numbers.",
+      metaDescription: "Arizona construction loans usually want 20 to 25 percent down and a 680 credit score; FHA, VA and USDA construction loans lower both.",
       categorySlug: "costs-and-budget",
       topicSlugs: ["budgeting-a-custom-home", "construction-financing"],
       tags: ["cost", "research-phase"],
@@ -12501,7 +12501,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.azleg.gov/ars/33/01816.htm" target="_blank" rel="noopener noreferrer">A.R.S. 33-1816 (Solar energy devices; reasonable restrictions)</a></li>
 </ul>`,
       shortAnswer: "An HOA architectural review committee must approve your custom home's plans before you build, on top of the city permit. In Arizona, A.R.S. 33-1817 sets the process: a final approval meeting, a refundable deposit held in trust, and at least two on-site reviews during construction. It can add weeks and affect your design choices.",
-      metaDescription: "HOA architectural review must approve custom home plans before you build. Arizona A.R.S. 33-1817 sets the rules, deposit, and timeline. Here is how it works.",
+      metaDescription: "An Arizona HOA's architectural review must approve custom home plans before you build. What A.R.S. 33-1817 sets for the rules, the deposit and the timeline.",
       categorySlug: "land-and-due-diligence",
       topicSlugs: ["buying-land-to-build"],
       tags: ["land", "research-phase"],
@@ -14665,7 +14665,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.maricopa.gov/1629/Construction-Permit-Information" target="_blank" rel="noopener noreferrer">Maricopa County: Construction Permit Information</a></li>
 </ul>`,
       shortAnswer: "A special inspection is extra, full-time checking of certain structural work by an independent agency you hire, not the city inspector. Under IBC Chapter 17, the owner (not the contractor) must employ and pay the special inspector. On Arizona custom homes it often covers concrete, post-tension slabs, and welding.",
-      metaDescription: "A special inspection is independent structural checking the owner hires and pays for under IBC Chapter 17, separate from city inspections. Here is how it works.",
+      metaDescription: "A special inspection is independent structural checking under IBC Chapter 17 that the owner hires and pays for, separate from the city's own inspections.",
       categorySlug: "permits-and-codes",
       topicSlugs: ["building-permits-arizona", "pre-construction-permits"],
       tags: ["permits", "research-phase"],
