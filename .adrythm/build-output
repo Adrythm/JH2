@@ -1,0 +1,2 @@
+# Files the site's own build rewrites; site_pull and site-ship put them back as committed.
+artifacts/jematell-homes/next-env.d.ts  # next build rewrites its route types import
