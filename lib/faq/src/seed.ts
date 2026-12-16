@@ -7863,7 +7863,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "cost-to-build-an-rv-garage-in-arizona",
       question: "How much does it cost to build an RV garage in Arizona?",
-      seoTitle: "RV Garage Cost in Arizona: $40K to $120K+",
+      seoTitle: "RV Garage Cost in Arizona: $40K to $120K+ (2026)",
       answerHtml: `<p>The spread on an <strong>RV garage</strong> is wide, <strong>$40,000 to $120,000 or more</strong> in Arizona in 2026, because the size jump between options is large. A simple tall detached garage for a single motorhome sits near the bottom. A large, finished, climate-controlled RV garage with a workshop, a bathroom, and a high-clearance door climbs past <strong>$120,000</strong>. These are 2026 planning ranges, not quotes, since prices move with steel, concrete, and labor costs. The two things that make an RV garage cost more than a normal garage are the <strong>tall door</strong> and the <strong>extra-tall walls and roof</strong> needed to fit a 12 to 14 foot Class A motorhome.</p>
 <p>Before you design one, you have to check <strong>local zoning</strong>, because height and setback limits decide how tall and where you can build. A tall RV garage can run into a city or county height cap. Below is how the cost breaks down and what the rules require.</p>
 <h2>What an RV garage costs in Arizona</h2>
@@ -14016,7 +14016,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "building-permit-cost-arizona",
       question: "How much does a building permit cost in Arizona?",
-      seoTitle: "How Much Is a Building Permit for a House in AZ?",
+      seoTitle: "How Much Is a Building Permit for a House in AZ? 2026",
       answerHtml: `<p>There is no single statewide permit fee in Arizona. Each city sets its own schedule, so the exact number depends on three things: which city or county issues the permit, how big the home is, and the <strong>valuation</strong> (the dollar value of the labor and materials). Run those variables together and a building permit for a new custom home usually costs between <strong>$2,000 and $10,000 or more</strong>. Some cities, like <strong>Scottsdale</strong>, base the building permit fee on <strong>square footage</strong>. Others base it on the construction value of the project. On top of the building permit, you almost always pay a separate <strong>plan review fee</strong> and, for new construction, <strong>development (impact) fees</strong>. Because these schedules change, confirm the current cost with your city before you budget.</p>
 <h2>What goes into an Arizona building permit cost</h2>
 <p>Your permit cost is rarely one fee. It is a stack of fees, and knowing each one keeps the final invoice from surprising you. For a new home, the main pieces are the building permit fee, the plan review fee, the trade permits, and development fees.</p>
