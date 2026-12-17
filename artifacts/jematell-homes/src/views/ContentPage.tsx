@@ -55,6 +55,7 @@ const WhyBuild = dynamic(() =>
   import("../components/WhyBuild").then((mod) => mod.WhyBuild),
 );
 import { ResponsiveImage } from "../components/ResponsiveImage";
+import { BG_LADDERS } from "../cta";
 import { useContactForm } from "../contact-form";
 import { EASE_OUT_EXPO } from "../motion";
 import { cityHeroWidths } from "../data/cityHeroWidths";
@@ -1035,9 +1036,20 @@ function renderCtaTitle(title: string) {
 
 function PageCTA({ title, body, bgImage }: { title?: string; body?: string; bgImage?: string }) {
   const { open: openContactForm } = useContactForm();
+  const ladder = bgImage ? BG_LADDERS[bgImage] : undefined;
   return (
     <section className="cta">
-      {bgImage
+      {ladder
+        ? <ResponsiveImage
+            name={ladder.name}
+            className="cta-bg"
+            alt=""
+            widths={ladder.widths}
+            sizes="100vw"
+            width={ladder.width}
+            height={ladder.height}
+          />
+        : bgImage
         ? <img src={bgImage} className="cta-bg" alt="" aria-hidden="true" loading="lazy" />
         : <ResponsiveImage
             name="cta-bg"

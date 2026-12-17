@@ -11,8 +11,11 @@ import { siteConfig } from "./config/siteConfig";
  * ladder a phone takes the 768w rung (about 25KB). The original stays the
  * <img> fallback.
  */
-const BG_LADDERS: Record<string, { name: string; widths: number[]; width: number; height: number }> = {
+export const BG_LADDERS: Record<string, { name: string; widths: number[]; width: number; height: number }> = {
   "/images/fp1849-cta.jpg": { name: "fp1849-cta", widths: [768, 1280, 1920, 2500], width: 3600, height: 2400 },
+  // Custom Homes' closing band (PageCTA in views/ContentPage.tsx): the
+  // original is 6191x4127 and 3.8MB; the 768w rung is about 15KB.
+  "/images/custom-homes-cta.jpg": { name: "custom-homes-cta", widths: [768, 1280, 1920, 2500], width: 6191, height: 4127 },
 };
 
 /**
