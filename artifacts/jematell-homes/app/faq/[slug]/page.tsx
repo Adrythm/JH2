@@ -8,7 +8,8 @@ import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { pageMetadata } from "@/seo/metadata";
 import { qaPageJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
-import { contentLastmod } from "@/seo/contentDates";
+import { contentLastmod, contentPublished } from "@/seo/contentDates";
+import heldBack from "@/data/heldBack.json";
 import { annotateHeadings } from "@/lib/detail";
 import { DetailShell } from "@/components/DetailShell";
 import { DetailDisclaimer } from "@/components/DetailParts";
@@ -57,6 +58,11 @@ export default async function FaqDetailPage({
   const article = annotateHeadings(detail.answerHtml || "");
   const path = `/faq/${detail.slug}`;
   const answerLastmod = contentLastmod(`faq:${detail.slug}`);
+  // A page the SEO trials hold back as a comparison keeps its markup as it
+  // is until the day in heldBack.json; then the entry comes out.
+  const answerPublished = (heldBack as Record<string, string>)[`faq:${detail.slug}`]
+    ? undefined
+    : contentPublished(`faq:${detail.slug}`);
   const primaryTopic = (() => {
     for (const ts of detail.topicSlugs) {
       const t = faqDataset.getTopic(ts);
@@ -101,11 +107,13 @@ export default async function FaqDetailPage({
           // dateModified is the day this answer's own seed entry last
           // changed in git (the sitemap's lastmod for this page), never the
           // seed's updatedDate, which is the same 2026-01-01 placeholder on
-          // every entry.
+          // every entry. datePublished is the day the answer first appeared
+          // on main (published.json, from the same git history).
           qaPageJsonLd({
             url: path,
             question: detail.question,
             answer: detail.answer,
+            ...(answerPublished ? { datePublished: answerPublished } : {}),
             ...(answerLastmod ? { dateModified: answerLastmod } : {}),
             ...(detail.categoryTitle ? { topic: detail.categoryTitle } : {}),
           }),
