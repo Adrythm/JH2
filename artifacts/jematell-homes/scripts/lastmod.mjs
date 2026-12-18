@@ -14,7 +14,10 @@
  * the route's own folder or file, leaving out commits marked `date: minor`
  * (markup only). Shared chrome (header, footer, layout) never moves a date.
  *
- *   node scripts/lastmod.mjs          write src/data/lastmod.json
+ * It also writes src/data/published.json: the day each FAQ answer first
+ * appeared on main, its QAPage datePublished.
+ *
+ *   node scripts/lastmod.mjs          write src/data/lastmod.json and published.json
  *   node scripts/lastmod.mjs --check  exit 1 when the file is out of date
  *
  * Run it after any content change, before committing (needs full git history:
@@ -29,6 +32,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const appRoot = path.resolve(here, "..");
 const repoRoot = path.resolve(appRoot, "../..");
 const outFile = path.join(appRoot, "src/data/lastmod.json");
+const publishedFile = path.join(appRoot, "src/data/published.json");
 const check = process.argv.includes("--check");
 
 function git(args) {
@@ -161,6 +165,30 @@ const put = (prefix, map) => {
 };
 
 put("faq", entryDates("lib/faq/src/seed.ts", faqItems));
+
+// The day each FAQ answer first appeared on main's first-parent line: its
+// QAPage datePublished (Question and acceptedAnswer). Google's Q&A report
+// warns when the field is missing; a build date would be wrong for every
+// answer written before it. Never later than the entry's lastmod.
+function firstSeen(rel, split, keysOf) {
+  const vs = versions(rel);
+  const seen = new Map();
+  for (let i = vs.length - 1; i >= 0; i--) {
+    const text = show(vs[i].sha, vs[i].path);
+    if (text == null) continue;
+    for (const k of keysOf(text)) if (!seen.has(k)) seen.set(k, vs[i].date);
+  }
+  const out = new Map();
+  for (const k of split(readFileSync(path.join(repoRoot, rel), "utf8")).keys()) out.set(k, seen.get(k) ?? today);
+  return out;
+}
+const published = {};
+// Only the slugs, as faqItems finds them: the first `slug:` after each `item({`.
+const faqSlugs = (text) => [...text.matchAll(/\n[ \t]*item\(\{[^]*?\bslug:\s*["'`]([^"'`]+)["'`]/g)].map((m) => m[1]);
+for (const [k, d] of firstSeen("lib/faq/src/seed.ts", faqItems, faqSlugs)) {
+  const mod = dates[`faq:${k}`];
+  published[`faq:${k}`] = mod && mod < d ? mod : d;
+}
 put("glossary", entryDates("artifacts/jematell-homes/src/data/glossary.json", jsonArray((e) => e.slug)));
 put("reference", entryDates("artifacts/jematell-homes/src/data/reference.json", jsonArray((e) => `${e.module}/${e.slug}`)));
 put("guide", entryDates("artifacts/jematell-homes/src/data/guides.json", jsonArray((e) => e.slug)));
@@ -234,16 +262,23 @@ if (!dates["page:gallery_skinner-custom"]) {
   if (ds.length) dates["page:gallery_skinner-custom"] = ds[ds.length - 1];
 }
 
-const sorted = Object.fromEntries(Object.keys(dates).sort().map((k) => [k, dates[k]]));
-const text = JSON.stringify(sorted, null, 1) + "\n";
+const sortedJson = (o) => JSON.stringify(Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]])), null, 1) + "\n";
+const outputs = [
+  [outFile, sortedJson(dates), Object.keys(dates).length],
+  [publishedFile, sortedJson(published), Object.keys(published).length],
+];
 if (check) {
-  const old = existsSync(outFile) ? readFileSync(outFile, "utf8") : "";
-  if (old !== text) {
-    console.error("lastmod: src/data/lastmod.json is out of date; run node scripts/lastmod.mjs");
-    process.exit(1);
+  for (const [file, text] of outputs) {
+    const old = existsSync(file) ? readFileSync(file, "utf8") : "";
+    if (old !== text) {
+      console.error(`lastmod: ${path.relative(appRoot, file)} is out of date; run node scripts/lastmod.mjs`);
+      process.exit(1);
+    }
   }
-  console.log(`lastmod: up to date (${Object.keys(sorted).length} sources)`);
+  console.log(`lastmod: up to date (${outputs[0][2]} sources, ${outputs[1][2]} first-published)`);
 } else {
-  writeFileSync(outFile, text);
-  console.log(`lastmod: wrote ${Object.keys(sorted).length} sources to src/data/lastmod.json`);
+  for (const [file, text, n] of outputs) {
+    writeFileSync(file, text);
+    console.log(`lastmod: wrote ${n} entries to ${path.relative(appRoot, file)}`);
+  }
 }

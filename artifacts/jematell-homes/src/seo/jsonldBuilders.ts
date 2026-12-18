@@ -146,7 +146,7 @@ export function qaPageJsonLd(opts: {
       inLanguage: "en-US",
       answerCount: 1,
       author: { "@id": SITE_URL + "/#organization" },
-      ...(datePublished ? { dateCreated: datePublished } : {}),
+      ...(datePublished ? { datePublished, dateCreated: datePublished } : {}),
       acceptedAnswer: {
         "@type": "Answer",
         "@id": pageUrl + "#answer",
