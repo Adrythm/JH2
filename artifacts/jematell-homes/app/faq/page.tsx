@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { faqDataset } from "@/data/faq";
 import { pageMetadata } from "@/seo/metadata";
-import { collectionJsonLd } from "@/seo/jsonldBuilders";
+import { collectionJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
 import { CTA } from "@/cta";
 import { FaqIndexClient, type FaqSearchItem } from "@/views/FaqIndexClient";
@@ -43,6 +43,12 @@ export default function FaqIndexPage() {
           description: INTRO_TEXT,
           url: "/faq",
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "FAQ", url: "/faq" },
+        ])}
       />
 
       <FaqIndexClient intro={INTRO} items={searchItems}>

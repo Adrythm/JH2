@@ -1,7 +1,7 @@
 import { blogs } from "@/data/blogs";
 import { blogSlugs } from "@/lib/routeList";
 import { pageMetadata } from "@/seo/metadata";
-import { collectionJsonLd } from "@/seo/jsonldBuilders";
+import { collectionJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
 import { BlogIndexClient, type BlogPostMeta } from "@/views/BlogIndexClient";
 import { CTA } from "@/cta";
@@ -49,6 +49,12 @@ export default function BlogIndexPage() {
           description: "Expert advice on home building, custom design, and life in Arizona.",
           url: "/blog",
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "Blog", url: "/blog" },
+        ])}
       />
       <BlogIndexClient posts={posts} />
 
