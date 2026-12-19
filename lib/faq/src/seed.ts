@@ -12948,7 +12948,7 @@ export const faqSeed: FaqSeed = {
 <ul>
 <li><a href="https://www.planning.org/pas/reports/report111.htm" target="_blank" rel="noopener noreferrer">American Planning Association (PAS Report): Floor Area Ratio definition and formula</a></li>
 <li><a href="https://www.tucsonaz.gov/Government/City-Information/Zoning-Rules-Planning/Zoning-Code" target="_blank" rel="noopener noreferrer">City of Tucson: Zoning Code (Unified Development Code, residential FAR)</a></li>
-<li><a href="https://www.paradisevalleyaz.gov/164/Zoning-Ordinance" target="_blank" rel="noopener noreferrer">Town of Paradise Valley: Zoning Ordinance (single-family floor area ratio)</a></li>
+<li><a href="https://library.municode.com/az/paradise_valley/codes/town_code?nodeId=APONOR" target="_blank" rel="noopener noreferrer">Town of Paradise Valley: Zoning Ordinance (single-family floor area ratio)</a></li>
 </ul>`,
       shortAnswer: "Floor area ratio (FAR) caps a home's total floor area as a multiple of the lot size. FAR equals floor area divided by lot area, so a 0.25 FAR on a 40,000-square-foot lot allows 10,000 square feet of floor area. In Arizona, Paradise Valley, Tucson, and parts of Phoenix use FAR for residential lots.",
       metaDescription: "Floor area ratio (FAR) caps a home's total floor area versus lot size. See the formula, a worked example, and which Arizona cities use FAR for residential lots.",
