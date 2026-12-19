@@ -7799,7 +7799,7 @@ export const faqSeed: FaqSeed = {
 <h2>Sources</h2>
 <ul>
 <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-construction-loan-en-108/" target="_blank" rel="noopener noreferrer">CFPB: What is a construction loan?</a></li>
-<li><a href="https://www.ecfr.gov/current/title-12/chapter-X/part-1024/subpart-A/section-1024.15" target="_blank" rel="noopener noreferrer">12 CFR 1024.15 (RESPA affiliated business arrangements)</a></li>
+<li><a href="https://www.ecfr.gov/current/title-12/chapter-X/part-1024/subpart-B/section-1024.15" target="_blank" rel="noopener noreferrer">12 CFR 1024.15 (RESPA affiliated business arrangements)</a></li>
 <li><a href="https://www.ecfr.gov/current/title-12/chapter-X/part-1024/subpart-A/section-1024.2" target="_blank" rel="noopener noreferrer">12 CFR 1024.2 (Definitions, including required use)</a></li>
 <li><a href="https://www.azleg.gov/ars/6/00941.htm" target="_blank" rel="noopener noreferrer">A.R.S. 6-941 (Mortgage banker definitions)</a></li>
 <li><a href="https://www.azleg.gov/ars/32/01158.htm" target="_blank" rel="noopener noreferrer">A.R.S. 32-1158 (Residential construction contract requirements)</a></li>
@@ -8912,7 +8912,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-construction-loan-en-108/" target="_blank" rel="noopener noreferrer">CFPB: What is a construction loan?</a></li>
 <li><a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/D/" target="_blank" rel="noopener noreferrer">CFPB: Appendix D to Part 1026 (Multiple-Advance Construction Loans)</a></li>
 <li><a href="https://difi.az.gov/licensing/mortgage-lending" target="_blank" rel="noopener noreferrer">Arizona DIFI: Mortgage Lending Licensing</a></li>
-<li><a href="https://www.ecfr.gov/current/title-7/section-3555.105" target="_blank" rel="noopener noreferrer">7 CFR 3555.105 (USDA guaranteed combination construction and permanent loans)</a></li>
+<li><a href="https://www.ecfr.gov/current/title-7/subtitle-B/chapter-XXXV/part-3555/subpart-C/section-3555.105" target="_blank" rel="noopener noreferrer">7 CFR 3555.105 (USDA guaranteed combination construction and permanent loans)</a></li>
 <li><a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener noreferrer">NMLS Consumer Access (look up a mortgage company or loan originator)</a></li>
 <li><a href="https://www.federalreserve.gov/releases/h15/" target="_blank" rel="noopener noreferrer">Federal Reserve: H.15 Selected Interest Rates</a></li>
 </ul>`,
