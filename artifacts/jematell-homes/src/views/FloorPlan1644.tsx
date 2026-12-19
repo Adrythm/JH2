@@ -5,6 +5,7 @@ import { m, MotionConfig } from "framer-motion";
 import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
 import { CTA } from "../cta";
 import { PlanHeroPicture } from "../components/PlanHeroPicture";
+import { planSrcSet, DRAWING_SIZES, CAROUSEL_SIZES } from "../lib/planImageLadders";
 
 const FADE_IN = {
   initial: { opacity: 0, y: 16 },
@@ -121,7 +122,7 @@ export default function FloorPlan1644() {
                     {d.label}
                     <span className="fp1849-zoom-hint" aria-hidden="true"><ZoomIn size={13} /> Enlarge</span>
                   </span>
-                  <img src={d.src} alt={d.alt} className="fp1849-drawing-img" loading="lazy" />
+                  <img src={d.src} srcSet={planSrcSet(d.src)} sizes={DRAWING_SIZES} alt={d.alt} className="fp1849-drawing-img" loading="lazy" />
                 </m.figure>
               ))}
             </div>
@@ -153,6 +154,8 @@ export default function FloorPlan1644() {
                   <img
                     key={`${slideIndex}-${offset}`}
                     src={img.src}
+                    srcSet={planSrcSet(img.src)}
+                    sizes={CAROUSEL_SIZES}
                     alt={img.alt}
                     className="fp1849-carousel-img"
                     loading="lazy"
