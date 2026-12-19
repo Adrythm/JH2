@@ -5,6 +5,7 @@ import { m, MotionConfig } from "framer-motion";
 import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
 import { CTA } from "../cta";
 import { PlanHeroPicture } from "../components/PlanHeroPicture";
+import { planSrcSet, DRAWING_SIZES } from "../lib/planImageLadders";
 
 /**
  * Generic floor-plan detail page. Content is passed in per plan so the many
@@ -46,7 +47,7 @@ const CRIST_JPG = /^(\/images\/gallery\/crist\/[^/]+)\.jpg$/;
 function carouselSrcSet(image: PlanImage): string | undefined {
   if (image.srcSet) return image.srcSet;
   const m = CRIST_JPG.exec(image.src);
-  return m ? `${m[1]}.webp` : undefined;
+  return m ? `${m[1]}.webp` : planSrcSet(image.src);
 }
 export interface PlanGallery {
   heading: string;
@@ -154,7 +155,7 @@ export default function FloorPlanDetail({
                     {d.label}
                     <span className="fp1849-zoom-hint" aria-hidden="true"><ZoomIn size={13} /> Enlarge</span>
                   </span>
-                  <img src={d.src} alt={d.alt} className="fp1849-drawing-img" loading="lazy" />
+                  <img src={d.src} srcSet={planSrcSet(d.src)} sizes={DRAWING_SIZES} alt={d.alt} className="fp1849-drawing-img" loading="lazy" />
                 </m.figure>
               ))}
             </div>
