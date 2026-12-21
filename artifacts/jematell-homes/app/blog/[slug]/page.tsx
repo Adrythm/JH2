@@ -12,6 +12,8 @@ import { contentLastmod } from "@/seo/contentDates";
 import { BlogPostBody } from "@/views/BlogPostBody";
 import { preload } from "react-dom";
 import cdnImageLadders from "@/data/cdnImageLadders.json";
+import blogPublished from "@/data/blogPublished.json";
+import heldBack from "@/data/heldBack.json";
 import blogImageLadders from "@/data/blogImageLadders.json";
 
 export const dynamicParams = false;
@@ -294,12 +296,18 @@ export default async function BlogPostPage({
   const bodyBlocks = bodyFor(data, title, heroImg);
 
   const path = `/blog/${slug}`;
+  // The post's original publish time on the old site (scripts/blog-published.mjs).
+  // A post the SEO trials hold back as a comparison keeps its markup as it is
+  // until the day in heldBack.json; then the entry comes out.
+  const published = (heldBack as Record<string, string>)[`blog:${slug}`]
+    ? undefined
+    : (blogPublished as Record<string, string>)[`blog:${slug}`];
 
   return (
     <main className="page blog-post">
       <JsonLd
         data={[
-          articleJsonLd({ title, description: data.description, url: path, image: heroImg, dateModified: contentLastmod(`blog:${slug}`) }),
+          articleJsonLd({ title, description: data.description, url: path, image: heroImg, datePublished: published, dateModified: contentLastmod(`blog:${slug}`) }),
           breadcrumbJsonLd([
             { name: "Home", url: "/" },
             { name: "Blog", url: "/blog" },
