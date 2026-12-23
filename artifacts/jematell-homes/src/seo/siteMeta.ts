@@ -14,6 +14,17 @@ export const DEFAULT_DESCRIPTION =
 
 export const DEFAULT_OG_IMAGE = "/opengraph.jpg";
 
+/** The business's own project photos, the same ones its Google listing shows. */
+const BUSINESS_PHOTOS: readonly string[] = [
+  DEFAULT_OG_IMAGE,
+  "/images/gallery/mccartney-spec-1849/front.jpg",
+  "/images/gallery/mccartney-spec-1849/kitchen.jpg",
+  "/images/gallery/mccartney-spec-1644/front.jpg",
+  "/images/gallery/mccartney-spec-1644/kitchen.jpg",
+  "/images/gallery/az-city-custom/front.jpg",
+  "/images/gallery/az-city-custom/kitchen.jpg",
+];
+
 /**
  * The Google Business Profile, as Google addresses it: the listing's Maps
  * page by its cid, and the office pin it shows. The hours below are the
@@ -118,7 +129,7 @@ export function buildSiteJsonLd(): object[] {
     "@id": SITE_URL + "/#business",
     name: brand.name,
     url: SITE_URL,
-    image: absoluteUrl(DEFAULT_OG_IMAGE),
+    image: BUSINESS_PHOTOS.map(absoluteUrl),
     logo: absoluteUrl("/images/logo.png"),
     telephone: contact.phone.display,
     email: contact.email.display,
