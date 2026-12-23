@@ -1471,6 +1471,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-a-home-theater-or-media-room-cost-to-build-in-arizona",
       question: "How much does a home theater or media room cost to build in Arizona?",
+      seoTitle: "Home Theater and Media Room Cost in Arizona",
       answerHtml: `<p>Expect to pay <strong>$20,000 to $100,000 or more</strong> in 2026 for a dedicated <strong>home theater</strong> in the Phoenix and Scottsdale metro. A simple media room with a large TV, a soundbar or basic surround system, and comfortable seating sits at the low end. A true dedicated theater with a projector, a 4K screen, in-wall speakers, acoustic treatment, tiered seating, and smart controls climbs past <strong>$100,000</strong>. These are 2026 planning ranges, not quotes, because gear and finish costs move fast. The real number depends on the size of the room, the equipment you pick, and how far you take the soundproofing and finishes.</p>
 <p>The difference between a media room and a dedicated theater drives most of the cost. A <strong>media room</strong> is a living space that also plays movies, usually with a TV and open seating. A <strong>dedicated theater</strong> is a purpose-built room, often windowless, with a projector, controlled lighting, sound isolation, and theater seating. Below is how the dollars break down and the Arizona-specific wrinkles, like the extra cooling a sealed, gear-packed room needs in the desert.</p>
 <h2>What a home theater costs in Arizona</h2>
@@ -1553,6 +1554,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "how-much-does-a-safe-room-or-storm-shelter-cost-in-an-arizona-custom-home",
       question: "How much does a safe room or storm shelter cost in an Arizona custom home?",
+      seoTitle: "Safe Room and Storm Shelter Cost in Arizona",
       answerHtml: `<p>A built-in <strong>safe room</strong> is one of the few luxury features where the money buys raw strength instead of finish. Expect roughly <strong>$8,000 to $30,000 or more</strong> in a 2026 metro Phoenix custom home, depending on size, the construction method, and the rated door. A closet-sized reinforced room for a family sits near the bottom. A larger room with a certified impact-rated door and vault finishes climbs higher. Treat these as 2026 planning ranges, not quotes, since concrete, steel, and door prices move within a building season. The door is usually the biggest single line item, because a properly tested safe-room door assembly can run several thousand dollars on its own.</p>
 <p>Here is the Arizona twist. A safe room is designed first for tornadoes and hurricanes, and Arizona has very low tornado risk compared with the Plains states. So most Arizona homeowners who build one are really after a <strong>hardened security vault</strong>, a room that doubles as a safe place for valuables, firearms, and family during a break-in, while still meeting the storm standards. Below is what drives the cost, the FEMA and ICC standards that define a real safe room, and how the security angle changes the calculation in the desert.</p>
 <h2>What a safe room costs in Arizona</h2>
@@ -9326,6 +9328,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "can-i-build-a-guest-house-without-a-kitchen-in-arizona",
       question: "Can I build a guest house without a kitchen in Arizona (and why would I)?",
+      seoTitle: "Guest House Without a Kitchen in Arizona",
       answerHtml: `<p>Leaving the kitchen out is often the whole point. In many Arizona cities, the <strong>kitchen is the line</strong> that separates a guest house from an <strong>accessory dwelling unit (ADU)</strong>. A building with a full kitchen, its own sleeping area, and a bathroom is a self-contained ADU you are usually allowed to rent. Take out the full kitchen, and in a city like Scottsdale it becomes a <strong>guest house</strong>, a stricter category that shares the main home's utilities and cannot be rented separately. So people skip the kitchen on purpose to build cheaper, simpler space for family or an office, accepting that the space will not earn rent. You still need a permit either way, and the city decides the category by what you build, not by what you call it.</p>
 <h2>The kitchen is what makes it an ADU instead of a guest house</h2>
 <p>A full kitchen is the feature that turns a small second building into a rentable ADU, so leaving it out keeps the building a guest house. Arizona state law defines an <strong>ADU</strong> in <strong>A.R.S. 9-461.18</strong> as "a self-contained living unit that is on the same lot or parcel as a single-family dwelling," one "that includes its own sleeping and sanitation facilities and that may include its own kitchen facilities." The phrase "may include its own kitchen" is the key. A full kitchen is what lets a unit function as an independent home, which is what makes it rentable.</p>
@@ -13194,6 +13197,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "why-do-gated-communities-require-a-construction-disturbance-or-naos-fence-in-arizona",
       question: "Why do gated communities require a construction disturbance or NAOS fence in Arizona?",
+      seoTitle: "Construction Disturbance and NAOS Fences in Arizona",
       answerHtml: `<p><strong>FireRock</strong> in <a href="/where-we-build/fountain-hills">Fountain Hills</a> requires that "temporary chain link fencing is required during the construction period," and <strong>Troon North</strong> in Scottsdale requires a disturbance fence "where NAOS or native landscape is at risk." Both rules do the same job: mark the line between the area you are allowed to grade and the <strong>Natural Area Open Space (NAOS)</strong> that must stay undisturbed. Crews, equipment, and material stay inside the fence, sometimes called a NAOS fence; the native plants, washes, and ground outside it stay protected. The fence is cheap insurance for the community against the most common and expensive construction mistake: tearing up protected desert that then has to be restored.</p>
 <p>This page explains what the fence is, why communities require it, what happens if desert outside it gets damaged, and how to handle the fence on your build. For the open-space rules behind it, see <a href="/faq/what-is-a-building-envelope-or-naos-easement-on-an-arizona-custom-lot">what is a building envelope or NAOS easement on an Arizona custom lot</a>.</p>
 <h2>What a construction disturbance fence is</h2>
@@ -13769,6 +13773,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-need-a-window-in-a-bedroom-home-office-or-pantry-by-code-in-arizona",
       question: "Do I need a window in a bedroom, home office, or pantry by code in Arizona?",
+      seoTitle: "Bedroom, Office and Pantry Windows by Code",
       answerHtml: `<p>Whether you need a window depends entirely on what the room is. A <strong>bedroom</strong> always needs one, because <strong>IRC Section R310</strong> requires an emergency escape window in every sleeping room, and no mechanical system can replace it. A <strong>habitable room</strong> like an office, den, or living space needs glazing (window area) equal to at least 8 percent of its floor area under <strong>IRC Section R303</strong>, but the code lets you skip the window if you add mechanical ventilation and electric light. A <strong>pantry, closet, laundry, or other non-habitable room</strong> needs no window at all. So the answer hinges on whether the room is a sleeping room, a habitable room, or neither.</p>
 <p>Below are the three rules, the numbers behind each, and the Arizona reasons you might want a window even where the code does not force one.</p>
 <h2>Bedrooms: a window is required, no exceptions</h2>
@@ -13800,7 +13805,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://up.codes/s/habitable-rooms" target="_blank" rel="noopener noreferrer">IRC R303.1 Habitable Rooms, light and ventilation with exceptions (UpCodes)</a></li>
 </ul>`,
       shortAnswer: "A bedroom always needs a window, because IRC R310 requires an emergency escape window in every sleeping room. A habitable office or living space needs glazing equal to 8 percent of its floor area under IRC R303, unless you add mechanical ventilation and electric light. A pantry, closet, or other non-habitable room needs no window at all.",
-      metaDescription: "Arizona code: bedrooms need an egress window (IRC R310), habitable rooms need 8% glazing (R303) or a mechanical alternative, pantries need none. Full breakdown.",
+      metaDescription: "Arizona code: bedrooms need an egress window (IRC R310), habitable rooms need 8% glazing (R303) or a mechanical alternative, pantries need none.",
       categorySlug: "permits-and-codes",
       topicSlugs: ["building-permits-arizona"],
       tags: ["permits", "research-phase"],
@@ -15748,6 +15753,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "can-adwr-or-maricopa-county-deny-a-building-permit-over-water-in-arizona",
       question: "Can ADWR or Maricopa County deny a building permit over water in Arizona?",
+      seoTitle: "Can ADWR or the County Deny a Permit Over Water?",
       answerHtml: `<p>Water can stop a building project in Arizona, but whether ADWR or Maricopa County can deny a permit over water depends entirely on the scale of what you are building. For a <strong>subdivision of six or more lots</strong> inside an <strong>Active Management Area (AMA)</strong>, which covers the Phoenix metro, the answer is a clear yes. A city, town, or county may approve the subdivision only if the developer first gets an <strong>assured water supply</strong> certificate from the <strong>Arizona Department of Water Resources (ADWR)</strong>, proving a 100-year supply. No certificate, no approval. For <strong>one home on an existing, legal lot</strong>, the settled rule is narrower. That single-home build does not have to clear the 100-year subdivision test, though you still must show the county a legal water source. The contested, fast-changing part is the middle ground: parcels created by <strong>lot splits</strong> that never proved a water supply. That corner of the law is unsettled, the state has moved to tighten it, and the rule that applies can turn on your specific parcel's history. This page separates what is settled from what is still moving, so you know which rules you are actually under.</p>
 <h2>The settled rule: subdivisions of six or more lots</h2>
 <p>The settled rule is that a county cannot approve a six-or-more-lot subdivision inside an AMA without an ADWR assured water supply certificate. This is the firm framework, codified for decades. <strong>A.R.S. 45-576</strong> requires that "a city, town or county may approve a subdivision plat only if the subdivider has obtained a certificate of assured water supply from the director" or has a written commitment of water service from a provider that holds a <strong>Designation of Assured Water Supply</strong>. ADWR runs this program under the 1980 Groundwater Management Act.</p>
@@ -15930,6 +15936,7 @@ export const faqSeed: FaqSeed = {
     item({
       slug: "do-i-need-a-whole-house-water-softener-or-treatment-system-on-a-new-arizona-home",
       question: "Do I need a whole-house water softener or treatment system on a new Arizona home?",
+      seoTitle: "Water Softeners for a New Arizona Home",
       answerHtml: `<p>Most new homes in the Phoenix and Scottsdale metro benefit from a <strong>whole-house water softener</strong>, because Arizona's water is some of the hardest in the country, often well above <strong>180 milligrams per liter (mg/L)</strong> as calcium carbonate, which the USGS classes as <strong>very hard</strong>. A softener solves the hard-water problem of scale and spotting, but it does not make unsafe water safe. For clean drinking water, add a <strong>reverse-osmosis (RO)</strong> unit at the kitchen sink. On a private well, do not guess: test the water first, then treat for <strong>arsenic</strong>, <strong>nitrate</strong>, or other contaminants only if the test shows them. The single most important move is to <strong>rough in the water-treatment loop</strong> while the home is being built, so you are not cutting into finished walls later.</p>
 <h2>Why Arizona water is so hard, and what a softener does</h2>
 <p>Arizona water is hard because of the minerals it picks up underground, and a softener removes them. <strong>Water hardness</strong> comes from dissolved <strong>calcium and magnesium</strong>. The USGS scale measures hardness in mg/L as calcium carbonate and sorts water into four bands: <strong>soft</strong> (0 to 60), <strong>moderately hard</strong> (61 to 120), <strong>hard</strong> (121 to 180), and <strong>very hard</strong> (more than 180). Much of the Phoenix metro's water sits at the very hard end, which is why glasses spot, fixtures crust over, and water heaters fail early.</p>

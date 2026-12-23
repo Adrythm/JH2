@@ -8,18 +8,15 @@ import type { Metadata } from "next";
 import { siteConfig } from "../config/siteConfig";
 import { DEFAULT_DESCRIPTION, DEFAULT_OG_IMAGE, absoluteUrl } from "./siteMeta";
 import { TITLE_PX, titleWidth } from "./titleWidth";
-import titleWithoutName from "../data/titleWithoutName.json";
 
 /**
- * Answer and reference pages whose search title gives its whole width to the
- * question when the name ending would push it past Google's cut (SEO program
- * rule 38: on FAQ, glossary, reference, blog and guide pages the name goes
- * when it does not fit whole; Google shows the site's name above the result
- * anyway). Listed page by page, so a page whose title is inside its four-week
- * cool-down or held as a trial's comparison keeps its ending until a later
- * change adds it here.
+ * Pages a reader opens for the answer, not for the builder: their search title
+ * gives its whole width to the question when the name ending would push it past
+ * Google's cut (SEO program rules 2 and 38; Google shows the site's name above
+ * the result anyway). The home, service, town and project pages keep the name,
+ * so a title there is worded to fit with it.
  */
-const WITHOUT_NAME: ReadonlySet<string> = new Set(titleWithoutName.paths);
+const ANSWER_PAGE = /^\/(faq|glossary|reference-library|blog|guides|financing)\//;
 
 export interface PageSeo {
   title?: string;
@@ -33,15 +30,15 @@ export interface PageSeo {
 
 /**
  * The old formatTitle logic: brands every non-empty title, pins the bare brand
- * otherwise. A listed page (WITHOUT_NAME) drops the " - Jematell Homes" ending
- * only when the branded title would run past Google's ~600px cut.
+ * otherwise. An ANSWER_PAGE drops the " - Jematell Homes" ending only
+ * when the branded title would run past Google's ~600px cut.
  */
 export function formatTitle(title?: string, canonical?: string): string {
   const brand = siteConfig.brand.name;
   const t = (title || "").trim();
   if (!t || t.toLowerCase() === brand.toLowerCase()) return brand;
   const branded = `${t} - ${brand}`;
-  if (canonical && WITHOUT_NAME.has(canonical) && titleWidth(branded) > TITLE_PX) return t;
+  if (canonical && ANSWER_PAGE.test(canonical) && titleWidth(branded) > TITLE_PX) return t;
   return branded;
 }
 
