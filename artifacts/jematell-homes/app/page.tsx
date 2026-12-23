@@ -5,7 +5,7 @@ import { WhyBuild } from "@/components/WhyBuild";
 import { CTA } from "@/cta";
 
 export const metadata = pageMetadata({
-  title: "Custom Home Builder in Scottsdale & Phoenix, AZ",
+  title: "Custom Home Builder in Scottsdale & Phoenix",
   description:
     "Family-owned custom home builder in Scottsdale, AZ, building on your lot in Rio Verde, Cave Creek and the Phoenix metro with upfront pricing and weekly updates.",
   canonical: "/",
