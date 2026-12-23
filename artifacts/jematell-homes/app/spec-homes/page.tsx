@@ -72,6 +72,8 @@ export default function SpecHomes() {
                 <p>
                   A spec house is a new home a builder plans, pays for and builds before it has a buyer, then sells move-in ready.
                   Ours are built on our own floor plans, for buyers who want a new home without the full design process.
+                  Right now they are going up in the Phoenix area on N. Roland Drive in Casa Grande, in Pinal County south of the metro,
+                  and on E. Dixileta Drive in the Rio Verde Foothills northeast of Scottsdale.
                 </p>
                 <p>
                   Our homes are designed with current trends in mind, and we never choose a price tag over quality.
