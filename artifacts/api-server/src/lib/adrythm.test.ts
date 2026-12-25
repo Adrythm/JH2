@@ -15,6 +15,7 @@ interface Captured {
   body: string;
   contentType: string | undefined;
   method: string | undefined;
+  deliveryKey: string | undefined;
 }
 
 /** A stand-in for AdRhythm that records what it received. */
@@ -29,7 +30,12 @@ async function withServer(
     let body = "";
     req.on("data", (c) => (body += c));
     req.on("end", () => {
-      captured.push({ body, contentType: req.headers["content-type"], method: req.method });
+      captured.push({
+        body,
+        contentType: req.headers["content-type"],
+        method: req.method,
+        deliveryKey: req.headers["idempotency-key"] as string | undefined,
+      });
       handler(req, res, hits);
     });
   });
@@ -138,8 +144,26 @@ test("retries a 500 and succeeds on the second attempt", async () => {
       const outcome = await postLeadToAdRhythm(FULL_LEAD);
       assert.equal(outcome, "sent");
       assert.equal(captured.length, 2);
+      // AdRhythm files both tries as one lead only when the key is a version 4
+      // UUID and the key and the body are the same on each.
+      assert.match(
+        captured[0].deliveryKey ?? "",
+        /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i,
+      );
+      assert.equal(captured[1].deliveryKey, captured[0].deliveryKey);
+      assert.equal(captured[1].body, captured[0].body);
     },
   );
+});
+
+test("gives each submission its own delivery key", async () => {
+  await withServer(ok, async (url, captured) => {
+    process.env.ADRYTHM_WEBHOOK_URL = url;
+    await postLeadToAdRhythm(FULL_LEAD);
+    await postLeadToAdRhythm(FULL_LEAD);
+    assert.ok(captured[0].deliveryKey);
+    assert.notEqual(captured[0].deliveryKey, captured[1].deliveryKey);
+  });
 });
 
 test("does not retry a 4xx — the same body would fail identically", async () => {

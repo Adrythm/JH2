@@ -8,6 +8,7 @@
  * A webhook outage must not cost someone their submission or make the form look
  * broken to them.
  */
+import { randomUUID } from "node:crypto";
 import { logger } from "./logger";
 
 /**
@@ -113,11 +114,20 @@ export async function postLeadToAdRhythm(lead: AdRhythmLead): Promise<AdRhythmOu
     return "skipped";
   }
 
+  // One key per submission, the same on both tries. When the first try was
+  // filed but its answer got lost, the key lets AdRhythm see the second as the
+  // same lead rather than a new one.
+  const deliveryKey = randomUUID();
+
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     try {
       const response = await fetch(endpoint, {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+          "Idempotency-Key": deliveryKey,
+        },
         body: JSON.stringify(payload),
         signal: AbortSignal.timeout(ATTEMPT_TIMEOUT_MS),
       });
