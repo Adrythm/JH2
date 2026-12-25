@@ -10,6 +10,7 @@ import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { pageMetadata } from "@/seo/metadata";
 import { articleJsonLd, breadcrumbJsonLd } from "@/seo/jsonldBuilders";
 import { JsonLd } from "@/seo/JsonLd";
+import { DEFAULT_OG_IMAGE } from "@/seo/siteMeta";
 import { contentLastmod } from "@/seo/contentDates";
 import { annotateHeadings, readingTime, formatDate, prepareGuideBody } from "@/lib/detail";
 import { enrichGuideBody } from "@/lib/guideEnrich";
@@ -128,7 +129,7 @@ export default async function GuideDetailPage({
     <main className="page faq-page faq-detail guide-detail">
       <JsonLd
         data={[
-          articleJsonLd({ title: guide.title, description: guide.summary, url: path, dateModified: updated }),
+          articleJsonLd({ title: guide.title, description: guide.summary, url: path, image: DEFAULT_OG_IMAGE, dateModified: updated }),
           breadcrumbJsonLd(crumbs),
         ]}
       />
