@@ -424,7 +424,9 @@ export default function ContactForm({ onClose, variant = "modal" }: ContactFormP
     } finally {
       setIsSubmitting(false);
     }
-  }, [isSubmitting, formData, safeTimeout]);
+    // The chip and message values belong here: left out, the callback keeps the
+    // blank ones from before the visitor chose, and every lead posts an empty selection.
+  }, [isSubmitting, formData, safeTimeout, manualMode, actionValue, topicValue, otherTopicValue, questionValue]);
 
   // When the inline form advances past step 1, lift into a full-screen portal
   // so the sentence builder has the same room as the regular floating modal.
