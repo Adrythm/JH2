@@ -13,6 +13,8 @@ export const DEFAULT_DESCRIPTION =
   "Jematell Homes is a family-owned Arizona custom home builder serving Scottsdale, Rio Verde, and the greater Phoenix metro: semi-custom and fully custom homes built with passion, integrity, and a personal touch.";
 
 export const DEFAULT_OG_IMAGE = "/opengraph.jpg";
+// The header's logo.png holds WebP bytes; schema names a true PNG on white, since Google asks for a logo that reads on white.
+export const SCHEMA_LOGO = "/images/logo-schema.png";
 
 /** The business's own project photos, the same ones its Google listing shows. */
 const BUSINESS_PHOTOS: readonly string[] = [
@@ -97,7 +99,7 @@ export function buildSiteJsonLd(): object[] {
     name: brand.name,
     legalName: "Jematell Homes, LLC",
     url: SITE_URL,
-    logo: absoluteUrl("/images/logo.png"),
+    logo: absoluteUrl(SCHEMA_LOGO),
     image: absoluteUrl(DEFAULT_OG_IMAGE),
     description: DEFAULT_DESCRIPTION,
     slogan: siteConfig.tagline,
@@ -130,7 +132,7 @@ export function buildSiteJsonLd(): object[] {
     name: brand.name,
     url: SITE_URL,
     image: BUSINESS_PHOTOS.map(absoluteUrl),
-    logo: absoluteUrl("/images/logo.png"),
+    logo: absoluteUrl(SCHEMA_LOGO),
     telephone: contact.phone.display,
     email: contact.email.display,
     priceRange: "$$$",
