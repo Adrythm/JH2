@@ -23,6 +23,7 @@ const SERVICE_PATHS = [
   "/spec-homes",
   "/build-on-your-lot",
   "/casitas-and-guest-houses",
+  "/design-build",
   "/rv-garages",
   "/luxury-home-builder",
 ];
