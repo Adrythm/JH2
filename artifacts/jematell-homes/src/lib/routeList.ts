@@ -65,6 +65,7 @@ export function getAllRoutes(): string[] {
     "/casitas-and-guest-houses",
     "/rv-garages",
     "/luxury-home-builder",
+    "/teardown-and-rebuild",
     "/about",
     "/contact",
     "/warranty",
