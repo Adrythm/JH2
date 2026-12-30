@@ -26,6 +26,7 @@ const SERVICE_PATHS = [
   "/casitas-and-guest-houses",
   "/rv-garages",
   "/luxury-home-builder",
+  "/teardown-and-rebuild",
 ];
 
 const MONEY_PATHS = new Set<string>([
