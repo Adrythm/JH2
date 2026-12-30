@@ -17,6 +17,7 @@ export function GET() {
     `## Key pages\n` +
     `- [Home](${SITE_URL}/)\n` +
     `- [Custom Homes](${SITE_URL}/custom-homes)\n` +
+    `- [Semi-Custom Homes](${SITE_URL}/semi-custom-homes): one of fifteen floor plans, adjusted to your lot and built on it\n` +
     `- [Spec Homes](${SITE_URL}/spec-homes)\n` +
     `- [Floor Plans](${SITE_URL}/floor-plans)\n` +
     `- [Build on Your Lot](${SITE_URL}/build-on-your-lot)\n` +
