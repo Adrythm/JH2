@@ -641,7 +641,7 @@ const LOCAL_GUIDE_LINKS: GuideLink[] = [
   // ---- External: Cave Creek + Carefree ----
   { re: /local events/i, href: "https://www.cavecreekaz.gov/254/Tourist-Info", external: true, only: "cave-creek" },
   { re: /Cave Creek Unified School District/i, href: "https://www.ccusd93.org", external: true },
-  { re: /Carefree Town Center/i, href: "https://www.carefree.org/page/carefree-town-center", external: true },
+  { re: /Carefree Town Center/i, href: "https://visitcarefree.com/", external: true },
   // ---- External: Fountain Hills ----
   { re: /scenic walking trails/i, href: "https://www.fountainhillsaz.gov/295/McDowell-Mountain-Preserve-Trails", external: true, only: "fountain-hills" },
   // fhusd.org serves a mismatched certificate; fhschools.org is the live site.

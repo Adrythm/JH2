@@ -16278,7 +16278,7 @@ export const faqSeed: FaqSeed = {
 <h2>Sources</h2>
 <ul>
 <li><a href="https://archives.hud.gov/offices/hsg/sfh/ref/sfh1-21b.cfm" target="_blank" rel="noopener noreferrer">HUD HOC Reference Guide: Individual Water Systems (cisterns/hauled water not acceptable; no waiver for new construction)</a></li>
-<li><a href="https://www.hud.gov/sites/dfiles/OCHCO/documents/4000.1hsgh-011823.pdf" target="_blank" rel="noopener noreferrer">HUD Handbook 4000.1 (FHA Single Family Housing Policy Handbook; individual water supply standards)</a></li>
+<li><a href="https://archives.hud.gov/offices/adm/hudclips/handbooks/hsgh/4000-1/HB-4000-1-2023-01-18.pdf" target="_blank" rel="noopener noreferrer">HUD Handbook 4000.1 (FHA Single Family Housing Policy Handbook; individual water supply standards)</a></li>
 <li><a href="https://www.azleg.gov/ars/45/00454.htm" target="_blank" rel="noopener noreferrer">A.R.S. 45-454 (Exemption of small non-irrigation wells; 35 gallons per minute domestic well)</a></li>
 <li><a href="https://www.azwater.gov/permitting-wells/well-record-search" target="_blank" rel="noopener noreferrer">Arizona Department of Water Resources: Well Record Search (well registration and records)</a></li>
 </ul>`,
@@ -16656,7 +16656,7 @@ export const faqSeed: FaqSeed = {
 <li><a href="https://www.azleg.gov/ars/45/00454.htm" target="_blank" rel="noopener noreferrer">A.R.S. 45-454 (Exemption of small non-irrigation wells; definitions)</a></li>
 <li><a href="https://www.extension.arizona.edu/sites/default/files/2024-08/az1810-2020.pdf" target="_blank" rel="noopener noreferrer">University of Arizona Cooperative Extension: A Guide for Operating Shared Water Wells in Arizona (az1810)</a></li>
 <li><a href="https://www.azwater.gov/permitting-wells/well-drilling-arizona" target="_blank" rel="noopener noreferrer">Arizona Department of Water Resources: Well Drilling in Arizona</a></li>
-<li><a href="https://www.hud.gov/sites/dfiles/OCHCO/documents/4000.1hsgh-011823.pdf" target="_blank" rel="noopener noreferrer">HUD Handbook 4000.1, FHA Single Family Housing Policy Handbook (revised January 18, 2023): Shared Wells and the shared well agreement provisions</a></li>
+<li><a href="https://archives.hud.gov/offices/adm/hudclips/handbooks/hsgh/4000-1/HB-4000-1-2023-01-18.pdf" target="_blank" rel="noopener noreferrer">HUD Handbook 4000.1, FHA Single Family Housing Policy Handbook (revised January 18, 2023): Shared Wells and the shared well agreement provisions</a></li>
 <li><a href="https://www.maricopa.gov/DocumentCenter/View/7476/Shared-Well-Agreement-Instructions-PDF" target="_blank" rel="noopener noreferrer">Maricopa County Environmental Services: Shared Well Easements/Agreements Guidance</a></li>
 <li><a href="https://www.maricopa.gov/6422/Shared-Wells-DD-2019-02" target="_blank" rel="noopener noreferrer">Maricopa County Planning and Development: Shared Wells, Department Directive DD-2019-02</a></li>
 <li><a href="https://www.azleg.gov/ars/49/00352.htm" target="_blank" rel="noopener noreferrer">A.R.S. 49-352 (Public water systems; definition)</a></li>
