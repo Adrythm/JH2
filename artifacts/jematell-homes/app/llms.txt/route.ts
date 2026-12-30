@@ -17,6 +17,7 @@ export function GET() {
     `## Key pages\n` +
     `- [Home](${SITE_URL}/)\n` +
     `- [Custom Homes](${SITE_URL}/custom-homes)\n` +
+    `- [Semi-Custom Homes](${SITE_URL}/semi-custom-homes): one of fifteen floor plans, adjusted to your lot and built on it\n` +
     `- [Spec Homes](${SITE_URL}/spec-homes)\n` +
     `- [Floor Plans](${SITE_URL}/floor-plans)\n` +
     `- [Build on Your Lot](${SITE_URL}/build-on-your-lot)\n` +
@@ -24,6 +25,7 @@ export function GET() {
     `- [Design-Build Custom Homes](${SITE_URL}/design-build): one team for the plans, the price, the permits and the build\n` +
     `- [RV Garages](${SITE_URL}/rv-garages): door sizes by RV class, slab, hookups, cost\n` +
     `- [Luxury Home Builder](${SITE_URL}/luxury-home-builder): how we design, price and build a high-end custom home in Phoenix and Scottsdale\n` +
+    `- [Teardown and Rebuild](${SITE_URL}/teardown-and-rebuild): demolition and a new custom home on the same lot, by one builder\n` +
     `- [Buy a Lot With Us](${SITE_URL}/buy-a-lot-with-us)\n` +
     `- [Financing](${SITE_URL}/financing): how construction-to-permanent loans work, plus a calculator\n` +
     `- [Gallery](${SITE_URL}/gallery)\n` +

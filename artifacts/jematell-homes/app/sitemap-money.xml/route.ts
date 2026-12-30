@@ -20,12 +20,14 @@ export const dynamic = "force-static";
  */
 const SERVICE_PATHS = [
   "/custom-homes",
+  "/semi-custom-homes",
   "/spec-homes",
   "/build-on-your-lot",
   "/casitas-and-guest-houses",
   "/design-build",
   "/rv-garages",
   "/luxury-home-builder",
+  "/teardown-and-rebuild",
 ];
 
 const MONEY_PATHS = new Set<string>([
