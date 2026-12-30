@@ -64,6 +64,7 @@ export function getAllRoutes(): string[] {
     "/build-on-your-lot",
     "/buy-a-lot-with-us",
     "/casitas-and-guest-houses",
+    "/design-build",
     "/rv-garages",
     "/luxury-home-builder",
     "/teardown-and-rebuild",
