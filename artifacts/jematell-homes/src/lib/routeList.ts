@@ -67,6 +67,7 @@ export function getAllRoutes(): string[] {
     "/design-build",
     "/rv-garages",
     "/luxury-home-builder",
+    "/modern-custom-homes",
     "/teardown-and-rebuild",
     "/about",
     "/contact",
