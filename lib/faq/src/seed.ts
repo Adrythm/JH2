@@ -1319,7 +1319,7 @@ export const faqSeed: FaqSeed = {
 <tr><td>You use the owner-builder exemption</td><td>No, it is for a home you will live in</td><td>The home must not be "intended for sale or for rent"</td></tr>
 </tbody>
 </table>
-<p>The third row catches people. If an owner-builder sells, rents or even lists the home within one year of completion, the law treats that as evidence it was built to sell. The permit office will ask as well. Under <a href="/reference-library/arizona-building-law/ars-32-1169-building-permit-license-proof-arizona">A.R.S. 32-1169</a>, a permit applicant signs a statement about the license, or gives the reason for claiming an exemption.</p>
+<p>The third row catches people. If an owner-builder sells, rents or even lists the home within one year of completion, the law treats that as evidence it was built to sell. The exception is a case against an owner-occupant, meaning someone who built the home to live in and not to sell or lease. The permit office will ask as well. Under <a href="/reference-library/arizona-building-law/ars-32-1169-building-permit-license-proof-arizona">A.R.S. 32-1169</a>, a permit applicant signs a statement about the license, or gives the reason for claiming an exemption.</p>
 <h2>How to build a spec home, step by step</h2>
 <ol>
 <li><strong>Start with the buyer.</strong> Look at what has sold near the lot in the last few months: size, bedrooms, garage and price. Build what sells there, not what you would like to live in.</li>
