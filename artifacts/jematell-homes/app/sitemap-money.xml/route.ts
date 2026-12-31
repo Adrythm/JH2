@@ -27,6 +27,7 @@ const SERVICE_PATHS = [
   "/design-build",
   "/rv-garages",
   "/luxury-home-builder",
+  "/modern-custom-homes",
   "/teardown-and-rebuild",
 ];
 
