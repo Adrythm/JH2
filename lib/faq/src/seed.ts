@@ -1260,7 +1260,7 @@ export const faqSeed: FaqSeed = {
       slug: "how-are-spec-homes-built-in-arizona",
       question: "How is a spec home built? (the spec home construction process)",
       answerHtml: `<p>Nobody is waiting on a buyer's decisions when a <strong>spec home</strong> goes up, because the builder takes on the financial risk alone: it buys the lot, picks the floor plan, chooses every finish, pays for the construction, and only then sells the finished house. The U.S. Census Bureau calls this a home "built for sale," which it defines as a house "built on builder's land with the intention of selling the house and land in one transaction." That is the core of the spec home process, and it means the build runs on the builder's schedule from start to finish.</p>
-<p>This page walks the actual steps, from the builder's first bet on a lot to the day you close. It is about the <strong>process</strong>, not the spec-versus-custom choice. If you want the side-by-side comparison of the two paths, see <a href="/faq/spec-home-vs-custom-home">spec home vs custom home</a>.</p>
+<p>This page walks the actual steps, from the builder's first bet on a lot to the day you close. It is about the <strong>process</strong>, not the spec-versus-custom choice. If you want the side-by-side comparison of the two paths, see <a href="/faq/spec-home-vs-custom-home">spec home vs custom home</a>. If you own a lot and want to build a house to sell, see <a href="/faq/building-spec-homes-in-arizona">what it takes to build a spec home</a>.</p>
 <h2>Step one: the builder picks the lot and the plan</h2>
 <p>The spec home process starts with the builder, not a buyer, making two bets at once: which lot to buy and which plan to build on it. The builder studies the local market, decides what kind of home will sell in a given area, then buys a lot that fits that home. In the Phoenix and Scottsdale metro, that might mean a four-bedroom single-story in Cave Creek or a larger two-story near <a href="/where-we-build/fountain-hills">Fountain Hills</a>, depending on what buyers in that pocket want.</p>
 <p>The builder then selects a floor plan. On a spec home the builder owns this decision completely. It chooses the room count, the ceiling heights, the garage size, the roofline, and how the house sits on the lot to handle the Arizona sun and monsoon drainage. The goal is broad appeal. A spec home is built to suit a typical buyer in that area, not one specific family, because the buyer does not exist yet.</p>
@@ -1300,6 +1300,83 @@ export const faqSeed: FaqSeed = {
       pillarBlogSlug: null,
       featured: false,
       sortOrder: 123,
+    }),
+    item({
+      slug: "building-spec-homes-in-arizona",
+      question: "What does it take to build a spec home in Arizona?",
+      seoTitle: "Building Spec Homes in Arizona: License, Loan, Tax",
+      answerHtml: `<p><strong>Building a spec home</strong> means putting up a house to sell before you have a buyer. In Arizona it takes six things: a lot buyers want, a plan that fits it, a <strong>licensed general contractor</strong>, a loan, a building permit, and enough cash to carry the house until it sells. Two Arizona rules surprise first-time spec builders. The owner-builder license exemption does not cover a home built to sell, and most sales inside city limits can owe a <strong>speculative builder tax</strong>.</p>
+<p>This page is for the person taking that risk, such as a lot owner or a small investor. If you want to buy a finished one, see our <a href="/spec-homes">spec homes</a> or read <a href="/faq/how-are-spec-homes-built-in-arizona">how a builder puts up a spec home</a>.</p>
+<h2>What is a spec home, and who builds them?</h2>
+<p>A <a href="/glossary/spec-home">spec home</a>, or spec house, is short for speculative home. Someone builds it on land they own, picks the plan and the finishes, and sells the house and the lot together. Most are built by home builders. Some are built by lot owners or investors who hire a builder. Whoever owns the project keeps the profit and carries the loss.</p>
+<h2>Who can legally build a home to sell in Arizona?</h2>
+<p>You have two legal routes, and both put a licensed contractor on the job. They come from <a href="/reference-library/arizona-building-law/ars-32-1121-owner-builder-exemption-arizona">A.R.S. 32-1121</a>.</p>
+<table>
+<thead><tr><th>Route</th><th>Can you sell when it is done?</th><th>What the law asks for</th></tr></thead>
+<tbody>
+<tr><td>You hold the contractor license</td><td>Yes</td><td>An active license that covers building houses</td></tr>
+<tr><td>You own the lot and act as the developer</td><td>Yes</td><td>A contract with a licensed general contractor, with the contractor's name and license number in all sales documents</td></tr>
+<tr><td>You use the owner-builder exemption</td><td>No, it is for a home you will live in</td><td>The home must not be "intended for sale or for rent"</td></tr>
+</tbody>
+</table>
+<p>The third row catches people. If an owner-builder sells, rents or even lists the home within one year of completion, the law treats that as evidence it was built to sell. The permit office will ask as well. Under <a href="/reference-library/arizona-building-law/ars-32-1169-building-permit-license-proof-arizona">A.R.S. 32-1169</a>, a permit applicant signs a statement about the license, or gives the reason for claiming an exemption.</p>
+<h2>How to build a spec home, step by step</h2>
+<ol>
+<li><strong>Start with the buyer.</strong> Look at what has sold near the lot in the last few months: size, bedrooms, garage and price. Build what sells there, not what you would like to live in.</li>
+<li><strong>Check the lot before you buy it.</strong> Confirm zoning, setbacks, water, sewer or septic, power, access and drainage. A cheap lot with a long utility run is not cheap. Our guide to <a href="/faq/how-to-find-out-if-you-can-build-on-a-lot-in-arizona">finding out if you can build on a lot</a> lists the checks.</li>
+<li><strong>Pick a proven plan.</strong> A plan that has been built before has fewer surprises. Keep the layout and finishes broad in appeal.</li>
+<li><strong>Price the whole job.</strong> Include the lot, site work, plans, permits, impact fees, construction, loan interest, insurance, property tax, sales commission, city tax and a reserve for surprises.</li>
+<li><strong>Line up the loan and the contractor.</strong> Look up the license with the Registrar of Contractors before you sign anything.</li>
+<li><strong>Get the permit.</strong> Allow 2 to 4 months for plan review and permitting, depending on the city or county.</li>
+<li><strong>Build it and pass each inspection.</strong> A spec home meets the same code as any other new house.</li>
+<li><strong>List it.</strong> Many builders list during construction, when buyers can walk the rooms. An early buyer may still get to pick a few finishes.</li>
+</ol>
+<h2>Where and when to build</h2>
+<p>Look for areas where new homes sell soon after they are finished and where few finished homes sit empty. In the Valley, that can mean an infill lot in Phoenix, an acre in Cave Creek or a lot in Casa Grande. Each draws a different buyer at a different price.</p>
+<p>Timing matters because the market you sell into is not the one you started in. Count the months from buying the lot to closing the sale. Then ask whether the numbers still work if prices slip or the house takes six extra months to sell.</p>
+<h2>How do you get funding for a spec house?</h2>
+<p>Most spec builders use a construction loan that pays out in stages and is repaid from the sale. It is a business loan on a house nobody has agreed to buy, so expect the lender to ask about your experience, cash and exit plan.</p>
+<p>Federal guidelines give banks a ceiling to work under. For construction of one- to four-family homes, a bank's loan limit should not exceed <strong>85% of the property's value</strong>. For raw land the figure is <strong>65%</strong>. Lenders can and do set lower limits, so plan to bring real money to the project. Our page on <a href="/faq/construction-loan-requirements-arizona">construction loan requirements</a> covers loans for a home you will live in.</p>
+<p>Financing also decides your profit. Interest runs every month until the sale closes, so a slow sale eats the margin first. Put at least six months of interest, insurance and utilities after completion in your budget.</p>
+<h2>How much profit is there in a spec home?</h2>
+<p>There is no set number, and the margin is thinner than most people expect. In a 2025 study by the National Association of Home Builders, single-family builders reported an average <strong>gross margin of 20.7%</strong> and a <strong>net margin of 8.7%</strong> for 2023. Those are averages for home building companies across the country. A first project with one house has less room for error.</p>
+<p>Spec homes can be cheaper to build than custom homes because the plan is settled and nobody changes it halfway. The house still costs what the lot, the labor and the finishes cost. For market ranges, see <a href="/faq/cost-to-build-a-house-per-square-foot-in-arizona">the cost to build per square foot in Arizona</a>. If you are asking how big a house $200,000 will build, divide it by the cost per square foot there, after you take out the lot and site work.</p>
+<h2>What is Arizona's speculative builder tax?</h2>
+<p>Arizona cities and towns tax the sale of improved property by a speculative builder. The <a href="https://azdor.gov/transaction-privilege-tax/contracting-guidelines/speculative-builder" target="_blank" rel="noopener noreferrer">Arizona Department of Revenue</a> explains how it works:</p>
+<ul>
+<li><strong>It covers you even if you hired the builder.</strong> A person who improves property through a contractor and then sells it counts.</li>
+<li><strong>Timing matters.</strong> The tax reaches custom, model and inventory homes, and other improved property sold before completion or within 24 months after substantial completion.</li>
+<li><strong>It starts from the full selling price.</strong> After the other deductions, a standard 35% deduction comes off. You may also get credit for city tax already paid on the construction.</li>
+<li><strong>It is due soon after the sale.</strong> The return and payment are due by the 20th of the month after closing.</li>
+<li><strong>Waiting may not avoid it.</strong> A home still unsold at 24 months can owe a separate owner-builder tax.</li>
+</ul>
+<p>As an example, take an $800,000 sale with no other deductions. The 35% deduction leaves $520,000 to be taxed at the city's rate, before any credits. There is an exception for a custom home the seller's own family lived in for at least six months, with limits on past sales and rentals. This is a city tax, so ask your tax adviser how it applies if the lot is outside city limits.</p>
+<h2>What do you still owe after it sells?</h2>
+<p>Selling does not end the job. A buyer can file a complaint against the licensed contractor within <a href="/reference-library/arizona-building-law/ars-32-1162-roc-complaint-time-limit-arizona">two years</a> of closing or moving in, whichever is first. The outer limit for most contract claims over the construction is <a href="/reference-library/arizona-building-law/ars-12-552-construction-statute-of-repose-arizona">eight years after substantial completion</a>, or up to nine for a defect found in the eighth year. That law also names a person who "develops and sells real property," so it is not only about the contractor.</p>
+<h2>Is a spec home a good idea for your lot?</h2>
+<p>It can be, if you have cash in reserve, a lot buyers want and a builder who knows the area. It is a poor fit if you need the money back by a fixed date. Compare it with selling the lot as it is, or <a href="/build-on-your-lot">building on your lot</a> for yourself.</p>
+<p>Jematell Homes builds custom homes on lots people already own, and we put up our own spec homes in areas such as Cave Creek and Casa Grande. We are licensed in Arizona, ROC# 339367. If you own a lot and want to know what it will allow, call <a href="tel:+16024215576">(602) 421-5576</a> or <a href="/contact">tell us about the lot</a>.</p>
+<p>This page is general information, not legal, tax or lending advice. Check your own project with an attorney, a tax adviser and your lender.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.azleg.gov/ars/32/01121.htm" target="_blank" rel="noopener noreferrer">A.R.S. 32-1121 (Persons not required to be licensed)</a></li>
+<li><a href="https://www.azleg.gov/ars/32/01169.htm" target="_blank" rel="noopener noreferrer">A.R.S. 32-1169 (Building permits; proof of valid license)</a></li>
+<li><a href="https://azdor.gov/transaction-privilege-tax/contracting-guidelines/speculative-builder" target="_blank" rel="noopener noreferrer">Arizona Department of Revenue: Speculative Builder</a></li>
+<li><a href="https://www.law.cornell.edu/cfr/text/12/appendix-A_to_subpart_A_of_part_365" target="_blank" rel="noopener noreferrer">12 CFR Part 365, Appendix A (Interagency Guidelines for Real Estate Lending Policies)</a></li>
+<li><a href="https://www.nahb.org/news-and-economics/press-releases/2025/04/nahbs-new-study-provides-statistics-and-data-on-builder-financial-performance" target="_blank" rel="noopener noreferrer">National Association of Home Builders: Builder financial performance study, April 2025</a></li>
+<li><a href="https://www.azleg.gov/ars/32/01162.htm" target="_blank" rel="noopener noreferrer">A.R.S. 32-1162 (Time limit for complaints)</a></li>
+<li><a href="https://www.azleg.gov/ars/12/00552.htm" target="_blank" rel="noopener noreferrer">A.R.S. 12-552 (Actions involving development of real property)</a></li>
+</ul>`,
+      shortAnswer: "Building a spec home in Arizona takes a lot buyers want, a plan that fits it, a licensed general contractor, a construction loan, a permit and enough cash to carry the house until it sells. The owner-builder exemption does not cover a home built to sell, and cities can charge a speculative builder tax on the sale.",
+      metaDescription: "Building spec homes in Arizona: who can legally build a house to sell, how the loan works, the steps, typical builder margins and the city tax due at sale.",
+      categorySlug: "building-in-the-desert",
+      topicSlugs: ["desert-build-essentials", "construction-financing"],
+      tags: ["desert-build", "research-phase"],
+      relatedFaqSlugs: ["how-are-spec-homes-built-in-arizona", "construction-loan-requirements-arizona", "how-to-find-out-if-you-can-build-on-a-lot-in-arizona", "can-i-be-my-own-general-contractor-arizona"],
+      relatedServiceSlugs: ["build-on-your-lot", "spec-homes"],
+      pillarBlogSlug: null,
+      featured: false,
+      sortOrder: 454,
     }),
     item({
       slug: "how-long-do-design-selections-take-for-a-custom-home",
