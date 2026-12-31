@@ -71,7 +71,7 @@ const PAGE_QA = [
   {
     question: "How much does a multigenerational home cost?",
     answer:
-      "A second suite adds a bathroom, plumbing, cooling and often a small kitchen, so it costs more than the same size house without one. We price yours from its plans and give you an itemized estimate before work starts.",
+      "A second suite adds a bathroom, plumbing, cooling and often a small kitchen, so it costs more than the same size house without one. We price yours from its plans, and on a cost-plus build you get an itemized estimate before we break ground.",
   },
   {
     question: "Can the suite be rented later?",
@@ -195,8 +195,8 @@ export default function MultigenerationalHomesPage() {
             <h2>Floor plans that already suit two households</h2>
             <ul>
               <li>
-                <strong><Link href="/floor-plans/2045">The 2045 plan</Link>.</strong>{" "}A single-story home with 2 bedrooms, 2.5 baths
-                and a casita attached to the house.
+                <strong><Link href="/floor-plans/2045">The 2045 plan</Link>.</strong>{" "}A single-story home with 2 bedrooms
+                and 2.5 baths. The second bedroom, with its own full bath, is a casita attached to the house.
               </li>
               <li>
                 <strong><Link href="/floor-plans/2997">The 2997 plan</Link>.</strong>{" "}A two-story home. The upstairs bonus room has
@@ -214,7 +214,7 @@ export default function MultigenerationalHomesPage() {
             </p>
 
             <h2>Plan the suite for the years ahead</h2>
-            <p>These cost little while the house is being framed and a lot to add later:</p>
+            <p>These are far easier to plan in now than to add later:</p>
             <ul>
               <li>A bedroom and full bath on the ground floor, with no step at the door.</li>
               <li>Doors and halls wide enough for a walker or a wheelchair.</li>
@@ -252,7 +252,8 @@ export default function MultigenerationalHomesPage() {
                 yet? Licensed real estate agents on our team can help you find one.
               </li>
               <li>
-                <strong>We design and price it.</strong>{" "}You see an itemized cost estimate before we break ground.
+                <strong>We design and price it.</strong>{" "}On a cost-plus build you see an itemized cost
+                estimate before we break ground. On one of our own plans we can quote a flat rate.
               </li>
               <li>
                 <strong>We permit and build.</strong>{" "}Allow 2 to 4 months for plan review and permitting. During the build you get a
