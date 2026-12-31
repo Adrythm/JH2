@@ -68,6 +68,7 @@ export function getAllRoutes(): string[] {
     "/rv-garages",
     "/luxury-home-builder",
     "/teardown-and-rebuild",
+    "/hillside-custom-homes",
     "/about",
     "/contact",
     "/warranty",

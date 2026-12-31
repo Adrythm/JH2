@@ -26,6 +26,7 @@ export function GET() {
     `- [RV Garages](${SITE_URL}/rv-garages): door sizes by RV class, slab, hookups, cost\n` +
     `- [Luxury Home Builder](${SITE_URL}/luxury-home-builder): how we design, price and build a high-end custom home in Phoenix and Scottsdale\n` +
     `- [Teardown and Rebuild](${SITE_URL}/teardown-and-rebuild): demolition and a new custom home on the same lot, by one builder\n` +
+    `- [Hillside Custom Homes](${SITE_URL}/hillside-custom-homes): how slope limits a home in Phoenix, Paradise Valley and Scottsdale, and how we plan one\n` +
     `- [Buy a Lot With Us](${SITE_URL}/buy-a-lot-with-us)\n` +
     `- [Financing](${SITE_URL}/financing): how construction-to-permanent loans work, plus a calculator\n` +
     `- [Gallery](${SITE_URL}/gallery)\n` +
