@@ -50,7 +50,7 @@ const PAGE_QA = [
   {
     question: "How much of a hillside lot can I build on?",
     answer:
-      "It depends on the town and the slope. Phoenix's hillside FAQ allows a single-family lot to develop 35 percent or 20,000 square feet, whichever is less. In Paradise Valley the share falls as the slope rises, from 60 percent at a 10 percent slope to about 34 percent at 15 percent.",
+      "It depends on the town and the slope. Phoenix's hillside FAQ allows a single-family lot to develop 35 percent or 20,000 square feet, whichever is less. Paradise Valley limits the ground you disturb outside the house: 60 percent of the lot at a 10 percent slope, falling to about 34 percent at 15 percent. The house and garage do not count toward that if they meet the setback and height rules.",
   },
   {
     question: "How tall can a hillside home be?",
@@ -142,8 +142,8 @@ export default function HillsideCustomHomesPage() {
         <div className="container container-narrow">
           <div className="dt-prose" data-testid="hillside-homes-answer">
             <p>
-              Jematell Homes designs and builds custom homes on sloped and view lots around Phoenix, Scottsdale, Cave Creek and the
-              rest of the Valley. On a hillside, the slope decides how much ground you can use, how tall the house can be and what the
+              Jematell Homes designs and builds custom homes around Phoenix, Scottsdale, Cave Creek and the rest of the Valley, and
+              we plan each one to its lot, sloped lots included. On a hillside, the slope decides how much ground you can use, how tall the house can be and what the
               site work involves. We work that out first, then draw the house to fit. We are family owned, based in Scottsdale and
               licensed in Arizona, {siteConfig.contact.roc}.
             </p>
@@ -192,7 +192,7 @@ export default function HillsideCustomHomesPage() {
                       </Link>
                     </td>
                     <td>Slope of 10% or more under the building pad, or land on the town&apos;s hillside map</td>
-                    <td>60% of the building site at a 10% slope, about 34% at 15%, less as it gets steeper</td>
+                    <td>Outside the house and garage, you may disturb 60% of the lot at a 10% slope, about 34% at 15%, less as it gets steeper</td>
                     <td>24 feet above natural grade</td>
                   </tr>
                   <tr>
@@ -217,7 +217,7 @@ export default function HillsideCustomHomesPage() {
               >
                 hillside questions and answers
               </a>
-              , and Scottsdale&apos;s from its{" "}
+              , dated 2005, and Scottsdale&apos;s from its{" "}
               <a
                 href="https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Codes+and+Ordinances/Citizens+Guide+to+ESL.pdf"
                 target="_blank"
@@ -272,10 +272,11 @@ export default function HillsideCustomHomesPage() {
                 review an early concept before you file full plans.
               </li>
               <li>
-                <strong>Draw to fit.</strong>{" "}The house, driveway, patio and pool all have to fit the ground you may disturb.
+                <strong>Draw to fit.</strong>{" "}The house, driveway, patio and pool all have to fit the city&apos;s or town&apos;s limits.
               </li>
               <li>
-                <strong>Price it.</strong>{" "}You get an itemized cost estimate, with the site work shown.
+                <strong>Price it.</strong>{" "}On a cost-plus build you get an itemized cost estimate before we break
+                ground, with the site work in it.
               </li>
               <li>
                 <strong>Permit and build.</strong>{" "}We handle the plans and permits, and you get a written update every week.
