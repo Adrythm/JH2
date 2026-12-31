@@ -46,7 +46,7 @@ const PAGE_QA = [
   {
     question: "How much does it cost to build a custom home in Phoenix?",
     answer:
-      "The lot, the size, the structure and the finishes set the price, and large glass and flat-roof detailing add to it. We price your home from its plans and give you an itemized cost estimate before we break ground. Our page on what a custom home costs in Phoenix covers typical figures for the area.",
+      "The lot, the size, the structure and the finishes set the price, and large glass and flat-roof detailing add to it. We price your home from its plans, and on a cost-plus build you get an itemized cost estimate before we break ground. Our page on what a custom home costs in Phoenix covers typical figures for the area.",
   },
   {
     question: "Can you work with my architect?",
@@ -186,8 +186,8 @@ export default function ModernCustomHomesPage() {
                 We help you put the tougher materials where the sun is hardest.
               </li>
               <li>
-                <strong>How open the plan is.</strong>{" "}Wide rooms without columns need bigger beams. An engineer sizes them before we
-                price the house, not after.
+                <strong>How open the plan is.</strong>{" "}Wide rooms without columns need bigger beams. That adds
+                to the price, so decide early which rooms need it.
               </li>
             </ul>
             <p>
@@ -229,12 +229,12 @@ export default function ModernCustomHomesPage() {
               </table>
             </div>
 
-            <h2>Modern homes we have built</h2>
+            <h2>Finished homes to look at</h2>
             <p>
-              See how these ideas look when they are finished. <Link href="/gallery/desert-retreat">Desert Retreat</Link> is a modern
+              <Link href="/gallery/desert-retreat">Desert Retreat</Link> is a modern
               custom home in Rio Verde with mountain views. <Link href="/gallery/twilight-house">Twilight House</Link> opens to a
               covered patio through a wide glass slider. <Link href="/gallery/modern-farmhouse">Modern Farmhouse</Link> is a two-story
-              home in Rio Verde.
+              home in Rio Verde. All three have pitched roofs, so look at them for the rooms, the finishes and the outdoor space.
             </p>
             <p>
               You can also start from one of our <Link href="/floor-plans">fifteen floor plans</Link> and change the outside, the glass
@@ -255,8 +255,8 @@ export default function ModernCustomHomesPage() {
                 structure where the design calls for it.
               </li>
               <li>
-                <strong>The price.</strong>{" "}You see an itemized cost estimate before we break ground. On a cost-plus build we share
-                the actual subcontractor bids.
+                <strong>The price.</strong>{" "}On a cost-plus build you see an itemized cost estimate before we
+                break ground, and we share the actual subcontractor bids.
               </li>
               <li>
                 <strong>Selections.</strong>{" "}Windows, doors, steel and tile are chosen before they hold up the job.
