@@ -22,6 +22,7 @@ export function GET() {
     `- [Floor Plans](${SITE_URL}/floor-plans)\n` +
     `- [Build on Your Lot](${SITE_URL}/build-on-your-lot)\n` +
     `- [Casitas and Guest Houses](${SITE_URL}/casitas-and-guest-houses): what each city allows, cost, and the ADU law\n` +
+    `- [Multigenerational Homes](${SITE_URL}/multigenerational-homes): private suites, attached casitas and guest houses planned for one family\n` +
     `- [Design-Build Custom Homes](${SITE_URL}/design-build): one team for the plans, the price, the permits and the build\n` +
     `- [RV Garages](${SITE_URL}/rv-garages): door sizes by RV class, slab, hookups, cost\n` +
     `- [Luxury Home Builder](${SITE_URL}/luxury-home-builder): how we design, price and build a high-end custom home in Phoenix and Scottsdale\n` +
