@@ -18,8 +18,9 @@ import { blogLinks, faqLinks, termLinks } from "@/lib/servicePageLinks";
  * is offered for any home. The page does not claim a finished garage at an
  * existing home: the one in the gallery was built with its house. Limits come
  * from the Maricopa County Zoning Ordinance (Section 806, December 10, 2025),
- * Phoenix's zoning questions sheet and the Surprise Land Development
- * Ordinance. No prices: this is a service page (rule 9e).
+ * Phoenix's zoning questions sheet (every page reads "Revised 1/29/13") and
+ * Surprise's proposed code edits (2026), which print the 55% note in Table
+ * 106-2c as existing language. No prices: this is a service page (rule 9e).
  */
 const PATH = "/add-an-rv-garage";
 
@@ -215,7 +216,7 @@ export default function AddAnRvGaragePage() {
                       In most residential zones, a separate garage in the rear can be 3 feet from the side and rear lines, up to 15 feet
                       tall and 6 feet from other buildings.
                     </td>
-                    <td>A garage for a tall coach can go over 15 feet. Ask the city where a taller one can stand.</td>
+                    <td>A garage for a tall coach often needs more than 15 feet. Ask the city where a taller one can stand.</td>
                   </tr>
                   <tr>
                     <td>
@@ -228,14 +229,18 @@ export default function AddAnRvGaragePage() {
                       </a>
                     </td>
                     <td>Single-family lots in the city&apos;s Category B may cover up to 55% of the lot if they have an RV garage.</td>
-                    <td>Find your lot&apos;s category before you rule a garage out.</td>
+                    <td>
+                      Find your lot&apos;s category before you rule a garage out. Then ask the city how tall a separate garage can be
+                      there.
+                    </td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p>
-              Phoenix&apos;s figures come from an undated city question sheet, so check them with the city. Anywhere, your zoning
-              district, a recorded easement or an HOA can be stricter. We confirm the limits for your address before
+              Phoenix&apos;s figures come from a city question sheet last revised in January 2013, so check them with the city.
+              Surprise&apos;s figure comes from a set of proposed code edits, which shows it as a rule the city already had. Anywhere,
+              your zoning district, a recorded easement or an HOA can be stricter. We confirm the limits for your address before
               anyone draws a full set of plans. For other towns, start with our{" "}
               <Link href="/reference-library/building-codes">building code library</Link>.
             </p>
