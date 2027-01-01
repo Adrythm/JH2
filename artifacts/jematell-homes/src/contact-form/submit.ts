@@ -3,6 +3,8 @@ import type { TrackingData } from "./analytics";
 export interface SubmitResult {
   success: boolean;
   error?: string;
+  /** Why it failed, in a short code for Analytics: `http_500`, `unconfirmed` or `network`. */
+  failure?: string;
 }
 
 /**
@@ -43,17 +45,18 @@ export async function submitContactForm(data: ContactSubmission): Promise<Submit
     });
 
     if (!res.ok) {
-      return { success: false, error: `Server responded with ${res.status}` };
+      return { success: false, error: `Server responded with ${res.status}`, failure: `http_${res.status}` };
     }
 
     const json = (await res.json()) as { success?: boolean };
     return json.success
       ? { success: true }
-      : { success: false, error: "Delivery was not confirmed." };
+      : { success: false, error: "Delivery was not confirmed.", failure: "unconfirmed" };
   } catch (err) {
     return {
       success: false,
       error: err instanceof Error ? err.message : "Network error",
+      failure: "network",
     };
   }
 }

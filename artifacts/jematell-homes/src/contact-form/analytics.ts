@@ -413,3 +413,19 @@ export function reportConversion(
     },
   });
 }
+
+/**
+ * Pushes `lead_form_failed` when a submission did not go through, so a broken
+ * form shows up in Analytics instead of looking like a quiet week. It is not a
+ * lead: no conversion tag listens for it. Carries only the failure code and
+ * the page, never anything the visitor typed.
+ */
+export function reportFormFailure(reason: string): void {
+  if (typeof window === "undefined") return;
+  const w = window as DataLayerWindow;
+  w.dataLayer = w.dataLayer || [];
+  w.dataLayer.push({
+    event: "lead_form_failed",
+    form_failure: { reason, page: window.location.pathname },
+  });
+}

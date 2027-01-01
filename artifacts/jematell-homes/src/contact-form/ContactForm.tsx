@@ -3,7 +3,7 @@ import { useEffect, useRef, useCallback, useState } from "react";
 import { createPortal } from "react-dom";
 import { m, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Check, Phone, ArrowRight, ChevronLeft, Send, X } from "lucide-react";
-import { loadGTM, reportConversion, getTrackingData, newTransactionId, noteLeadToTag } from "./analytics";
+import { loadGTM, reportConversion, reportFormFailure, getTrackingData, newTransactionId, noteLeadToTag } from "./analytics";
 import { submitContactForm } from "./submit";
 import { siteConfig } from "./siteConfig";
 import { useSafeTimeouts } from "./useSafeTimeouts";
@@ -414,6 +414,7 @@ export default function ContactForm({ onClose, variant = "modal" }: ContactFormP
         noteLeadToTag(transactionId);
       } else {
         console.error("Form submission error:", result.error);
+        reportFormFailure(result.failure ?? "unknown");
         setSubmitError(true);
         recentSubs.current.delete(hash);
       }
