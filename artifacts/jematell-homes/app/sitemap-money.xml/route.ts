@@ -30,6 +30,7 @@ const SERVICE_PATHS = [
   "/luxury-home-builder",
   "/modern-custom-homes",
   "/teardown-and-rebuild",
+  "/hillside-custom-homes",
 ];
 
 const MONEY_PATHS = new Set<string>([

@@ -70,6 +70,7 @@ export function getAllRoutes(): string[] {
     "/luxury-home-builder",
     "/modern-custom-homes",
     "/teardown-and-rebuild",
+    "/hillside-custom-homes",
     "/about",
     "/contact",
     "/warranty",
