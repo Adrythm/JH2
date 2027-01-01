@@ -14079,7 +14079,7 @@ export const faqSeed: FaqSeed = {
 <h2>Other rules that come with new windows</h2>
 <ul>
 <li><strong>Safety glass.</strong> Glass beside a door, near a tub or close to the floor usually has to be tempered. See <a href="/reference-library/code-library/irc-r308-safety-glazing">where safety glazing is required</a>.</li>
-<li><strong>Pools.</strong> If the house wall is part of the pool barrier, Arizona law asks for a latch at least 54 inches above the floor on bedroom escape windows that open to the pool. Other opening windows with the same access need that latch, a screwed-in screen or a lock that limits the opening to 4 inches.</li>
+<li><strong>Pools.</strong> If the house wall is part of the pool barrier, Arizona law gives you choices. They include a separate barrier at least 4 feet high, a motorized safety cover, or latches on the doors and windows. If you go with latches, a bedroom escape window that opens to the pool needs one at least 54 inches above the floor. Other opening windows there need that latch, a screwed-in screen or a lock that limits the opening to 4 inches. Your city can be stricter. See <a href="/reference-library/arizona-building-law/ars-36-1681-pool-barrier-requirements-arizona">Arizona's pool barrier law</a>.</li>
 <li><strong>Wind and water.</strong> The window should carry a performance label and be flashed the way the maker says. See <a href="/reference-library/code-library/irc-r609-exterior-windows-and-doors">exterior window rules</a>.</li>
 <li><strong>HOA.</strong> Frame color, grids and tint often need approval even when the city does not care.</li>
 </ul>
