@@ -13972,6 +13972,84 @@ export const faqSeed: FaqSeed = {
       sortOrder: 370,
     }),
     item({
+      slug: "do-i-need-a-permit-to-build-a-fence-in-arizona",
+      question: "Do I need a permit to build a fence in Arizona?",
+      seoTitle: "Do You Need a Permit to Build a Fence in Arizona?",
+      answerHtml: `<p>It depends on the city or county, because Arizona has no single statewide fence rule. <strong>Phoenix</strong> asks for a permit on any new fence over <strong>3 feet</strong>. <strong>Surprise</strong> and unincorporated <strong>Maricopa County</strong> start at <strong>6 feet</strong>. <strong>Cottonwood</strong> wants one for any perimeter fence. A pool barrier, a retaining wall or a fence near a wash can need a permit at a lower height, so check the lot before you buy materials.</p>
+<h2>Fence permit rules by city and county</h2>
+<p>These are the lines each place prints in its own code or handout. Height is the first test, not the only one.</p>
+<table>
+<thead><tr><th>Where</th><th>A fence needs a permit when</th><th>What else to know</th></tr></thead>
+<tbody>
+<tr><td>Phoenix</td><td>It is over 3 feet high</td><td>From 3 to 7 feet the permit only checks city code and zoning</td></tr>
+<tr><td>Unincorporated Maricopa County</td><td>It is over 6 feet high</td><td>Hillside lots and pool barriers need one too, and drainage has its own permit</td></tr>
+<tr><td>Surprise</td><td>It is over 6 feet high</td><td>Pool barriers are left out of the exemption</td></tr>
+<tr><td>Bullhead City</td><td>It is over 6 feet high, or it sits in a zoning setback area</td><td>Anything not on the city's exempt list should be assumed to need a permit</td></tr>
+<tr><td>Cottonwood</td><td>You build, rebuild or alter any perimeter fence or wall</td><td>Livestock fences in the General Agriculture zone are excepted</td></tr>
+</tbody>
+</table>
+<p>We keep separate pages for towns where we build: <a href="/reference-library/building-codes/scottsdale-block-wall-and-fence-permit">Scottsdale</a>, <a href="/reference-library/building-codes/paradise-valley-fence-and-site-wall-permit">Paradise Valley</a>, <a href="/reference-library/building-codes/fountain-hills-masonry-block-wall-permit">Fountain Hills</a>, <a href="/reference-library/building-codes/apache-junction-fence-wall-and-retaining-wall-permit">Apache Junction</a> and <a href="/reference-library/building-codes/pinal-county-wall-and-fence-permit">Pinal County</a>. Not sure whose rules apply? See <a href="/faq/how-do-i-know-if-my-lot-is-in-the-city-or-unincorporated-county-arizona">how to tell if a lot is in the city or the county</a>.</p>
+<h2>How Phoenix handles fence permits</h2>
+<p>Phoenix adopted its current building code in June 2025, and it took effect on August 1, 2025. It sorts fences into three groups:</p>
+<ul>
+<li><strong>3 feet or lower:</strong> no permit, unless the fence is a swimming pool barrier.</li>
+<li><strong>Between 3 and 7 feet:</strong> a permit that covers city code and zoning only. This is the usual backyard block wall.</li>
+<li><strong>Over 7 feet:</strong> a permit with structural calculations and details, according to the city's fence guideline.</li>
+</ul>
+<p>The new code also lists one exemption many owners miss. At a single-family home, you can replace an existing permitted fence without a new permit if the material, height and location all stay the same. Change any one of the three and the exemption is gone.</p>
+<p>The city's guideline says zoning limits most front yard fences to 3 feet, and the same goes for the visibility triangles at driveways and street corners.</p>
+<h2>Can I put up a 7ft fence?</h2>
+<p>You often can put up a 7ft fence in a back or side yard, but plan on a permit. In Phoenix a 7 foot fence sits at the top of the zoning-only permit. In unincorporated Maricopa County it is over the 6 foot line, so it needs a building permit. In Cottonwood, back yard fences stop at 6 feet unless the city approves a conditional use permit.</p>
+<h2>Can you have a 10 ft privacy fence?</h2>
+<p>You usually cannot have a 10 ft privacy fence along a property line. Maricopa County's zoning ordinance caps fences and walls in residential districts at <strong>8 feet</strong> outside the area where a house could stand. In the required front yard, anything above 3 feet 6 inches has to be at least 80 percent see-through. Cities set their own limits, and a taller wall normally means asking for a variance. Before you design one, ask how your city measures height. On a slope, the side you measure from can change the answer.</p>
+<h2>What are the legal requirements for a fence in Arizona?</h2>
+<p>The legal requirements for a fence come from three places: the local building code, local zoning and, where you have one, the HOA. State law adds its own rule for pools. These are the ones that catch people on a fence low enough to look exempt:</p>
+<ul>
+<li><strong>Pool barriers.</strong> Arizona law calls for a barrier of at least 5 feet around many home pools, measured on the outside. Gates have to close and latch on their own. See <a href="/reference-library/arizona-building-law/ars-36-1681-pool-barrier-requirements-arizona">Arizona's pool barrier law</a>.</li>
+<li><strong>Retaining walls.</strong> The limits are lower than for fences. Maricopa County starts at 18 inches. Phoenix exempts only walls up to 40 inches with no extra load behind them.</li>
+<li><strong>Fences that affect water.</strong> Maricopa County asks for a drainage clearance permit for any fence or wall that changes how runoff has always crossed the land, whatever its height. Its planning directive sets the line at 1 foot.</li>
+<li><strong>Floodplains.</strong> The county requires a floodplain use permit for any fence in a mapped special flood hazard area.</li>
+</ul>
+<p>Open wire strand or pipe rail fencing with no mesh is the county's main exception. It needs no permit unless it is in a floodplain or sets up the main use of the land.</p>
+<h2>What happens if you build a fence without a permit?</h2>
+<p>The city can cite you, charge more for a late permit and make you take the fence down. Cottonwood's handout lists fines and removal at the owner's cost. Phoenix lists a citation, added fees and possible removal, and warns that the problem often shows up when you sell. Our page on <a href="/faq/what-happens-if-you-build-without-a-permit-in-arizona">building without a permit in Arizona</a> covers how to fix it.</p>
+<h2>Who pulls the permit, and how long does it take?</h2>
+<p>You or your fence contractor can apply. Arizona lets an unlicensed person do small jobs under $1,000, but that exemption does not apply when the work needs a local building permit. So if your fence needs a permit, hire a licensed contractor or do the work yourself on your own home.</p>
+<p>Most counters ask for the same things:</p>
+<ol>
+<li>A site plan with lot lines, buildings, easements and the fence location.</li>
+<li>The height, length and material of each run.</li>
+<li>A wall detail, either the city's standard one or a drawing sealed by an engineer.</li>
+<li>HOA approval, if your neighborhood has one. The HOA can be stricter than the city.</li>
+</ol>
+<p>Review times and fees change by city, so ask the counter for today's figures. See <a href="/faq/building-permit-cost-arizona">what a building permit costs in Arizona</a>. Keep the fence out of easements, and call 811 before you dig.</p>
+<h2>Planning walls with a new home</h2>
+<p>It is easier to settle walls while the house is being designed. The grading plan, the pool and the wall heights all affect each other. Jematell Homes plans them together on the <a href="/custom-homes">custom homes</a> we build and when we <a href="/build-on-your-lot">build on your lot</a>. We do not take on fence-only jobs. If you are planning a new home, call <a href="tel:+16024215576">(602) 421-5576</a> or <a href="/contact">tell us about your lot</a>.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/codes-ordinances/amendmentcodes/2024-ibc-ch1.pdf" target="_blank" rel="noopener noreferrer">City of Phoenix: 2024 building code amendments, Section 105.2, Work exempt from permit</a></li>
+<li><a href="https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/trt/external/dsd_trt_pdf_00181.pdf" target="_blank" rel="noopener noreferrer">City of Phoenix: Required Permits for Fences and Retaining Walls (TRT 00181)</a></li>
+<li><a href="https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/trt/external/dsd_trt_pdf_00576r.pdf" target="_blank" rel="noopener noreferrer">City of Phoenix: Owner's Guide to Residential Permits</a></li>
+<li><a href="https://www.maricopa.gov/DocumentCenter/View/4785/P-18---Zoning-Ordinance-PDF" target="_blank" rel="noopener noreferrer">Maricopa County Zoning Ordinance, Article 811.5, Fences, Walls and Retaining Walls</a></li>
+<li><a href="https://www.maricopa.gov/DocumentCenter/View/5689/Fence-Wall-and-Pool-Barrier-Requirements-DD-5012-01-PDF" target="_blank" rel="noopener noreferrer">Maricopa County: Fence, Wall and Pool Barriers directive DD-5012-01</a></li>
+<li><a href="https://content.civicplus.com/api/assets/az-surprise/344d569f-02e5-4c61-a40d-31dbc21580a3" target="_blank" rel="noopener noreferrer">City of Surprise: Amendments to the 2024 International Codes, Section 105.2</a></li>
+<li><a href="https://www.bullheadcityaz.gov/media/2mgk0kl1/work-exempt-from-permits-072025.pdf" target="_blank" rel="noopener noreferrer">City of Bullhead City: Work Exempt From Permits</a></li>
+<li><a href="https://www.cottonwoodaz.gov/DocumentCenter/View/3150/Fence-Regulations--Permitting" target="_blank" rel="noopener noreferrer">City of Cottonwood: Fence Regulations and Permitting</a></li>
+<li><a href="https://www.azleg.gov/ars/36/01681.htm" target="_blank" rel="noopener noreferrer">A.R.S. 36-1681, Pool enclosures</a></li>
+<li><a href="https://www.azleg.gov/ars/32/01121.htm" target="_blank" rel="noopener noreferrer">A.R.S. 32-1121, Persons not required to be licensed</a></li>
+</ul>`,
+      shortAnswer: "It depends on where the fence goes. Phoenix requires a permit for a new fence over 3 feet. Surprise and unincorporated Maricopa County require one over 6 feet, and Cottonwood requires one for any perimeter fence. Pool barriers and retaining walls have their own, stricter rules.",
+      metaDescription: "Phoenix wants a permit for a new fence over 3 feet. Surprise and Maricopa County start at 6 feet. See the rules by city, height limits and what is exempt.",
+      categorySlug: "permits-and-codes",
+      topicSlugs: ["building-permits-arizona"],
+      tags: ["permits", "research-phase"],
+      relatedFaqSlugs: ["what-happens-if-you-build-without-a-permit-in-arizona", "building-permit-cost-arizona", "do-i-need-a-permit-to-build-a-shed-or-detached-structure-in-arizona", "how-do-i-know-if-my-lot-is-in-the-city-or-unincorporated-county-arizona"],
+      relatedServiceSlugs: ["custom-homes", "build-on-your-lot"],
+      pillarBlogSlug: null,
+      featured: false,
+      sortOrder: 455,
+    }),
+    item({
       slug: "do-i-need-a-soils-or-geotechnical-report-and-what-triggers-special-foundation-requirements-in-arizona",
       question: "Do I need a soils or geotechnical report, and what triggers special foundation requirements in Arizona?",
       seoTitle: "Soils and Geotechnical Reports in Arizona",
