@@ -172,8 +172,8 @@ export default function AddAnRvGaragePage() {
             <h2>Will an RV garage fit on your lot?</h2>
             <p>
               With the house already there, part of your building allowance is spent. Cities limit how much of a lot buildings can
-              cover, and your house counts toward that limit. Each place also says how close a separate garage can sit to
-              the property line. Three examples:
+              cover, and your house counts toward that limit. Cities and counties also set how close a separate garage can sit to
+              the property line. Here are some of those rules in three places:
             </p>
             <div className="dt-tablewrap" tabIndex={0} role="region" aria-label="Rules for a separate garage by place">
               <table>
