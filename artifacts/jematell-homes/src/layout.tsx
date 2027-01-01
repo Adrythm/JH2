@@ -376,7 +376,8 @@ export function Footer() {
       </div>
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
-          <span>&copy; {new Date().getFullYear()} {siteConfig.brand.name}. All rights reserved.</span>
+          {/* The saved page holds the year it was built; the warning is off so a browser in a later year keeps it instead of redrawing the page. */}
+          <span suppressHydrationWarning>&copy; {new Date().getFullYear()} {siteConfig.brand.name}. All rights reserved.</span>
           <span className="footer-bottom-contact">
             <a href={siteConfig.contact.email.href}>{siteConfig.contact.email.display}</a>
             <span className="footer-bottom-sep" aria-hidden="true">·</span>
