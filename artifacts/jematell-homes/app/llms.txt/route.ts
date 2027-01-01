@@ -25,6 +25,7 @@ export function GET() {
     `- [Multigenerational Homes](${SITE_URL}/multigenerational-homes): private suites, attached casitas and guest houses planned for one family\n` +
     `- [Design-Build Custom Homes](${SITE_URL}/design-build): one team for the plans, the price, the permits and the build\n` +
     `- [RV Garages](${SITE_URL}/rv-garages): door sizes by RV class, slab, hookups, cost\n` +
+    `- [Add an RV Garage](${SITE_URL}/add-an-rv-garage): an RV garage for a home you already own, what fits and what to check\n` +
     `- [Luxury Home Builder](${SITE_URL}/luxury-home-builder): how we design, price and build a high-end custom home in Phoenix and Scottsdale\n` +
     `- [Modern Custom Homes](${SITE_URL}/modern-custom-homes): modern and contemporary homes designed for desert heat, the lot and the HOA\n` +
     `- [Teardown and Rebuild](${SITE_URL}/teardown-and-rebuild): demolition and a new custom home on the same lot, by one builder\n` +
