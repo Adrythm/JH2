@@ -9560,7 +9560,7 @@ export const faqSeed: FaqSeed = {
 <p>An HOA controls the exterior appearance of your home, not the inside, so the first question is whether your remodel changes anything visible from outside. If it does not, the HOA usually has no say. If it does, you likely need approval before you begin.</p>
 <ul><li><strong>Interior remodels rarely need HOA approval.</strong> Redoing a kitchen, a bathroom, flooring, or an interior wall is between you, your builder, and the city. The HOA does not review work no neighbor can see. You still need your city permit for structural, electrical, or plumbing work.</li><li><strong>Exterior remodels usually need approval.</strong> New paint colors, a new roof or roof color, new windows or garage doors, stucco changes, a wall or gate, hardscape, and any addition change the look of the property, so the design committee reviews them.</li></ul>
 <p>The line is visibility. A gut remodel of your interior can move ahead once you have the city permit. Repainting the exterior a new color, even if the city needs no permit for paint, still needs HOA approval in most Scottsdale communities.</p>
-<p>There are a few gray areas worth flagging. New windows can be an exterior change if the frame color or style is visible, even when the glass swap is mostly interior work. A skylight, a new exterior door, or a larger window opening is almost always reviewable. Rooftop equipment like a new HVAC condenser or solar can be visible from the street or a neighbor's second story, which brings the design committee in. When you are unsure whether an item is visible enough to need review, ask the HOA in writing before you order materials. A short email now is cheaper than replacing a finished feature later.</p>
+<p>There are a few gray areas worth flagging. New windows can be an exterior change if the frame color or style is visible, even when the glass swap is mostly interior work. The city has its own test, covered in <a href="/faq/do-i-need-a-permit-to-replace-windows-in-arizona">when replacing windows needs a permit</a>. A skylight, a new exterior door, or a larger window opening is almost always reviewable. Rooftop equipment like a new HVAC condenser or solar can be visible from the street or a neighbor's second story, which brings the design committee in. When you are unsure whether an item is visible enough to need review, ask the HOA in writing before you order materials. A short email now is cheaper than replacing a finished feature later.</p>
 <h2>What Arizona law requires: A.R.S. 33-1817</h2>
 <p>Arizona sets ground rules for how an HOA design committee has to operate, so the review is not arbitrary. <strong>A.R.S. 33-1817</strong> governs design and architectural review in planned communities. It requires the association or its committee to hold a <strong>final design approval meeting</strong> and to give you written acknowledgement when your plans are approved. The statute says "the association's design review representative shall provide written acknowledgement that the approved plans, including any approved amendments, are in compliance with all rules and guidelines" in effect at the time. That written approval is your proof, so keep it in your project file.</p>
 <p>The statute also limits how far the HOA can go. The rules and guidelines have to be reasonable, and the committee reviews your plans against the guidelines that exist when you apply, not new ones invented mid-project. For a full walkthrough of how design review runs on a build, see <a href="/faq/how-does-hoa-design-review-affect-building-a-custom-home">how HOA design review affects building a custom home</a>, and for what the review costs see <a href="/faq/how-much-are-hoa-design-review-fees-for-a-custom-home-in-arizona">how much HOA design review fees are</a>. If you hit a dispute you cannot resolve, the Arizona Department of Real Estate publishes an HOA dispute process homeowners can use.</p>
@@ -14048,6 +14048,81 @@ export const faqSeed: FaqSeed = {
       pillarBlogSlug: null,
       featured: false,
       sortOrder: 455,
+    }),
+    item({
+      slug: "do-i-need-a-permit-to-replace-windows-in-arizona",
+      question: "Do I need a permit to replace windows in Arizona?",
+      seoTitle: "Do You Need a Permit to Replace Windows in Arizona?",
+      answerHtml: `<p>Usually not for a same-size swap in the same opening, but it depends on your city. <strong>Phoenix</strong> lists window replacement as needing a permit when the <strong>size is altered</strong>. <strong>Surprise</strong> exempts replacement windows that leave the rough opening alone. Other cities may want one either way. Cutting a bigger opening, adding a new window or shrinking a bedroom window is where a permit is almost always needed.</p>
+<h2>Window permit rules you can look up</h2>
+<table>
+<thead><tr><th>City</th><th>Same opening</th><th>New or larger opening</th></tr></thead>
+<tbody>
+<tr><td>Phoenix</td><td>Minor in-kind replacement of glass and sash is exempt</td><td>Permit needed when the size changes</td></tr>
+<tr><td>Surprise</td><td>Exempt if the rough frame opening keeps its width and height</td><td>Not covered by the exemption</td></tr>
+<tr><td>Bullhead City</td><td>Not on the exempt list, so assume you need one and ask</td><td>Permit needed</td></tr>
+</tbody>
+</table>
+<p>Arizona leaves this to each city and county, and we only list rules we could read in the city's own document. Scottsdale, Mesa, Tucson and the rest have their own. Call the building counter with the address and say whether the opening changes. It is a two minute question.</p>
+<h2>Can you replace a window without a permit?</h2>
+<p>In Phoenix and Surprise, yes, when the job stays like for like. Three tests tell you which side you are on:</p>
+<ol>
+<li><strong>Is the opening the same?</strong> The rough opening is the framed hole in the wall. Making it wider means a longer header, the beam that carries the load over the window. That is structural work.</li>
+<li><strong>Is it only the window?</strong> Moving an outlet, rebuilding part of the wall or adding a door brings in other permits.</li>
+<li><strong>Is it a bedroom window?</strong> Then it may be the room's fire escape, and the size matters even if no permit does.</li>
+</ol>
+<p>Being exempt from the permit does not mean being exempt from the code. Phoenix says so in the first line of its exemption list. The new window still has to meet the rules below.</p>
+<h2>Bedroom windows have a size rule</h2>
+<p>Every bedroom needs a way out in a fire, and that is often the window. The code sets a smallest clear opening, measured with the window open. Our page on <a href="/reference-library/code-library/irc-r310-emergency-escape-and-rescue-openings">emergency escape windows</a> has the measurements.</p>
+<p>Many older homes have bedroom windows that fall short. Phoenix has a rule for that. The replacement must be the maker's largest standard size that fits the existing frame or rough opening. It can be the same style as the old window or one that opens wider. If a style exists that meets the full size rule in that opening, the city wants that one.</p>
+<p>Watch for insert windows. They slide inside the old frame, so the new glass is smaller than the old. In a bedroom that lost inch can matter. Ask the installer for the clear opening of the new window in writing and compare it with the old one.</p>
+<h2>Other rules that come with new windows</h2>
+<ul>
+<li><strong>Safety glass.</strong> Glass beside a door, near a tub or close to the floor usually has to be tempered. See <a href="/reference-library/code-library/irc-r308-safety-glazing">where safety glazing is required</a>.</li>
+<li><strong>Pools.</strong> If the house wall is part of the pool barrier, Arizona law gives you choices. They include a separate barrier at least 4 feet high, a motorized safety cover, or latches on the doors and windows. If you go with latches, a bedroom escape window that opens to the pool needs one at least 54 inches above the floor. Other opening windows there need that latch, a screwed-in screen or a lock that limits the opening to 4 inches. Your city can be stricter. See <a href="/reference-library/arizona-building-law/ars-36-1681-pool-barrier-requirements-arizona">Arizona's pool barrier law</a>.</li>
+<li><strong>Wind and water.</strong> The window should carry a performance label and be flashed the way the maker says. See <a href="/reference-library/code-library/irc-r609-exterior-windows-and-doors">exterior window rules</a>.</li>
+<li><strong>HOA.</strong> Frame color, grids and tint often need approval even when the city does not care.</li>
+</ul>
+<h2>What does it cost to replace windows in Arizona?</h2>
+<p>We do not sell replacement windows, and we have not found a public Arizona figure solid enough to print. What moves the price is easier to say:</p>
+<ul>
+<li><strong>Insert or full frame.</strong> A full frame job opens up the stucco around the window, which adds patching and paint.</li>
+<li><strong>Frame material.</strong> Vinyl, fiberglass, clad wood and aluminum sit at different prices. Ask for each bid in the same material.</li>
+<li><strong>Glass.</strong> West and south windows are worth a low solar heat gain glass in our sun.</li>
+<li><strong>Size and count.</strong> Large sliders and odd shapes cost more per opening. A whole-house order usually costs less per window.</li>
+</ul>
+<p>Get three written bids that name the same window line, the glass package and who repairs the stucco. For the city's side of the bill, see <a href="/faq/building-permit-cost-arizona">what a building permit costs in Arizona</a>.</p>
+<h2>Is there a free window replacement program?</h2>
+<p>Not for everyone. The federal Weatherization Assistance Program pays for home energy work at no charge to households that qualify by income, at or below 200 percent of the federal poverty level. Replacement windows are on the federal list of materials it can use, but an energy audit of the home decides what gets done. Ask the Arizona Department of Housing how to apply. Be careful with door-to-door offers of free windows that end in a loan.</p>
+<h2>Who should do the work?</h2>
+<p>An owner can work on a home they live in. If you hire it out, check the license. Arizona's small job exemption stops at $1,000, labor and materials included, and it does not apply when the work needs a building permit. A few windows will pass that amount quickly. Here is <a href="/faq/how-to-verify-an-arizona-contractor-license-with-the-roc">how to verify an Arizona contractor license</a>.</p>
+<p>Keep the window labels, the invoice and any permit record together. A buyer's inspector will ask about newer windows, and the paperwork answers it. If a past owner skipped a permit they needed, read <a href="/faq/what-happens-if-you-build-without-a-permit-in-arizona">what happens if you build without a permit</a>.</p>
+<h2>Do you need a permit to remodel a bathroom too?</h2>
+<p>If you are moving plumbing, wiring or walls, yes. New tile and a new vanity in the same place usually do not need one. Our <a href="/faq/do-i-need-a-permit-to-remodel-my-house-in-arizona">Arizona remodel permit guide</a> sorts the common jobs. If the bathroom gets a new window, that new opening is the part that needs the permit.</p>
+<h2>When new windows are not enough</h2>
+<p>Sometimes window quotes come in beside a tired roof, old wiring and a floor plan that no longer fits. Jematell Homes does not do window jobs or remodels. We build new homes, where the windows, shade and insulation are planned together from the start. If you are weighing that step, see <a href="/faq/remodel-vs-tear-down-and-rebuild-which-is-better-in-arizona">remodeling or rebuilding in Arizona</a> and <a href="/custom-homes">how we build custom homes</a>. You can call <a href="tel:+16024215576">(602) 421-5576</a> or <a href="/contact">send us your address</a>.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/trt/external/dsd_trt_pdf_00576r.pdf" target="_blank" rel="noopener noreferrer">City of Phoenix: Owner's Guide to Residential Permits</a></li>
+<li><a href="https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/codes-ordinances/amendmentcodes/2024-ibc-ch1.pdf" target="_blank" rel="noopener noreferrer">City of Phoenix: 2024 building code amendments, Section 105.2, Work exempt from permit</a></li>
+<li><a href="https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/codes-ordinances/amendmentcodes/2024-irc.pdf" target="_blank" rel="noopener noreferrer">City of Phoenix: 2024 residential code amendments, Section R319.5, Replacement windows</a></li>
+<li><a href="https://content.civicplus.com/api/assets/az-surprise/344d569f-02e5-4c61-a40d-31dbc21580a3" target="_blank" rel="noopener noreferrer">City of Surprise: Amendments to the 2024 International Codes, Section 105.2</a></li>
+<li><a href="https://www.bullheadcityaz.gov/media/2mgk0kl1/work-exempt-from-permits-072025.pdf" target="_blank" rel="noopener noreferrer">City of Bullhead City: Work Exempt From Permits</a></li>
+<li><a href="https://www.law.cornell.edu/cfr/text/10/440.22" target="_blank" rel="noopener noreferrer">10 CFR 440.22, Weatherization assistance, eligible dwelling units</a></li>
+<li><a href="https://www.law.cornell.edu/cfr/text/10/appendix-A_to_part_440" target="_blank" rel="noopener noreferrer">10 CFR Part 440, Appendix A, Standards for Weatherization Materials</a></li>
+<li><a href="https://www.azleg.gov/ars/36/01681.htm" target="_blank" rel="noopener noreferrer">A.R.S. 36-1681, Pool enclosures</a></li>
+<li><a href="https://www.azleg.gov/ars/32/01121.htm" target="_blank" rel="noopener noreferrer">A.R.S. 32-1121, Persons not required to be licensed</a></li>
+</ul>`,
+      shortAnswer: "Often not, when the new windows fit the same opening. Phoenix requires a permit when the window size changes, and Surprise exempts replacements that leave the rough opening alone. Rules vary by city. A new or larger opening needs a permit, and bedroom windows have size rules of their own.",
+      metaDescription: "A same-size window swap is often exempt in Arizona, but a bigger opening needs a permit. See the Phoenix and Surprise rules, bedroom windows and pool latches.",
+      categorySlug: "permits-and-codes",
+      topicSlugs: ["building-permits-arizona"],
+      tags: ["permits", "research-phase"],
+      relatedFaqSlugs: ["do-i-need-a-permit-to-remodel-my-house-in-arizona", "building-permit-cost-arizona", "what-happens-if-you-build-without-a-permit-in-arizona", "remodel-vs-tear-down-and-rebuild-which-is-better-in-arizona"],
+      relatedServiceSlugs: ["custom-homes"],
+      pillarBlogSlug: null,
+      featured: false,
+      sortOrder: 456,
     }),
     item({
       slug: "do-i-need-a-soils-or-geotechnical-report-and-what-triggers-special-foundation-requirements-in-arizona",
